@@ -1,23 +1,6 @@
 {
   "1": [
     {
-      "Headline": "Wadephul urges Pakistan, China to help end Ukraine war",
-      "URL": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897",
-      "Category": "CONFLICT",
-      "ImageURL": "https://static.dw.com/image/80067984_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Pakistan",
-        "China",
-        "Ukraine"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
       "Headline": "As China's population ages, a young and growing India eyes the future",
       "URL": "https://www.dw.com/en/as-chinas-population-ages-a-young-and-growing-india-eyes-the-future/video-80145176",
       "Category": "Status Quo",
@@ -34,54 +17,67 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Latin America's never-ending search for its missing people",
-      "URL": "https://www.dw.com/en/argentina-colombia-mexico-enforced-disappearances/a-80129780",
-      "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/80060520_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [
-        "Latin America"
-      ],
-      "TriggerCountry": [],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Yemen\u2019s Houthis attack Saudi Arabia\u2019s Red Sea port as coalition bombs Sanaa",
-      "URL": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
-      "Category": "CONFLICT",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Yemen",
-        "Saudi Arabia"
-      ],
-      "TriggerADM1": [
-        "Red Sea"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Freeze Warning issued December 4 at 9:51PM PST until December 5 at 8:00AM PST by NWS Eureka CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.849ad09bd51328f3e9ea011ad360882a667375a1.001.1",
+      "Headline": "Flash Flood Warning issued December 6 at 6:04AM CST until December 6 at 11:00AM CST by NWS Paducah KY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00f11d68f0754b448e025ffc2508f52aed4b248a.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 37.21142857142858,
+      "Longitude": -89.58000000000003,
       "EventSource": "NWS Alert",
       "TriggerRegion": [
-        "Eu"
+        "Sco"
       ],
       "TriggerCountry": [
         "United States"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Watch issued December 6 at 3:21AM EST until December 7 at 1:00AM EST by NWS Louisville KY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.776c0db10ef114f9174078dd570cbabc56c07c3b.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [
+        "Sco",
+        "Sco"
+      ],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Washington",
+        "Ohio",
+        "Washington"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [
+        "Sco"
+      ],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "Mississippi"
+      ],
+      "TriggerCity": [
+        "Lyon",
+        "Madrid"
+      ]
     },
     {
       "Headline": "Eruptive activity reported at Sabancaya Volcano, Peru",
@@ -5345,6 +5341,21 @@
   ],
   "2": [
     {
+      "Headline": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+      "URL": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330",
+      "Category": "Rumour",
+      "ImageURL": "https://static.dw.com/image/80018733_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Iran"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
       "Headline": "The shrinking global supply of US-made Patriot interceptors",
       "URL": "https://www.dw.com/en/the-shrinking-global-supply-of-us-made-patriot-interceptors/video-80141387",
       "Category": "Status Quo",
@@ -5355,6 +5366,22 @@
       "TriggerRegion": [],
       "TriggerCountry": [
         "US"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Yemen: Saudi coalition launches operation against Houthis",
+      "URL": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972",
+      "Category": "CONFLICT",
+      "ImageURL": "https://static.dw.com/image/80150998_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Yemen",
+        "Saudi"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
@@ -5375,46 +5402,33 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Bland times for India's SpiceJet: Airline halts flights over cash woes",
-      "URL": "https://www.dw.com/en/bland-times-for-indias-spicejet-airline-halts-flights-over-cash-woes/live-80147575",
-      "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/80147431_6.jpg",
+      "Headline": "Huge car bomb exploded near Pakistani copper mine, officials say",
+      "URL": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476",
+      "Category": "Rumour",
+      "ImageURL": "https://static.dw.com/image/80152590_6.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "India"
+        "Pakistani"
       ],
-      "TriggerADM1": [],
+      "TriggerADM1": [
+        "car"
+      ],
       "TriggerCity": []
     },
     {
-      "Headline": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-      "URL": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589",
+      "Headline": "Human remains found after shark attack on surfer in Australia",
+      "URL": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431",
       "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/79790095_6.jpg",
+      "ImageURL": "https://static.dw.com/image/80151421_6.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "US"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Pakistan: Militants storm mining project and take foreign hostages",
-      "URL": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501",
-      "Category": "Natural Disaster",
-      "ImageURL": "https://static.dw.com/image/76301867_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Pakistan"
+        "Australia"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
@@ -5430,6 +5444,21 @@
       "TriggerRegion": [],
       "TriggerCountry": [
         "Iraq"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Cuba's government condemns leaflet drop over Havana",
+      "URL": "https://www.dw.com/en/cubas-government-condemns-leaflet-drop-over-havana/video-80152316",
+      "Category": "Status Quo",
+      "ImageURL": "https://static.dw.com/image/80149152_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Cuba"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
@@ -5482,10 +5511,27 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Breaking barriers: Lebanon's first hijabi international referee",
-      "URL": "https://www.dw.com/en/breaking-barriers-lebanons-first-hijabi-international-referee/video-80139573",
-      "Category": "Status Quo",
-      "ImageURL": null,
+      "Headline": "Israel kills fifth Hamas commander, highlighting Gaza\u2019s \u2018ceasefire trap\u2019",
+      "URL": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone",
+      "Category": "CONFLICT",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15463283b3-1796556338.jpg?resize=1920%2C1440",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israel"
+      ],
+      "TriggerADM1": [
+        "Gaza"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Lebanon on edge as Hezbollah continues \u2018existential\u2019 protests",
+      "URL": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case",
+      "Category": "CONFLICT",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -5497,69 +5543,150 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Pakistan's Gen Z split into two worlds by digital divide",
-      "URL": "https://www.dw.com/en/pakistans-gen-z-split-into-two-worlds-by-digital-divide/video-80131972",
+      "Headline": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+      "URL": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life",
       "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/80131097_6.jpg",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/Electricity-company-employee-Mujir-Odallah-has-sustained-fractures-and-bruises-following-an-assault-by-settlers-near-Ramallah.-Al-Jazeera-1796535617.jpeg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Pakistan"
+        "Israeli"
       ],
-      "TriggerADM1": [],
+      "TriggerADM1": [
+        "West"
+      ],
       "TriggerCity": []
     },
     {
-      "Headline": "UK spy chief urges leaders to \u2018act now\u2019 to contain risks posed by AI",
-      "URL": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
-      "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b141d40612c-1796480320.jpg?resize=1920%2C1440",
+      "Headline": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+      "URL": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies",
+      "Category": "CONFLICT",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b14e0e714c7b-1796530407.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "UK"
+        "Ecuador"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "The Gambia votes for new president with incumbent Barrow leading in polls",
-      "URL": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
+      "Headline": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "URL": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
       "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b140261ace7-1796473441.jpg?resize=1920%2C1440",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261202__D9A823P__v4__HighRes__DrcongoUnrest-1796537948.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Gambia"
+        "DRC"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Hegseth is behind delays in sending critical weaponry to Ukraine, sources say",
-      "URL": "https://www.nbcnews.com/politics/national-security/hegseth-delays-sending-critical-weaponry-ukraine-sources-say-rcna612505",
+      "Headline": "3,New Yorkers march to honour Chinese chef killed in subway attack",
+      "URL": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack",
+      "Category": "Status Quo",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26339211700938-1796515135.jpg?resize=1200%2C675",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Chinese"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Van Hollen says he\u2019s open to withholding funding over Nvidia chip scandal",
+      "URL": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
       "Category": "Rumour",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261202-ukraine-russia-topshot-vsb-1740-ea8339.jpg",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261206-chris-van-hollen-vl-938a-93dbde.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [
+        "Van"
+      ],
+      "TriggerCity": [
+        "Van"
+      ]
+    },
+    {
+      "Headline": "Van Hollen says \u2018political corruption\u2019 is at \u2018heart\u2019 of Nvidia scrutiny",
+      "URL": "https://www.nbcnews.com/meet-the-press/video/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-the-white-house-274735685992",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1796565709145_mtp_clip_vanhollennvidia_261206_S3_1920x1080-pzcfkd.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [
+        "Van"
+      ],
+      "TriggerCity": [
+        "Van"
+      ]
+    },
+    {
+      "Headline": "From DoorDash to the British government, hacked organizations say AI was involved",
+      "URL": "https://www.nbcnews.com/tech/tech-news/ai-hack-government-organization-business-tech-rcna612243",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-artex-ai-hacking-jg-de0fdd.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Ukraine"
+        "British"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "ICE officer shoots man near a San Antonio strip mall after traffic stop",
-      "URL": "https://www.nbcnews.com/news/us-news/ice-officer-shoots-man-san-antonio-strip-mall-traffic-stop-rcna612934",
-      "Category": "Status Quo",
+      "Headline": "CIA director says Iran will run out of oil revenue by the end of the month",
+      "URL": "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-05/260514-John-Ratcliffe-vsb-1814-12afd3.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Iran"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Tornadoes reported in southern Plains as storm also threatens heavy snow in Rockies",
+      "URL": "https://www.nbcnews.com/weather/storms/weekend-storm-threatens-tornadoes-south-heavy-snow-rockies-rcna612980",
+      "Category": "Natural Disaster",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261205-rocky-mountains-ch-1200-6248f5.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [
+        "southern"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
+      "URL": "https://www.nbcnews.com/news/us-news/man-shot-ice-officer-san-antonio-critical-condition-rcna612997",
+      "Category": "Rumour",
       "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-san-antonio-ch-2200-bf7618.jpg",
       "Latitude": null,
       "Longitude": null,
@@ -5572,19 +5699,21 @@
       ]
     },
     {
-      "Headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
-      "URL": "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932",
+      "Headline": "Video captures drone blast hitting Christmas tree gathering in Ukraine\u2019s Zaporizhzhia",
+      "URL": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
       "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-Ningde-Fujian-China-ch-2150-7e8598.jpg",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261205-ukraine-strike-ch-1032-181bef.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Chinese"
+        "Ukraine"
       ],
       "TriggerADM1": [],
-      "TriggerCity": []
+      "TriggerCity": [
+        "Zaporizhzhia"
+      ]
     },
     {
       "Headline": "Magnitude 6.4 earthquake strikes Fiji region",
@@ -5619,25 +5748,53 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Freeze Watch issued December 5 at 8:08AM MST until December 6 at 9:00AM MST by NWS Phoenix AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93fb7c4556929c047bfe4c8b9fda2d63e8278c14.005.1",
+      "Headline": "Tornado Warning issued December 6 at 9:13AM CST until December 6 at 9:15AM CST by NWS Jackson MS",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6dd9904d125d3d55a67fd0af31cb2a38f19dd5d.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 33.683,
+      "Longitude": -88.349,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Sa"
+        "United States"
       ],
       "TriggerADM1": [],
-      "TriggerCity": [
-        "Phoenix"
-      ]
+      "TriggerCity": []
     },
     {
-      "Headline": "Blizzard Warning issued December 5 at 6:03AM AKST until December 7 at 9:00AM AKST by NWS Fairbanks AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50b7a8274d150ede8cd3b62263f348e8df6e779b.001.1",
+      "Headline": "Tornado Warning issued December 6 at 9:11AM CST until December 6 at 9:30AM CST by NWS New Orleans LA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2f500a7b7c6c2aae63276a51813cd67c03968a9.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 31.316,
+      "Longitude": -90.86600000000001,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 9:11AM CST until December 6 at 12:00PM CST by NWS Huntsville AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c66a31f8464a77eb1c74cd35b95cb7d4f54bd82e.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.63555555555556,
+      "Longitude": -87.39555555555555,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 6 at 8:03AM MST until December 6 at 8:00PM MST by NWS Goodland KS",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd0709c186100cf91aff8b53a5352d2de709adf2.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5651,8 +5808,38 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Storm Warning issued December 5 at 4:34AM AKST until December 6 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.026.1",
+      "Headline": "Severe Thunderstorm Warning issued December 6 at 8:59AM CST until December 6 at 9:45AM CST by NWS Jackson MS",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b11c6fd9ab2d8f549cb9f16e5d096b4ea1b9456c.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.235,
+      "Longitude": -89.2175,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 8:31AM CST until December 6 at 11:30AM CST by NWS Huntsville AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.740ea7b8950987e3ef0191c9c3379754b3c7adcb.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.53714285714285,
+      "Longitude": -87.6847619047619,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Blizzard Warning issued December 6 at 5:30AM AKST until December 7 at 9:00AM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a2044d240d6c7a38c5128a8887f4ea022416774.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5666,8 +5853,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Winter Storm Warning issued December 5 at 6:26AM MST until December 6 at 8:00PM MST by NWS Goodland KS",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e6898cb63b38fc467485e89fe3a773a255447d5.001.1",
+      "Headline": "Tornado Watch issued December 6 at 8:07AM CST until December 6 at 3:00PM CST by NWS Huntsville AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64ab1276b44d3c8e5c88a7d63c999da4ee27caee.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5681,68 +5868,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Winter Storm Watch issued December 5 at 6:26AM MST until December 6 at 8:00PM MST by NWS Goodland KS",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e6898cb63b38fc467485e89fe3a773a255447d5.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 5 at 3:46AM AKST until December 6 at 5:00AM AKST by NWS Fairbanks AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7065eece78ea60e65e86c84819bad3c6dd511c62.010.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 5 at 3:45AM AKST until December 6 at 5:00AM AKST by NWS Fairbanks AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.962559101769116387c6ee96af8e4d1c71787336.006.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Watch issued December 5 at 3:47AM CST until December 6 at 3:00PM CST by NWS Amarillo TX",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04bf44592282fbff35b88ee80e7828bda76b065b.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Freeze Watch issued December 5 at 2:41AM MST until December 6 at 8:00AM MST by NWS Tucson AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.57979c1c2fac5d820e82415450a683a0405b7d74.001.1",
+      "Headline": "Tornado Watch issued December 6 at 7:34AM CST until December 6 at 10:00AM CST by NWS Shreveport LA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a755730b53758462610e28367f4550bb81088da.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5752,20 +5879,159 @@
       "TriggerCountry": [
         "Sa",
         "Sa",
+        "Sa",
         "Sa"
       ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 7:28AM CST until December 6 at 10:30AM CST by NWS Shreveport LA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c36f6b46202b44e94982e32e3d7949cf32bc2bef.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 31.38238095238095,
+      "Longitude": -92.09333333333336,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 7:18AM CST until December 6 at 1:15PM CST by NWS Jackson MS",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4a85ba7dfd53abdd5b19de7690581fb87a7a937.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.16699999999999,
+      "Longitude": -90.177,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Heavy Freezing Spray Warning issued December 6 at 3:46AM AKST until December 7 at 5:00AM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f136b6b4833a797c5ce9d49cb74911d77bec28a7.010.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Heavy Freezing Spray Warning issued December 6 at 3:45AM AKST until December 7 at 5:00AM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6c118d41bc1cae4caccb070e87215cef70f930d.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Watch issued December 6 at 6:29AM CST until December 7 at 12:00AM CST by NWS Huntsville AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.90c1d6a31d9257b77f77b654484962bdd3422cb1.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Warning issued December 6 at 6:24AM CST until December 6 at 12:00PM CST by NWS Amarillo TX",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed543778d2d95c7ad9079501ae765045670d6405.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Tornado Watch issued December 6 at 5:55AM CST until December 6 at 1:00PM CST by NWS Lake Charles LA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fa9eafdb21247c6d6dbc92949f15e1557cb094ac.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Watch issued December 6 at 2:27AM EST until December 7 at 1:00AM EST by NWS Jackson KY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd8faf7a02ced70bcc0caf85d332711cee59a37c.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Roc"
+      ],
       "TriggerADM1": [
-        "Santa Cruz",
-        "San Pedro",
-        "Eastern"
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Watch issued December 6 at 2:09AM EST until December 7 at 1:00AM EST by NWS Wilmington OH",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee81032a0ab5783dbed433c76e75eeb368350936.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Switzerland"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Ohio"
       ],
       "TriggerCity": [
-        "Tucson"
+        "Hamilton"
       ]
     },
     {
-      "Headline": "Winter Storm Warning issued December 5 at 12:48AM MST until December 6 at 8:00AM MST by NWS Cheyenne WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d310784829f8226c98f8bf65a11e2958213399ba.001.1",
+      "Headline": "High Wind Watch issued December 5 at 11:26PM MST until December 9 at 11:00AM MST by NWS Great Falls MT",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0862f3def150b0995e1536fbb42d5df0c95c63c8.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5773,46 +6039,22 @@
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 5 at 12:07AM MST until December 6 at 5:00AM MST by NWS Riverton WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4bdb62aa273853dfed5a195569ddf9b5890b1bf.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 5 at 12:07AM MST until December 5 at 5:00PM MST by NWS Riverton WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4bdb62aa273853dfed5a195569ddf9b5890b1bf.007.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
+        "Roc"
       ],
       "TriggerADM1": [
-        "Wyoming"
+        "East",
+        "Northern",
+        "Eastern",
+        "Western",
+        "Central",
+        "Southern",
+        "Southern"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Winter Storm Warning issued December 5 at 12:07AM MST until December 6 at 8:00AM MST by NWS Riverton WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4bdb62aa273853dfed5a195569ddf9b5890b1bf.005.1",
+      "Headline": "Heavy Freezing Spray Warning issued December 5 at 3:48PM AKST until December 6 at 5:00PM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e9156954e6f309c17ee46e182400a50ec890457.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5826,53 +6068,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 4 at 7:36PM CST until December 6 at 6:00AM CST by NWS Mobile AL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc2bc6016a62bc67945dd2fe557a41490d374c0a.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 31.20714285714286,
-      "Longitude": -88.60000000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 4 at 7:19PM CST until December 5 at 8:00PM CST by NWS New Orleans LA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cacc65dd157552dbd3717761ffc5cf65ac658813.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.396,
-      "Longitude": -89.194,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 4 at 3:48PM AKST until December 5 at 5:00PM AKST by NWS Fairbanks AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1e8d9f88abae42c9fb218b41509b6384193d60f9.006.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 4 at 12:31PM MST until December 7 at 5:00PM MST by NWS Flagstaff AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec6ad8fd3bc121b01871ad1be8c32c023587ff4.001.1",
+      "Headline": "Flood Warning issued December 5 at 2:48PM MST until December 8 at 6:00PM MST by NWS Flagstaff AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a51e77bcc7b6858c2f66e619d71b49049a353799.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 35.20411764705882,
@@ -5884,6 +6081,148 @@
       ],
       "TriggerADM1": [],
       "TriggerCity": []
+    },
+    {
+      "Headline": "River discharge near Nanjing, China running 2.2x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=32.075005&longitude=118.775024",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 32.06167,
+      "Longitude": 118.77778,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "China"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Nanjing"
+      ]
+    },
+    {
+      "Headline": "River discharge near Baghdad, Iraq running 1.8x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=33.325005&longitude=44.425003",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.34058,
+      "Longitude": 44.40088,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Iraq"
+      ],
+      "TriggerADM1": [
+        "Baghdad"
+      ],
+      "TriggerCity": [
+        "Baghdad"
+      ]
+    },
+    {
+      "Headline": "River discharge near Nantong, China running 1.8x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=32.025&longitude=120.875",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 32.03028,
+      "Longitude": 120.87472,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "China"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Nantong"
+      ]
+    },
+    {
+      "Headline": "River discharge near Jiaxing, China running 4.8x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=30.775002&longitude=120.775024",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.7522,
+      "Longitude": 120.75,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "China"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Jiaxing"
+      ]
+    },
+    {
+      "Headline": "River discharge near Harare, Zimbabwe running 2.3x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=-17.824997&longitude=31.075012",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": -17.82772,
+      "Longitude": 31.05337,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Zimbabwe"
+      ],
+      "TriggerADM1": [
+        "Harare"
+      ],
+      "TriggerCity": [
+        "Harare"
+      ]
+    },
+    {
+      "Headline": "River discharge near Chizhou, China running 1.6x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=30.675003&longitude=117.475006",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.66134,
+      "Longitude": 117.47783,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "China"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Chizhou"
+      ]
+    },
+    {
+      "Headline": "River discharge near Campinas, Brazil running 1.5x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=-22.925&longitude=-47.074997",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": -22.90556,
+      "Longitude": -47.06083,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Brazil"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Campinas"
+      ]
+    },
+    {
+      "Headline": "River discharge near Yerevan, Armenia running 1.8x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=40.175003&longitude=44.52501",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 40.17765,
+      "Longitude": 44.5126,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Armenia"
+      ],
+      "TriggerADM1": [
+        "Yerevan"
+      ],
+      "TriggerCity": [
+        "Yerevan"
+      ]
     },
     {
       "Headline": "Eruptive activity reported at Nevados del Chillan Volcano, Chile",
@@ -67003,38 +67342,19 @@
       ]
     },
     {
-      "Headline": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
-      "URL": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game",
+      "Headline": "Premature births, deformities: The newborn victims of New Delhi\u2019s toxic air",
+      "URL": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air",
       "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308387085-1796480194.jpg?resize=1200%2C675",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_7910-1796550506.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [],
       "TriggerADM1": [
-        "Manchester"
+        "Delhi"
       ],
-      "TriggerCity": [
-        "Manchester"
-      ]
-    },
-    {
-      "Headline": "Daytime strikes on Kyiv",
-      "URL": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572",
-      "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-russia-ukraine-mb-1026-82da96.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [],
-      "TriggerADM1": [
-        "Kyiv"
-      ],
-      "TriggerCity": [
-        "Kyiv"
-      ]
+      "TriggerCity": []
     },
     {
       "Headline": "Election board in Ohio county with missing votes certifies updated results in state legislative race",
@@ -67050,40 +67370,6 @@
         "Ohio"
       ],
       "TriggerCity": []
-    },
-    {
-      "Headline": "New York City subway rider dies after alleged brutal subway attack by 12-year-old and teens",
-      "URL": "https://www.nbcnews.com/news/us-news/new-york-city-subway-rider-dies-alleged-brutal-subway-attack-12-year-o-rcna612901",
-      "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-d-train-nyc-ch-1645-d9bf13.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [],
-      "TriggerADM1": [
-        "New York"
-      ],
-      "TriggerCity": [
-        "New York City"
-      ]
-    },
-    {
-      "Headline": "Small plane drops leaflets over Havana calling for free elections and free speech",
-      "URL": "https://www.nbcnews.com/world/latin-america/small-plane-drops-leaflets-havana-calling-free-elections-free-speech-rcna612838",
-      "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-cuba-plane-mn-1225-4980d5.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [],
-      "TriggerADM1": [
-        "Havana"
-      ],
-      "TriggerCity": [
-        "Havana"
-      ]
     },
     {
       "Headline": "Magnitude 5.2 earthquake strikes 33 km WSW of Nanwalek, Alaska",
@@ -67116,8 +67402,25 @@
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Watch issued December 5 at 9:59AM EST until December 7 at 1:00AM EST by NWS Buffalo NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e00818ec530e1430c61ca2e718839b21a4741e1.001.1",
+      "Headline": "Tornado Warning issued December 6 at 9:07AM CST until December 6 at 9:45AM CST by NWS New Orleans LA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1fbde91fdf740b6a48ccdd547a0b352e377aceb.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.93833333333333,
+      "Longitude": -91.21500000000002,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "West"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Warning issued December 6 at 10:01AM EST until December 7 at 1:00AM EST by NWS Cleveland OH",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.536d8f5e0cc5c7b60f2c5ecaff9bda657ba0d69f.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67130,48 +67433,13 @@
       "TriggerADM1": [
         "EST",
         "EST",
-        "Southern"
+        "Northern"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Watch issued December 5 at 9:59AM EST until December 7 at 7:00AM EST by NWS Buffalo NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e00818ec530e1430c61ca2e718839b21a4741e1.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 5 at 5:49AM PST until December 5 at 10:00AM PST by NWS Elko NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4bf981a7c468e7e0a496850d3bb8ae88d16062b.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "East"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 5 at 5:50AM MST until December 6 at 5:00PM MST by NWS Pueblo CO",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.33bca462cd0dd39a437d96ff478e6b1d71d85dc9.001.1",
+      "Headline": "Winter Storm Warning issued December 6 at 7:06AM MST until December 6 at 5:00PM MST by NWS Pueblo CO",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e466a483214252fa72071ad0736def77eff148ed.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67189,8 +67457,8 @@
       ]
     },
     {
-      "Headline": "Flood Watch issued December 5 at 6:35AM CST until December 7 at 12:00AM CST by NWS Nashville TN",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bde7e89beabcce46371e55432526dc18e5e8282.001.1",
+      "Headline": "Flood Watch issued December 6 at 8:50AM EST until December 7 at 4:00AM EST by NWS Peachtree City GA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b0c78b1162fe56c0ff05c943d05db667726b9d2.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67201,34 +67469,14 @@
         "United States"
       ],
       "TriggerADM1": [
-        "Van"
-      ],
-      "TriggerCity": [
-        "Nashville",
-        "Houston",
-        "Van"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 5 at 3:28AM MST until December 5 at 5:00PM MST by NWS Pocatello ID",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb107f05860621f417d48399ffb90014383a19bb.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Eastern"
+        "EST",
+        "EST"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Watch issued December 5 at 4:25AM EST until December 6 at 7:00PM EST by NWS Morristown TN",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9de3162efd70b0ad4c6fcf91cc41da25155c45a.002.1",
+      "Headline": "High Wind Warning issued December 6 at 7:13AM EST until December 6 at 7:00PM EST by NWS Morristown TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87f6ec29cbcef0e0efc01c47fe8401ac4c9fa3ce.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67248,8 +67496,27 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Winter Storm Warning issued December 5 at 12:48AM MST until December 6 at 11:00AM MST by NWS Cheyenne WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d310784829f8226c98f8bf65a11e2958213399ba.004.1",
+      "Headline": "Flood Warning issued December 6 at 6:12AM CST until December 7 at 1:00AM CST by NWS Kansas City/Pleasant Hill MO",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2578f5b93892883efad5d03d32162270ff3fb0d7.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 38.90833333333333,
+      "Longitude": -92.675,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Kansas"
+      ],
+      "TriggerCity": [
+        "Kansas City"
+      ]
+    },
+    {
+      "Headline": "Tornado Watch issued December 6 at 5:57AM CST until December 6 at 1:00PM CST by NWS Jackson MS",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.818bc9c3b6aecccaf23cce39cbf71bcca4a19318.001.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67260,17 +67527,32 @@
         "United States"
       ],
       "TriggerADM1": [
-        "North",
-        "Central",
-        "Southwest",
-        "South",
-        "South"
+        "East"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Winter Storm Warning issued December 5 at 12:02AM MST until December 5 at 11:00AM MST by NWS Great Falls MT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f852cce7d27ddb89dbe667c705042545572cb94f.002.1",
+      "Headline": "Flash Flood Warning issued December 6 at 5:25AM CST until December 6 at 9:30AM CST by NWS Paducah KY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.291642c2afb82872a9705eea82d7c6b9ebe46908.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 36.49142857142857,
+      "Longitude": -89.44714285714285,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Mississippi"
+      ],
+      "TriggerCity": [
+        "Madrid"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 6 at 3:28AM MST until December 6 at 11:00AM MST by NWS Denver CO",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86b2a075ad50a5bfc11642c005845a2461227f39.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67281,13 +67563,16 @@
         "United States"
       ],
       "TriggerADM1": [
-        "Southern"
+        "West",
+        "Northeast"
       ],
-      "TriggerCity": []
+      "TriggerCity": [
+        "Denver"
+      ]
     },
     {
-      "Headline": "Winter Storm Warning issued December 4 at 9:43PM MST until December 6 at 5:00PM MST by NWS Denver CO",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0bc224c980420771b1417b8ad75dc97df0a2ddea.001.2",
+      "Headline": "Winter Storm Warning issued December 6 at 3:28AM MST until December 6 at 5:00PM MST by NWS Denver CO",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86b2a075ad50a5bfc11642c005845a2461227f39.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67312,46 +67597,104 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 4 at 8:45PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5ea91b685e46117d35079714cdcd5f46d36a06a.001.1",
+      "Headline": "Flood Watch issued December 6 at 3:38AM EST until December 7 at 4:00AM EST by NWS Morristown TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0f93fe0d64aa0b054df9bdb89a17503647f0573.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 28.406,
-      "Longitude": -80.88,
+      "Latitude": null,
+      "Longitude": null,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
         "United States"
       ],
       "TriggerADM1": [
-        "EST"
+        "EST",
+        "EST",
+        "Southeast"
       ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
+      "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 4 at 8:36PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f793494ed18edc5777bbb7a4aae0fcc6191c74ef.001.1",
+      "Headline": "Flood Watch issued December 6 at 2:06AM CST until December 7 at 12:00AM CST by NWS Nashville TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b3e5c3989e34e322539ec28eac7cdea580bba67.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 28.692,
-      "Longitude": -81.10600000000001,
+      "Latitude": null,
+      "Longitude": null,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
         "United States"
       ],
       "TriggerADM1": [
-        "EST"
+        "Van"
       ],
       "TriggerCity": [
-        "Melbourne"
+        "Nashville",
+        "Houston",
+        "Van"
       ]
     },
     {
-      "Headline": "Flood Warning issued December 4 at 8:24PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f12ec9f8a978277014f6bd209d1dcc27962ec4e3.001.1",
+      "Headline": "Flood Watch issued December 5 at 11:48PM CST until December 6 at 6:00PM CST by NWS Memphis TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43e63177f7b219ace929c5259958800a0cb6b0dd.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Mississippi"
+      ],
+      "TriggerCity": [
+        "Memphis"
+      ]
+    },
+    {
+      "Headline": "High Wind Warning issued December 6 at 12:47AM EST until December 7 at 4:00AM EST by NWS Buffalo NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Southern"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Warning issued December 6 at 12:47AM EST until December 7 at 7:00AM EST by NWS Buffalo NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 5 at 8:12PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4aa2ee9d7356f4697499c41a8ba1ed4da8d883d9.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 28.982,
@@ -67369,8 +67712,8 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 4 at 8:22PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.006e021bb75230c4b391c14c20b0134a5baf4470.001.1",
+      "Headline": "Flood Warning issued December 5 at 8:09PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31eba54a00986c4d4ee8d34fa74fa94f0ac6338b.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 28.80399999999999,
@@ -67388,8 +67731,46 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 4 at 8:02PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a909c490abbd6ca32f9114b367cef987ad9f96f7.001.1",
+      "Headline": "Flood Warning issued December 5 at 8:05PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a669d655991db7b8b77634bb3f2eb798b96a30a.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.692,
+      "Longitude": -81.10600000000001,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 5 at 8:01PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9445dc3ea38ca55bd6fc68428cc2af9479768c8.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.406,
+      "Longitude": -80.88,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 5 at 7:55PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a301ab06d27103e5edd1fcadf4e67575c2a780f.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 29.186,
@@ -67407,8 +67788,8 @@
       ]
     },
     {
-      "Headline": "Heavy Freezing Spray Warning issued December 4 at 3:49PM AKST until December 5 at 5:00PM AKST by NWS Fairbanks AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50411a2f440a0fe239533d2936edd971e1b60b90.019.1",
+      "Headline": "Heavy Freezing Spray Warning issued December 5 at 3:49PM AKST until December 6 at 5:00PM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef121618e801938bd56cf693c368bb24a934ccb4.019.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -106731,7 +107112,7 @@
       "Headline": "Fire activity reported at BOLT Wildfire, Fresno, California",
       "URL": "https://www.earthdata.nasa.gov/worldview/worldview-image-archive/fresno-june-lightning-complex-fire-california",
       "Category": "Natural Disaster",
-      "ImageURL": "https://earthdata.nasa.gov/s3fs-public/2024-06/FresnoJuneLightningComplexFire_CA_27June2024_VIIRS_NOAA20_wiotw_th.jpg?VersionId=911JaGRGkhJkCF7WwRGjqdd_LMxhTn4m",
+      "ImageURL": null,
       "Latitude": 36.79027,
       "Longitude": -119.308956,
       "EventSource": "EONET Wildfire",
@@ -111163,12 +111544,12 @@
   ],
   "4": [
     {
-      "Headline": "Flood Warning issued December 5 at 3:53AM MST until December 5 at 12:00PM MST by NWS Phoenix AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1a8b86b21e3853a35a148d672c253afa60cb8b3.001.1",
+      "Headline": "Severe Thunderstorm Warning issued December 6 at 9:12AM CST until December 6 at 9:15AM CST by NWS Memphis TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec42682d6427f104de791df4c2cfeb380b245e22.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 33.84857142857143,
-      "Longitude": -111.2642857142857,
+      "Latitude": 33.91142857142857,
+      "Longitude": -88.32857142857142,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -111176,16 +111557,16 @@
       ],
       "TriggerADM1": [],
       "TriggerCity": [
-        "Phoenix"
+        "Memphis"
       ]
     },
     {
-      "Headline": "Flood Warning issued December 5 at 2:48AM MST until December 5 at 8:45PM MST by NWS Tucson AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6601b0be575d6c1cc534b43ef45aa58ba9b2ef8f.001.1",
+      "Headline": "Severe Thunderstorm Warning issued December 6 at 9:11AM CST until December 6 at 9:45AM CST by NWS Birmingham AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.774525881f024f043af94be394eb53aa7dc792e5.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 31.88076923076923,
-      "Longitude": -112.2992307692308,
+      "Latitude": 33.95,
+      "Longitude": -88.07625,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -111193,12 +111574,148 @@
       ],
       "TriggerADM1": [],
       "TriggerCity": [
-        "Tucson"
+        "Birmingham"
       ]
     },
     {
-      "Headline": "High Wind Watch issued December 4 at 11:32PM MST until December 6 at 2:00PM MST by NWS Albuquerque NM",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c72aca6dfb6793861aa43ac2716677a825e898e.001.1",
+      "Headline": "Tornado Warning issued December 6 at 9:11AM CST until December 6 at 9:15AM CST by NWS Memphis TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4539f1f51aaba0bd027946a8e11e4b4ce9626683.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.745,
+      "Longitude": -88.3275,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Memphis"
+      ]
+    },
+    {
+      "Headline": "Tornado Warning issued December 6 at 9:08AM CST until December 6 at 9:45AM CST by NWS Birmingham AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bf9cfe4326e7bd02d750e7b727e504732ca19409.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.80800000000001,
+      "Longitude": -88.122,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Birmingham"
+      ]
+    },
+    {
+      "Headline": "Tornado Warning issued December 6 at 9:06AM CST until December 6 at 9:45AM CST by NWS Birmingham AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9a1a7d20c0df1bb0952b8aa51738b63ca9662a94.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.11714285714286,
+      "Longitude": -88.09285714285716,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Birmingham"
+      ]
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 8:59AM CST until December 6 at 12:00PM CST by NWS Memphis TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03a873ed6de5884ff14e91935ea20d3c780213d1.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.68818181818182,
+      "Longitude": -88.38363636363637,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Memphis"
+      ]
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 8:57AM CST until December 6 at 12:00PM CST by NWS Memphis TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14de0f057a00405352bf2b24f68188cdaee74bd6.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.88705882352941,
+      "Longitude": -88.6664705882353,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Memphis"
+      ]
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 8:49AM CST until December 6 at 10:00AM CST by NWS Memphis TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e3c86e35480d8a4bfcdff3e5c3b95db05031c4a.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.32933333333333,
+      "Longitude": -88.93533333333333,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Memphis"
+      ]
+    },
+    {
+      "Headline": "Flash Flood Warning issued December 6 at 8:46AM CST until December 6 at 11:45AM CST by NWS Nashville TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbcaf08a9c1b928437651005e3dabdf3bb047f21.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 35.34071428571429,
+      "Longitude": -87.3057142857143,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Nashville"
+      ]
+    },
+    {
+      "Headline": "Tornado Watch issued December 6 at 8:07AM CST until December 6 at 3:00PM CST by NWS Birmingham AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3de39674c82b77c1b48e29bf473d13576ad3da6.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Birmingham"
+      ]
+    },
+    {
+      "Headline": "High Wind Warning issued December 6 at 5:33AM MST until December 6 at 2:00PM MST by NWS Albuquerque NM",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee40655204085cb67b121aaaebbb6dacfe738159.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -111211,6 +111728,74 @@
       "TriggerADM1": [],
       "TriggerCity": [
         "Albuquerque"
+      ]
+    },
+    {
+      "Headline": "Tornado Watch issued December 6 at 5:53AM CST until December 6 at 1:00PM CST by NWS Memphis TN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c61030ddb527a39cd43d288b5c436f96f843381a.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Memphis"
+      ]
+    },
+    {
+      "Headline": "Freeze Warning issued December 6 at 12:04AM MST until December 6 at 9:00AM MST by NWS Phoenix AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c1c6e56031c2b7c2d8ee4d576294bb30c844f61.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Phoenix"
+      ]
+    },
+    {
+      "Headline": "Freeze Warning issued December 5 at 8:02PM PST until December 6 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ac6c408778320e1031970cdaa00d03ea53d5f77.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 5 at 3:55PM MST until December 7 at 11:00AM MST by NWS Phoenix AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0668faa341eee20de7df62d7c30b23c5f844b0a.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.21,
+      "Longitude": -112.6528571428572,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Phoenix"
       ]
     },
     {
@@ -111305,7 +111890,6 @@
       "Arctic",
       "EU",
       "Eu",
-      "Latin America",
       "SCO",
       "Sco"
     ],
@@ -111314,12 +111898,14 @@
       "American",
       "Angola",
       "Argentina",
+      "Armenia",
       "Australia",
       "Bangladesh",
       "Benin",
       "Bolivia",
       "Botswana",
       "Brazil",
+      "British",
       "Bulgaria",
       "Burkina Faso",
       "CANADIAN",
@@ -111335,6 +111921,7 @@
       "Congo",
       "Costa Rica",
       "Cuba",
+      "DRC",
       "Dutch",
       "Ecuador",
       "Egypt",
@@ -111342,7 +111929,6 @@
       "Fiji",
       "France",
       "Gabon",
-      "Gambia",
       "Georgia",
       "Germany",
       "Ghana",
@@ -111352,7 +111938,10 @@
       "Iceland",
       "India",
       "Indonesia",
+      "Iran",
       "Iraq",
+      "Israel",
+      "Israeli",
       "Italy",
       "Japan",
       "Kazakhstan",
@@ -111373,7 +111962,7 @@
       "Nicaragua",
       "Niger",
       "North Macedonia",
-      "Pakistan",
+      "Pakistani",
       "Papua New Guinea",
       "Paraguay",
       "Peru",
@@ -111384,13 +111973,14 @@
       "Russia",
       "SA",
       "Sa",
-      "Saudi Arabia",
+      "Saudi",
       "Senegal",
       "Serbia",
       "South Africa",
       "South African",
       "Sudan",
       "Swiss",
+      "Switzerland",
       "Tanzania",
       "Thailand",
       "Turkey",
@@ -111411,6 +112001,7 @@
       "Arizona",
       "Arkansas",
       "BAY",
+      "Baghdad",
       "Bay",
       "CENTRAL",
       "California",
@@ -111419,14 +112010,17 @@
       "Chin",
       "Colorado",
       "Delaware",
+      "Delhi",
       "Delta",
       "EAST",
       "EST",
       "East",
       "Eastern",
       "Florida",
+      "Gaza",
       "Georgia",
       "Guatemala",
+      "Harare",
       "Havana",
       "Hawaii",
       "Idaho",
@@ -111435,13 +112029,11 @@
       "Iowa",
       "Kansas",
       "Kentucky",
-      "Kyiv",
       "La Paz",
       "Lac",
       "Lakes",
       "Leon",
       "Louisiana",
-      "Manchester",
       "Mary",
       "Maryland",
       "Masaya",
@@ -111473,13 +112065,10 @@
       "Pasco",
       "Pennsylvania",
       "Pool",
-      "Red Sea",
       "SOUTH",
       "Saint George",
       "San Juan",
       "San Luis",
-      "San Pedro",
-      "Santa Cruz",
       "Santa Fe",
       "Santa Rosa",
       "Scotland",
@@ -111488,7 +112077,6 @@
       "South Dakota",
       "Southeast",
       "Southern",
-      "Southwest",
       "Tennessee",
       "Texas",
       "Ulster",
@@ -111503,42 +112091,54 @@
       "Washington",
       "West",
       "West Virginia",
+      "Western",
       "Wisconsin",
       "Wyoming",
-      "Yukon"
+      "Yerevan",
+      "Yukon",
+      "car",
+      "southern"
     ],
     "TriggerCity": [
       "AUSTIN",
       "Albuquerque",
       "Athens",
       "Austin",
+      "Baghdad",
       "Birmingham",
+      "Campinas",
+      "Chizhou",
       "Columbus",
       "Denver",
       "El Paso",
       "FRESNO",
       "Fresno",
       "Hamilton",
+      "Harare",
       "Havana",
       "Houston",
-      "Kyiv",
+      "Jiaxing",
+      "Kansas City",
       "La Paz",
       "Leeds",
       "Los Angeles",
       "Lyon",
-      "Manchester",
+      "Madrid",
       "Melbourne",
+      "Memphis",
       "Mesa",
+      "Nanjing",
+      "Nantong",
       "Nashville",
-      "New York City",
       "Phoenix",
       "SAN FRANCISCO",
       "San Antonio",
       "San Diego",
-      "Tucson",
       "VAN",
       "Valencia",
-      "Van"
+      "Van",
+      "Yerevan",
+      "Zaporizhzhia"
     ]
   },
   "allLocations": {
