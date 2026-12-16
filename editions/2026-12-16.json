@@ -1,0 +1,1432 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-16",
+ "generated_at": "2026-12-16T02:26:41Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 116,
+   "national": true
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 1,
+   "national": true
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 31,
+   "national": true
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 15,
+   "national": true
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 9,
+   "national": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u6fx",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.7 earthquake, Bonin Islands, Japan region",
+   "occurred_at": "2026-12-16T01:00:48Z",
+   "updated_at": "2026-12-16T02:23:31Z",
+   "place": {
+    "description": "Bonin Islands, Japan region",
+    "latitude": 27.4159,
+    "longitude": 138.92,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
+    "record_id": "us7000u6fx"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "depth_km": 567.1
+   }
+  },
+  {
+   "id": "usgs:us7000u6eh",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 181 km SW of Nikolski, Alaska",
+   "occurred_at": "2026-12-15T20:50:55Z",
+   "updated_at": "2026-12-15T22:29:44Z",
+   "place": {
+    "description": "181 km SW of Nikolski, Alaska",
+    "latitude": 51.8352,
+    "longitude": -170.8146,
+    "scope": "country",
+    "country_code": "us",
+    "country": "United States",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
+    "record_id": "us7000u6eh"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6e5",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 140 km NW of Tobelo, Indonesia",
+   "occurred_at": "2026-12-15T19:23:08Z",
+   "updated_at": "2026-12-15T20:34:56Z",
+   "place": {
+    "description": "140 km NW of Tobelo, Indonesia",
+    "latitude": 2.6408,
+    "longitude": 127.1355,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
+    "record_id": "us7000u6e5"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 78.9
+   }
+  },
+  {
+   "id": "usgs:us7000u6e1",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.3 earthquake, 24 km NW of Norsup, Vanuatu",
+   "occurred_at": "2026-12-15T19:12:27Z",
+   "updated_at": "2026-12-15T19:29:40Z",
+   "place": {
+    "description": "24 km NW of Norsup, Vanuatu",
+    "latitude": -15.9244,
+    "longitude": 167.218,
+    "scope": "country",
+    "country_code": "vu",
+    "country": "Vanuatu",
+    "countries": [
+     {
+      "code": "vu",
+      "name": "Vanuatu"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+    "record_id": "us7000u6e1"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.3,
+    "magnitude_type": "mww",
+    "depth_km": 34.1
+   }
+  },
+  {
+   "id": "usgs:us7000u6dw",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 92 km SE of Gul’cha, Kyrgyzstan",
+   "occurred_at": "2026-12-15T18:54:11Z",
+   "updated_at": "2026-12-15T20:08:35Z",
+   "place": {
+    "description": "92 km SE of Gul’cha, Kyrgyzstan",
+    "latitude": 39.6885,
+    "longitude": 74.1655,
+    "scope": "country",
+    "country_code": "kg",
+    "country": "Kyrgyzstan",
+    "countries": [
+     {
+      "code": "kg",
+      "name": "Kyrgyzstan"
+     },
+     {
+      "code": "cn",
+      "name": "China"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+    "record_id": "us7000u6dw"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6dl",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, Bonin Islands, Japan region",
+   "occurred_at": "2026-12-15T17:52:06Z",
+   "updated_at": "2026-12-15T18:18:21Z",
+   "place": {
+    "description": "Bonin Islands, Japan region",
+    "latitude": 28.5992,
+    "longitude": 142.6265,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
+    "record_id": "us7000u6dl"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6dj",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 48 km SE of Boyuibe, Bolivia",
+   "occurred_at": "2026-12-15T17:50:56Z",
+   "updated_at": "2026-12-15T18:30:51Z",
+   "place": {
+    "description": "48 km SE of Boyuibe, Bolivia",
+    "latitude": -20.7411,
+    "longitude": -62.9573,
+    "scope": "country",
+    "country_code": "bo",
+    "country": "Bolivia",
+    "countries": [
+     {
+      "code": "bo",
+      "name": "Bolivia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj",
+    "record_id": "us7000u6dj"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 556.1
+   }
+  },
+  {
+   "id": "usgs:us7000u6ca",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 40 km W of Palaióchora, Greece",
+   "occurred_at": "2026-12-15T15:26:45Z",
+   "updated_at": "2026-12-15T18:39:23Z",
+   "place": {
+    "description": "40 km W of Palaióchora, Greece",
+    "latitude": 35.2901,
+    "longitude": 23.2459,
+    "scope": "country",
+    "country_code": "gr",
+    "country": "Greece",
+    "countries": [
+     {
+      "code": "gr",
+      "name": "Greece"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
+    "record_id": "us7000u6ca"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 48.9
+   }
+  },
+  {
+   "id": "usgs:us7000u6bw",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, South Sandwich Islands region",
+   "occurred_at": "2026-12-15T14:11:57Z",
+   "updated_at": "2026-12-15T17:36:42Z",
+   "place": {
+    "description": "South Sandwich Islands region",
+    "latitude": -60.2123,
+    "longitude": -27.3185,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
+    "record_id": "us7000u6bw"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mb",
+    "depth_km": 113.7
+   }
+  },
+  {
+   "id": "usgs:us7000u6bu",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 271 km SSW of Pagar Alam, Indonesia",
+   "occurred_at": "2026-12-15T14:05:26Z",
+   "updated_at": "2026-12-15T17:26:10Z",
+   "place": {
+    "description": "271 km SSW of Pagar Alam, Indonesia",
+    "latitude": -6.2893,
+    "longitude": 102.2964,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
+    "record_id": "us7000u6bu"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6br",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 3 km WNW of Nuing, Philippines",
+   "occurred_at": "2026-12-15T13:11:51Z",
+   "updated_at": "2026-12-15T13:29:50Z",
+   "place": {
+    "description": "3 km WNW of Nuing, Philippines",
+    "latitude": 5.6486,
+    "longitude": 125.4073,
+    "scope": "country",
+    "country_code": "ph",
+    "country": "Philippines",
+    "countries": [
+     {
+      "code": "ph",
+      "name": "Philippines"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
+    "record_id": "us7000u6br"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 53.6
+   }
+  },
+  {
+   "id": "usgs:us7000u6bq",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 6 km NW of Sarangani, Philippines",
+   "occurred_at": "2026-12-15T13:01:21Z",
+   "updated_at": "2026-12-15T15:24:45Z",
+   "place": {
+    "description": "6 km NW of Sarangani, Philippines",
+    "latitude": 5.446,
+    "longitude": 125.4266,
+    "scope": "country",
+    "country_code": "ph",
+    "country": "Philippines",
+    "countries": [
+     {
+      "code": "ph",
+      "name": "Philippines"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
+    "record_id": "us7000u6bq"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10.8
+   }
+  },
+  {
+   "id": "usgs:us7000u6ac",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 48 km E of Ossora, Russia",
+   "occurred_at": "2026-12-15T08:08:11Z",
+   "updated_at": "2026-12-15T09:28:31Z",
+   "place": {
+    "description": "48 km E of Ossora, Russia",
+    "latitude": 59.2538,
+    "longitude": 163.9162,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
+    "record_id": "us7000u6ac"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 27.7
+   }
+  },
+  {
+   "id": "usgs:us7000u6a6",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 97 km WSW of Abra Pampa, Argentina",
+   "occurred_at": "2026-12-15T06:43:48Z",
+   "updated_at": "2026-12-15T09:41:36Z",
+   "place": {
+    "description": "97 km WSW of Abra Pampa, Argentina",
+    "latitude": -22.9821,
+    "longitude": -66.6082,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
+    "record_id": "us7000u6a6"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 235.3
+   }
+  },
+  {
+   "id": "usgs:us7000u6a3",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.3 earthquake, 52 km ENE of Ossora, Russia",
+   "occurred_at": "2026-12-15T06:21:57Z",
+   "updated_at": "2026-12-15T06:38:16Z",
+   "place": {
+    "description": "52 km ENE of Ossora, Russia",
+    "latitude": 59.3804,
+    "longitude": 163.9549,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
+    "record_id": "us7000u6a3"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.3,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u69t",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 125 km WNW of Ternate, Indonesia",
+   "occurred_at": "2026-12-15T05:15:06Z",
+   "updated_at": "2026-12-15T12:49:48Z",
+   "place": {
+    "description": "125 km WNW of Ternate, Indonesia",
+    "latitude": 1.2987,
+    "longitude": 126.378,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
+    "record_id": "us7000u69t"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 39.5
+   }
+  },
+  {
+   "id": "usgs:us7000u699",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 68 km E of Ossora, Russia",
+   "occurred_at": "2026-12-15T02:54:13Z",
+   "updated_at": "2026-12-15T03:07:31Z",
+   "place": {
+    "description": "68 km E of Ossora, Russia",
+    "latitude": 59.3096,
+    "longitude": 164.2648,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
+    "record_id": "us7000u699"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u694",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 14 km W of Sarangani, Philippines",
+   "occurred_at": "2026-12-15T02:25:40Z",
+   "updated_at": "2026-12-15T02:44:54Z",
+   "place": {
+    "description": "14 km W of Sarangani, Philippines",
+    "latitude": 5.4061,
+    "longitude": 125.3333,
+    "scope": "country",
+    "country_code": "ph",
+    "country": "Philippines",
+    "countries": [
+     {
+      "code": "ph",
+      "name": "Philippines"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+    "record_id": "us7000u694"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 77.8
+   }
+  },
+  {
+   "id": "usgs:us7000u693",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 161 km ESE of Taira, Japan",
+   "occurred_at": "2026-12-15T02:19:59Z",
+   "updated_at": "2026-12-15T02:32:36Z",
+   "place": {
+    "description": "161 km ESE of Taira, Japan",
+    "latitude": 26.1751,
+    "longitude": 129.6835,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
+    "record_id": "us7000u693"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "federalregister:2026-25479",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Housing and Urban Development Department): Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date",
+   "occurred_at": "2026-12-15",
+   "published_at": "2026-12-15",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Housing and Urban Development Department",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25479/housing-opportunity-through-modernization-act-implementation-of-sections-102-and-104-further",
+    "record_id": "91 FR 82678"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Final rule; extension of compliance date.",
+    "effective_on": null,
+    "abstract": "This document further extends the compliance date for HUD's final rule entitled Housing Opportunity Through Modernization Act of 2016: Implementation of Sections 102 and 104 (HOTMA final rule) for certain Community Planning and Development (\"CPD\") programs. Specifically, HUD is extending the compliance date for the Housing Opportunities for Persons With AIDS (\"HOPWA\"), Emergency Solution Grants (ESG), and Continuum of Care (CoC) programs (\"CPD programs\") until January 1, 2028. This action is necessary to allow jurisdictions, participants, and grantees additional time for HUD to finalize implementation guidance and for grantees to fully incorporate the new income and asset requirements into their programs."
+   }
+  },
+  {
+   "id": "usgs:us7000u67r",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 292 km E of Levuka, Fiji",
+   "occurred_at": "2026-12-14T23:16:15Z",
+   "updated_at": "2026-12-15T03:51:23Z",
+   "place": {
+    "description": "292 km E of Levuka, Fiji",
+    "latitude": -18.1591,
+    "longitude": -177.9171,
+    "scope": "country",
+    "country_code": "fj",
+    "country": "Fiji",
+    "countries": [
+     {
+      "code": "fj",
+      "name": "Fiji"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67r",
+    "record_id": "us7000u67r"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 576.1
+   }
+  },
+  {
+   "id": "usgs:us7000u67d",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 271 km ESE of Attu Station, Alaska",
+   "occurred_at": "2026-12-14T21:54:24Z",
+   "updated_at": "2026-12-15T08:57:05Z",
+   "place": {
+    "description": "271 km ESE of Attu Station, Alaska",
+    "latitude": 51.6492,
+    "longitude": 176.6571,
+    "scope": "country",
+    "country_code": "us",
+    "country": "United States",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67d",
+    "record_id": "us7000u67d"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u66z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, Mid-Indian Ridge",
+   "occurred_at": "2026-12-14T21:03:25Z",
+   "updated_at": "2026-12-15T00:37:34Z",
+   "place": {
+    "description": "Mid-Indian Ridge",
+    "latitude": -28.6303,
+    "longitude": 74.1408,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
+    "record_id": "us7000u66z"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u66t",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, east of the Kuril Islands",
+   "occurred_at": "2026-12-14T20:42:22Z",
+   "updated_at": "2026-12-14T21:07:11Z",
+   "place": {
+    "description": "east of the Kuril Islands",
+    "latitude": 44.1877,
+    "longitude": 152.7548,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
+    "record_id": "us7000u66t"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u64m",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, Mariana Islands region",
+   "occurred_at": "2026-12-14T16:20:51Z",
+   "updated_at": "2026-12-14T16:50:46Z",
+   "place": {
+    "description": "Mariana Islands region",
+    "latitude": 19.6776,
+    "longitude": 146.1037,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
+    "record_id": "us7000u64m"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 62.4
+   }
+  },
+  {
+   "id": "usgs:us7000u64g",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 103 km SE of Vilyuchinsk, Russia",
+   "occurred_at": "2026-12-14T14:53:24Z",
+   "updated_at": "2026-12-14T15:10:48Z",
+   "place": {
+    "description": "103 km SE of Vilyuchinsk, Russia",
+    "latitude": 52.29,
+    "longitude": 159.5108,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
+    "record_id": "us7000u64g"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mww",
+    "depth_km": 47.5
+   }
+  },
+  {
+   "id": "usgs:us7000u642",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 31 km NNW of Bima, Indonesia",
+   "occurred_at": "2026-12-14T11:06:45Z",
+   "updated_at": "2026-12-14T11:26:13Z",
+   "place": {
+    "description": "31 km NNW of Bima, Indonesia",
+    "latitude": -8.2103,
+    "longitude": 118.5908,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+    "record_id": "us7000u642"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u63y",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.7 earthquake, 46 km ENE of Ossora, Russia",
+   "occurred_at": "2026-12-14T10:08:23Z",
+   "updated_at": "2026-12-15T10:16:57Z",
+   "place": {
+    "description": "46 km ENE of Ossora, Russia",
+    "latitude": 59.4069,
+    "longitude": 163.8266,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
+    "record_id": "us7000u63y"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u63t",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, Carlsberg Ridge",
+   "occurred_at": "2026-12-14T09:00:38Z",
+   "updated_at": "2026-12-14T09:22:22Z",
+   "place": {
+    "description": "Carlsberg Ridge",
+    "latitude": 0.3862,
+    "longitude": 67.2315,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
+    "record_id": "us7000u63t"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u63r",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 211 km SSE of Tateyama, Japan",
+   "occurred_at": "2026-12-14T08:56:37Z",
+   "updated_at": "2026-12-14T09:39:27Z",
+   "place": {
+    "description": "211 km SSE of Tateyama, Japan",
+    "latitude": 33.2576,
+    "longitude": 140.8369,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
+    "record_id": "us7000u63r"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 52.9
+   }
+  },
+  {
+   "id": "usgs:us7000u63p",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 45 km W of San Agustín de Valle Fértil, Argentina",
+   "occurred_at": "2026-12-14T08:49:49Z",
+   "updated_at": "2026-12-14T10:08:42Z",
+   "place": {
+    "description": "45 km W of San Agustín de Valle Fértil, Argentina",
+    "latitude": -30.6321,
+    "longitude": -67.9471,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
+    "record_id": "us7000u63p"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u63h",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 98 km NW of Amagi, Japan",
+   "occurred_at": "2026-12-14T07:01:52Z",
+   "updated_at": "2026-12-14T08:25:20Z",
+   "place": {
+    "description": "98 km NW of Amagi, Japan",
+    "latitude": 28.3407,
+    "longitude": 128.0916,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+    "record_id": "us7000u63h"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 142.7
+   }
+  },
+  {
+   "id": "usgs:us7000u63f",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 236 km E of Inhambane, Mozambique",
+   "occurred_at": "2026-12-14T06:41:29Z",
+   "updated_at": "2026-12-14T07:24:25Z",
+   "place": {
+    "description": "236 km E of Inhambane, Mozambique",
+    "latitude": -23.9656,
+    "longitude": 37.7045,
+    "scope": "country",
+    "country_code": "mz",
+    "country": "Mozambique",
+    "countries": [
+     {
+      "code": "mz",
+      "name": "Mozambique"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
+    "record_id": "us7000u63f"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u639",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 108 km WNW of Gizo, Solomon Islands",
+   "occurred_at": "2026-12-14T04:55:58Z",
+   "updated_at": "2026-12-14T05:12:05Z",
+   "place": {
+    "description": "108 km WNW of Gizo, Solomon Islands",
+    "latitude": -7.5759,
+    "longitude": 156.0153,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
+    "record_id": "us7000u639"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 95.5
+   }
+  },
+  {
+   "id": "usgs:us7000u62v",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, South Sandwich Islands region",
+   "occurred_at": "2026-12-14T03:07:57Z",
+   "updated_at": "2026-12-14T03:26:16Z",
+   "place": {
+    "description": "South Sandwich Islands region",
+    "latitude": -60.3389,
+    "longitude": -25.0963,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v",
+    "record_id": "us7000u62v"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u62m",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 77 km ENE of Hihifo, Tonga",
+   "occurred_at": "2026-12-14T02:09:23Z",
+   "updated_at": "2026-12-14T02:29:20Z",
+   "place": {
+    "description": "77 km ENE of Hihifo, Tonga",
+    "latitude": -15.6923,
+    "longitude": -173.1255,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+    "record_id": "us7000u62m"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "federalregister:2026-25387",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Consumer Financial Protection Bureau): Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+   "occurred_at": "2026-12-14",
+   "published_at": "2026-12-14",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Consumer Financial Protection Bureau",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+    "record_id": "91 FR 82558"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Final rule.",
+    "effective_on": "2027-03-01",
+    "abstract": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates alternative early intervention notice requirements that apply during forbearance. Fourth, it clarifies that servicers must retain records evidencing compliance with Regulation X. Finally, it removes certain COVID-19-related language from Regulation X."
+   }
+  },
+  {
+   "id": "federalregister:2026-25588",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "presidential document",
+   "title": "Executive Order 14442 signed: Protecting Americans From Foreign Extremism",
+   "occurred_at": "2026-12-09",
+   "published_at": "2026-12-15",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "President of the United States",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Executive Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+    "record_id": "91 FR 82959"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Executive Order",
+    "number": "14442",
+    "published": "2026-12-15"
+   }
+  },
+  {
+   "id": "federalregister:2026-25444",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "presidential document",
+   "title": "Executive Order 14441 signed: Providing an Order of Succession Within the Department of Justice",
+   "occurred_at": "2026-12-09",
+   "published_at": "2026-12-14",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "President of the United States",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Executive Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+    "record_id": "91 FR 82639"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Executive Order",
+    "number": "14441",
+    "published": "2026-12-14"
+   }
+  }
+ ]
+}

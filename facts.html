@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ActualNews · Facts</title>
+<meta name="description" content="Only what actually happened: measured and recorded facts, each linked to its primary record, by place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #111111; --muted: #5C5C57; --line: #E2E2DC; --paper: #F7F7F4; --card: #FFFFFF;
+    --m-bg: #E6EEF9; --m-fg: #174EA6; --r-bg: #E7F4EC; --r-fg: #0B6B3A;
+    --warn-bg: #FDF0D5; --warn-fg: #7A4A00;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Inter Tight', system-ui, sans-serif; font-size: 15px; line-height: 1.45; }
+  main { max-width: 800px; margin: 0 auto; padding: 0 16px 80px; }
+  header { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+  h1 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+  .promise { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+  .mono { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; color: var(--muted); }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; padding: 18px 0; align-items: end; }
+  .controls label { display: flex; flex-direction: column; gap: 4px; flex: 1 1 240px; }
+  .controls label.small { flex: 0 1 180px; }
+  input, select { height: 44px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 6px; background: var(--card); font: inherit; font-size: 16px; font-weight: 500; color: var(--ink); width: 100%; }
+  .notice { margin: 0 0 14px; padding: 10px 12px; border-radius: 6px; background: var(--warn-bg); color: var(--warn-fg); font-size: 14px; }
+  .notice.plain { background: transparent; color: var(--muted); padding: 0; }
+  section { margin-top: 22px; }
+  h2 { margin: 0 0 8px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; font-weight: 500; color: var(--muted); text-transform: uppercase; }
+  .fact { padding: 14px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .badge { padding: 3px 7px; border-radius: 4px; font-size: 11px; font-weight: 500; letter-spacing: 0.04em; cursor: help; }
+  .badge.measured { background: var(--m-bg); color: var(--m-fg); }
+  .badge.recorded { background: var(--r-bg); color: var(--r-fg); }
+  .title { margin: 0; font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; overflow-wrap: break-word; hyphens: auto; }
+  .source a { color: var(--ink); font-weight: 500; }
+  .empty { padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); }
+  details summary { cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; padding: 6px 0; }
+  .pager { display: flex; justify-content: space-between; gap: 10px; margin-top: 28px; }
+  .pager button { height: 44px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 6px; background: var(--card); font: inherit; font-size: 14px; font-weight: 500; color: var(--ink); cursor: pointer; }
+  .pager button:disabled { border-color: var(--line); color: var(--muted); cursor: default; }
+  footer { margin-top: 40px; display: flex; flex-direction: column; gap: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ActualNews</h1>
+    <p class="promise">Only what actually happened. Each fact is measured by an instrument or is itself an official record, and links to that record.</p>
+  </header>
+
+  <div class="controls">
+    <label><span class="mono">YOUR PLACE</span>
+      <input id="place" list="places" placeholder="Type a country or UK nation" autocomplete="off">
+      <datalist id="places"></datalist>
+    </label>
+    <label class="small"><span class="mono">EDITION</span>
+      <select id="edition"></select>
+    </label>
+  </div>
+
+  <div id="notices"></div>
+  <p id="count" class="mono"></p>
+  <div id="content"><p class="empty">Loading…</p></div>
+  <nav class="pager" aria-label="Editions">
+    <button id="older" type="button" disabled>← Older edition</button>
+    <button id="newer" type="button" disabled>Newer edition →</button>
+  </nav>
+
+  <footer class="mono" id="sources"></footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var TRACE = {
+    measured: ["MEASURED", "An instrument recorded it. Nobody chose the words."],
+    recorded: ["RECORDED", "The record is the event: a law, rule or signed act, linked to the official publication."]
+  };
+  var DATE_LABEL = { law: "Royal Assent", "presidential document": "Signed", regulation: "Published" };
+  var state = { places: [], index: [], edition: null, place: null };
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function load(url) {
+    return fetch(url, { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error(url + ": " + r.status);
+      return r.json();
+    });
+  }
+  function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+  function recall(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+
+  var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function fmtDate(iso) {
+    var d = iso.slice(0, 10).split("-");
+    var out = (+d[2]) + " " + MONTHS[+d[1] - 1] + " " + d[0];
+    if (iso.length > 10) out += ", " + iso.slice(11, 16) + " UTC";
+    return out;
+  }
+
+  function placeLabel(p) { return p.admin1 ? p.admin1 + " (" + p.name + ")" : p.name; }
+  function findPlace(text) {
+    text = (text || "").trim().toLowerCase();
+    for (var i = 0; i < state.places.length; i++) if (placeLabel(state.places[i]).toLowerCase() === text) return state.places[i];
+    for (i = 0; i < state.places.length; i++) {
+      var p = state.places[i];
+      if ((p.admin1 || p.name).toLowerCase() === text) return p;
+    }
+    return null;
+  }
+
+  function concerns(fact, p) {
+    var codes = (fact.place.countries || []).map(function (c) { return c.code; });
+    if (codes.indexOf(p.code) < 0) return false;
+    if (!p.admin1) return true; // a country sees everything in it, nations included
+    return !fact.place.admin1 || fact.place.admin1 === p.admin1; // a nation sees its own facts and UK-wide ones
+  }
+
+  function renderFact(f) {
+    var box = el("article", "fact");
+    var meta = el("div", "meta");
+    var t = TRACE[f.trace] || [f.trace.toUpperCase(), ""];
+    var badge = el("span", "badge " + f.trace, t[0]);
+    badge.title = t[1];
+    meta.appendChild(badge);
+    var d = f.details || {};
+    var label = d.date_label || DATE_LABEL[f.kind]; // a source can name its own event (e.g. "Promulgated")
+    var when = (label ? label + " " : "") + fmtDate(f.occurred_at);
+    if (f.published_at && f.published_at.slice(0, 10) !== f.occurred_at.slice(0, 10)) when += " · published " + fmtDate(f.published_at);
+    meta.appendChild(el("span", "mono", when));
+    var where = f.place.admin1 || f.place.country || f.place.description;
+    if (f.kind === "earthquake") where = f.place.scope === "worldwide" ? f.place.description : (f.place.countries || []).map(function (c) { return c.name; }).join(" / ");
+    meta.appendChild(el("span", "mono", where.toUpperCase()));
+    box.appendChild(meta);
+    var title = el("p", "title", f.title);
+    if (d.title_language) title.lang = d.title_language; // official title kept in its own language
+    box.appendChild(title);
+
+    var facts = [];
+    if (f.institution) facts.push(f.institution);
+    if (d.depth_km != null) facts.push("Depth " + d.depth_km + " km");
+    if (d.effective_on) facts.push("Takes effect " + fmtDate(d.effective_on));
+    if (d.in_force_on) facts.push("Enters into force " + fmtDate(d.in_force_on));
+    if (d.long_title) facts.push(d.long_title);
+    if (d.citation) facts.push(d.citation);
+    if (d.title_language === "de") facts.push("Official title in German");
+    if (facts.length) box.appendChild(el("div", "mono", facts.join(" · ")));
+
+    var src = el("div", "mono source");
+    var a = el("a", null, "Open record ↗");
+    a.href = f.source.url; a.target = "_blank"; a.rel = "noopener";
+    src.appendChild(a);
+    src.appendChild(document.createTextNode(" · " + f.source.name + " " + f.source.record_id + " · "));
+    var conf = el("span", null, "Confidence " + f.confidence);
+    conf.title = f.confidence_reason; conf.style.cursor = "help";
+    src.appendChild(conf);
+    box.appendChild(src);
+    return box;
+  }
+
+  function section(title, facts, emptyText) {
+    var s = el("section");
+    s.appendChild(el("h2", null, title));
+    if (!facts.length) s.appendChild(el("p", "empty", emptyText));
+    facts.forEach(function (f) { s.appendChild(renderFact(f)); });
+    return s;
+  }
+
+  function render() {
+    var ed = state.edition, p = state.place;
+    var notices = document.getElementById("notices");
+    var content = document.getElementById("content");
+    notices.textContent = ""; content.textContent = "";
+    if (!ed) { document.getElementById("count").textContent = ""; document.getElementById("sources").textContent = ""; return; }
+
+    ed.sources.filter(function (s) { return !s.ok; }).forEach(function (s) {
+      notices.appendChild(el("p", "notice", "Source temporarily missing in this edition: " + s.description + "."));
+    });
+
+    var all = ed.facts;
+    var nM = all.filter(function (f) { return f.trace === "measured"; }).length;
+    document.getElementById("count").textContent =
+      "EDITION " + fmtDate(ed.edition).toUpperCase() + " · " + all.length + " NEW FACTS · " + nM + " MEASURED · " + (all.length - nM) + " RECORDED";
+
+    var here = [], world = [], rest = [];
+    all.forEach(function (f) {
+      if (p && concerns(f, p)) here.push(f);
+      else if (f.place.scope === "worldwide") world.push(f);
+      else rest.push(f);
+    });
+
+    if (p) {
+      var covering = ed.sources.filter(function (s) { return s.trace === "recorded" && s.covers.indexOf(p.code) >= 0; });
+      var national = covering.some(function (s) { return s.national !== false; }); // older editions lack the flag
+      if (!national) notices.appendChild(el("p", "notice plain",
+        "No national official sources connected for " + p.name + " yet, so its own laws, rulings and decisions are missing here." +
+        (covering.length ? " EU legislation that applies there is included." : "") + " Earthquakes are covered everywhere."));
+      content.appendChild(section("In " + placeLabel(p), here, "Nothing new recorded for " + (p.admin1 || p.name) + " in this edition."));
+    }
+    content.appendChild(section("Worldwide", world, "Nothing new recorded worldwide in this edition."));
+
+    var det = el("details");
+    if (!p) det.open = true;
+    det.appendChild(el("summary", null, (p ? "Rest of the world" : "By country") + " (" + rest.length + ")"));
+    rest.forEach(function (f) { det.appendChild(renderFact(f)); });
+    var restSection = el("section"); restSection.appendChild(det);
+    content.appendChild(restSection);
+
+    var foot = document.getElementById("sources");
+    foot.textContent = "";
+    foot.appendChild(el("div", null, "SOURCES IN THIS EDITION"));
+    ed.sources.forEach(function (s) {
+      foot.appendChild(el("div", null, (s.ok ? "✓ " : "✗ ") + s.description));
+    });
+    foot.appendChild(el("div", null, "Left out on purpose: statements, plans, forecasts, model output, news reports."));
+  }
+
+  // Past editions: the index counts each edition's facts per place ("de", "gb/Wales"), so the
+  // picker can say how many facts an edition holds for the reader's place without loading it.
+  function countFor(entry, p) {
+    if (!p || !entry.places) return entry.count + " new";
+    var n = entry.places[p.code] || 0;
+    if (p.admin1) { // a nation sees its own facts plus the country-wide ones, as in concerns()
+      var others = 0;
+      for (var k in entry.places) if (k.indexOf(p.code + "/") === 0 && k !== p.code + "/" + p.admin1) others += entry.places[k];
+      n -= others;
+    }
+    return n + " for " + (p.admin1 || p.name);
+  }
+  function labelEditions() {
+    var sel = document.getElementById("edition");
+    for (var i = 0; i < sel.options.length; i++) {
+      sel.options[i].textContent = fmtDate(state.index[i].date) + " · " + countFor(state.index[i], state.place);
+    }
+  }
+  function position(date) {
+    for (var i = 0; i < state.index.length; i++) if (state.index[i].date === date) return i;
+    return -1;
+  }
+  function selectEdition(date) {
+    var i = position(date);
+    if (i < 0) i = 0; // unknown date in the link: show the newest edition
+    date = state.index[i].date;
+    document.getElementById("edition").value = date;
+    document.getElementById("older").disabled = i >= state.index.length - 1; // index is newest first
+    document.getElementById("newer").disabled = i <= 0;
+    try { history.replaceState(null, "", i === 0 ? location.pathname + location.search : "#" + date); } catch (e) {}
+    return load("editions/" + date + ".json").then(function (ed) { state.edition = ed; render(); }).catch(function (e) {
+      state.edition = null; render();
+      document.getElementById("content").appendChild(el("p", "notice", "Could not load the edition of " + fmtDate(date) + ": " + e.message));
+    });
+  }
+  function step(delta) {
+    var i = position(state.edition ? state.edition.edition : "") + delta;
+    if (i >= 0 && i < state.index.length) selectEdition(state.index[i].date).then(function () { window.scrollTo(0, 0); });
+  }
+
+  function setPlace(p) {
+    state.place = p;
+    store("an-place", p ? placeLabel(p) : "");
+    labelEditions();
+    render();
+  }
+
+  Promise.all([load("places.json"), load("editions/index.json")]).then(function (res) {
+    var places = res[0];
+    state.places = places.admin1.concat(places.countries);
+    var dl = document.getElementById("places");
+    state.places.forEach(function (p) { var o = el("option"); o.value = placeLabel(p); dl.appendChild(o); });
+
+    state.index = res[1];
+    var sel = document.getElementById("edition");
+    state.index.forEach(function (e) { var o = el("option"); o.value = e.date; sel.appendChild(o); });
+    sel.addEventListener("change", function () { selectEdition(sel.value); });
+    document.getElementById("older").addEventListener("click", function () { step(1); });
+    document.getElementById("newer").addEventListener("click", function () { step(-1); });
+    window.addEventListener("hashchange", function () { selectEdition(location.hash.slice(1)); });
+
+    var input = document.getElementById("place");
+    var saved = findPlace(recall("an-place"));
+    if (saved) { input.value = placeLabel(saved); state.place = saved; }
+    input.addEventListener("change", function () { setPlace(findPlace(input.value)); });
+    labelEditions();
+
+    if (!state.index.length) { document.getElementById("content").textContent = "No editions yet."; return; }
+    return selectEdition(location.hash.slice(1)); // a link to a past edition: facts.html#2026-12-14
+  }).catch(function (e) {
+    var c = document.getElementById("content"); c.textContent = "";
+    c.appendChild(el("p", "notice", "Could not load the facts: " + e.message));
+  });
+})();
+</script>
+</body>
+</html>
