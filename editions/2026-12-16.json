@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "edition": "2026-12-16",
- "generated_at": "2026-12-16T02:26:41Z",
+ "generated_at": "2026-12-16T17:13:39Z",
  "sources": [
   {
    "key": "usgs",
@@ -22,7 +22,7 @@
    ],
    "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
    "ok": true,
-   "count": 1,
+   "count": 4,
    "national": true
   },
   {
@@ -33,7 +33,7 @@
    ],
    "description": "US presidential documents and significant final rules (Federal Register)",
    "ok": true,
-   "count": 31,
+   "count": 33,
    "national": true
   },
   {
@@ -81,11 +81,355 @@
    ],
    "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "national": false
   }
  ],
  "facts": [
+  {
+   "id": "usgs:us7000u6iq",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 27 km E of Marihatag, Philippines",
+   "occurred_at": "2026-12-16T11:51:36Z",
+   "updated_at": "2026-12-16T12:07:56Z",
+   "place": {
+    "description": "27 km E of Marihatag, Philippines",
+    "latitude": 8.7919,
+    "longitude": 126.5443,
+    "scope": "country",
+    "country_code": "ph",
+    "country": "Philippines",
+    "countries": [
+     {
+      "code": "ph",
+      "name": "Philippines"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
+    "record_id": "us7000u6iq"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6ik",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, southeast of Easter Island",
+   "occurred_at": "2026-12-16T10:53:59Z",
+   "updated_at": "2026-12-16T11:15:52Z",
+   "place": {
+    "description": "southeast of Easter Island",
+    "latitude": -35.9789,
+    "longitude": -100.7414,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+    "record_id": "us7000u6ik"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6ij",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 22 km NNE of Sincik, Turkey",
+   "occurred_at": "2026-12-16T10:45:38Z",
+   "updated_at": "2026-12-16T11:08:19Z",
+   "place": {
+    "description": "22 km NNE of Sincik, Turkey",
+    "latitude": 38.2096,
+    "longitude": 38.7375,
+    "scope": "country",
+    "country_code": "tr",
+    "country": "Turkey",
+    "countries": [
+     {
+      "code": "tr",
+      "name": "Turkey"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
+    "record_id": "us7000u6ij"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mwr",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6ih",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 198 km SSW of Panguna, Papua New Guinea",
+   "occurred_at": "2026-12-16T10:30:51Z",
+   "updated_at": "2026-12-16T15:16:21Z",
+   "place": {
+    "description": "198 km SSW of Panguna, Papua New Guinea",
+    "latitude": -7.9496,
+    "longitude": 154.7383,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
+    "record_id": "us7000u6ih"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6ia",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, 277 km SSW of Severo-Kuril’sk, Russia",
+   "occurred_at": "2026-12-16T09:47:06Z",
+   "updated_at": "2026-12-16T10:44:07Z",
+   "place": {
+    "description": "277 km SSW of Severo-Kuril’sk, Russia",
+    "latitude": 48.4697,
+    "longitude": 154.3261,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
+    "record_id": "us7000u6ia"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 82.0
+   }
+  },
+  {
+   "id": "usgs:us7000u6hu",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 3 km E of Kimbe, Papua New Guinea",
+   "occurred_at": "2026-12-16T08:09:02Z",
+   "updated_at": "2026-12-16T08:38:14Z",
+   "place": {
+    "description": "3 km E of Kimbe, Papua New Guinea",
+    "latitude": -5.5514,
+    "longitude": 150.1676,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu",
+    "record_id": "us7000u6hu"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 106.6
+   }
+  },
+  {
+   "id": "usgs:us7000u6hb",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.4 earthquake, 91 km SW of El Palmarcito, Mexico",
+   "occurred_at": "2026-12-16T05:59:49Z",
+   "updated_at": "2026-12-16T08:07:21Z",
+   "place": {
+    "description": "91 km SW of El Palmarcito, Mexico",
+    "latitude": 14.994,
+    "longitude": -93.887,
+    "scope": "country",
+    "country_code": "mx",
+    "country": "Mexico",
+    "countries": [
+     {
+      "code": "mx",
+      "name": "Mexico"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+    "record_id": "us7000u6hb"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.4,
+    "magnitude_type": "mww",
+    "depth_km": 47.6
+   }
+  },
+  {
+   "id": "usgs:us7000u6h6",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, 150 km ENE of Santa Cruz das Flores, Portugal",
+   "occurred_at": "2026-12-16T04:53:17Z",
+   "updated_at": "2026-12-16T05:10:56Z",
+   "place": {
+    "description": "150 km ENE of Santa Cruz das Flores, Portugal",
+    "latitude": 40.0722,
+    "longitude": -29.559,
+    "scope": "country",
+    "country_code": "pt",
+    "country": "Portugal",
+    "countries": [
+     {
+      "code": "pt",
+      "name": "Portugal"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
+    "record_id": "us7000u6h6"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6gr",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 120 km WSW of Santiago de Cao, Peru",
+   "occurred_at": "2026-12-16T02:43:53Z",
+   "updated_at": "2026-12-16T03:03:13Z",
+   "place": {
+    "description": "120 km WSW of Santiago de Cao, Peru",
+    "latitude": -8.4169,
+    "longitude": -80.2337,
+    "scope": "country",
+    "country_code": "pe",
+    "country": "Peru",
+    "countries": [
+     {
+      "code": "pe",
+      "name": "Peru"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr",
+    "record_id": "us7000u6gr"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u6gh",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, south of the Fiji Islands",
+   "occurred_at": "2026-12-16T02:03:39Z",
+   "updated_at": "2026-12-16T02:32:04Z",
+   "place": {
+    "description": "south of the Fiji Islands",
+    "latitude": -24.3212,
+    "longitude": 179.7991,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh",
+    "record_id": "us7000u6gh"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 532.1
+   }
+  },
   {
    "id": "usgs:us7000u6fx",
    "trace": "measured",
@@ -93,7 +437,7 @@
    "kind": "earthquake",
    "title": "Magnitude 5.7 earthquake, Bonin Islands, Japan region",
    "occurred_at": "2026-12-16T01:00:48Z",
-   "updated_at": "2026-12-16T02:23:31Z",
+   "updated_at": "2026-12-16T03:08:41Z",
    "place": {
     "description": "Bonin Islands, Japan region",
     "latitude": 27.4159,
@@ -112,6 +456,216 @@
     "magnitude": 5.7,
     "magnitude_type": "mww",
     "depth_km": 567.1
+   }
+  },
+  {
+   "id": "federalregister:2026-25681",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "presidential document",
+   "title": "Memorandum signed: Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "President of the United States",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Memorandum",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas",
+    "record_id": "91 FR 83173"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Memorandum",
+    "number": null,
+    "published": "2026-12-16"
+   }
+  },
+  {
+   "id": "eur-lex:32026L2727",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU directive signed: Council Directive (EU) 2026/2727 of 14 December 2026 amending Directive (EU) 2015/637 on the coordination and cooperation measures to facilitate consular protection for unrepresented citizens of the Union in third countries and Directive (EU) 2019/997 establishing an EU Emergency Travel Document",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/dir/2026/2727/oj",
+    "record_id": "32026L2727"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (directive)",
+    "in_force_on": "2027-01-05",
+    "date_label": "Published"
+   }
+  },
+  {
+   "id": "usgs:us7000u6fb",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 25 km E of Lata, Solomon Islands",
+   "occurred_at": "2026-12-15T22:23:24Z",
+   "updated_at": "2026-12-16T03:06:28Z",
+   "place": {
+    "description": "25 km E of Lata, Solomon Islands",
+    "latitude": -10.7089,
+    "longitude": 166.0309,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb",
+    "record_id": "us7000u6fb"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 96.4
    }
   },
   {
@@ -1323,6 +1877,108 @@
    }
   },
   {
+   "id": "legislation.gov.uk:ukpga/2026/31",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Armed Forces Act 2026 receives Royal Assent",
+   "occurred_at": "2026-12-14",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "country",
+    "description": "United Kingdom",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Parliament",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "Act of Parliament",
+    "url": "https://www.legislation.gov.uk/ukpga/2026/31",
+    "record_id": "ukpga/2026/31"
+   },
+   "confidence": 99,
+   "confidence_reason": "the Act as published on the official legislation database",
+   "details": {
+    "record_type": "Act of Parliament",
+    "long_title": "An Act to continue the Armed Forces Act 2006; to amend that Act and other enactments relating to the armed forces; to make provision about the reserve forces; to make provision about visiting forces; to make provision about the Ministry of Defence Police; to make provision about the defence functions of the Oil and Pipelines Agency; to make provision about the protection of military remains; and for connected purposes."
+   }
+  },
+  {
+   "id": "legislation.gov.uk:ukpga/2026/30",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Church Appointments (Repeal of Discriminatory Provision) Act 2026 receives Royal Assent",
+   "occurred_at": "2026-12-14",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "country",
+    "description": "United Kingdom",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Parliament",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "Act of Parliament",
+    "url": "https://www.legislation.gov.uk/ukpga/2026/30",
+    "record_id": "ukpga/2026/30"
+   },
+   "confidence": 99,
+   "confidence_reason": "the Act as published on the official legislation database",
+   "details": {
+    "record_type": "Act of Parliament",
+    "long_title": "An Act to repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments."
+   }
+  },
+  {
+   "id": "legislation.gov.uk:ukpga/2026/29",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Sporting Events Act 2026 receives Royal Assent",
+   "occurred_at": "2026-12-14",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "country",
+    "description": "United Kingdom",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Parliament",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "Act of Parliament",
+    "url": "https://www.legislation.gov.uk/ukpga/2026/29",
+    "record_id": "ukpga/2026/29"
+   },
+   "confidence": 99,
+   "confidence_reason": "the Act as published on the official legislation database",
+   "details": {
+    "record_type": "Act of Parliament",
+    "long_title": "An Act to make provision for enabling a common set of legislative provisions to be applied to major sporting events held in the United Kingdom; to confer power to provide financial assistance in relation to sporting events held in England, Scotland or Northern Ireland; and for connected purposes."
+   }
+  },
+  {
    "id": "federalregister:2026-25387",
    "trace": "recorded",
    "status": "completed",
@@ -1356,6 +2012,41 @@
     "action": "Final rule.",
     "effective_on": "2027-03-01",
     "abstract": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates alternative early intervention notice requirements that apply during forbearance. Fourth, it clarifies that servicers must retain records evidencing compliance with Regulation X. Finally, it removes certain COVID-19-related language from Regulation X."
+   }
+  },
+  {
+   "id": "federalregister:2026-25680",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "presidential document",
+   "title": "Executive Order 14443 signed: Establishing the National Compact To Defeat Violent Crime",
+   "occurred_at": "2026-12-10",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "President of the United States",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Executive Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+    "record_id": "91 FR 83169"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Executive Order",
+    "number": "14443",
+    "published": "2026-12-16"
    }
   },
   {
