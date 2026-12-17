@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-17",
+ "generated_at": "2026-12-17T12:56:05Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 111,
+   "national": true
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 31,
+   "national": true
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 14,
+   "national": true
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 10,
+   "national": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u6s0",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 167 km SSE of King Cove, Alaska",
+   "occurred_at": "2026-12-17T10:25:11Z",
+   "updated_at": "2026-12-17T11:00:38Z",
+   "place": {
+    "description": "167 km SSE of King Cove, Alaska",
+    "latitude": 53.7164,
+    "longitude": -161.1537,
+    "scope": "country",
+    "country_code": "us",
+    "country": "United States",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0",
+    "record_id": "us7000u6s0"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6rt",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 174 km SSE of Alo, Wallis and Futuna",
+   "occurred_at": "2026-12-17T09:27:56Z",
+   "updated_at": "2026-12-17T09:45:52Z",
+   "place": {
+    "description": "174 km SSE of Alo, Wallis and Futuna",
+    "latitude": -15.7773,
+    "longitude": -177.5108,
+    "scope": "country",
+    "country_code": "wf",
+    "country": "Wallis and Futuna",
+    "countries": [
+     {
+      "code": "wf",
+      "name": "Wallis and Futuna"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt",
+    "record_id": "us7000u6rt"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 419.0
+   }
+  },
+  {
+   "id": "usgs:us7000u6rk",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, south of Africa",
+   "occurred_at": "2026-12-17T08:18:47Z",
+   "updated_at": "2026-12-17T08:36:11Z",
+   "place": {
+    "description": "south of Africa",
+    "latitude": -52.726,
+    "longitude": 25.7779,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
+    "record_id": "us7000u6rk"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/383",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Reform der Notfallversorgung",
+   "occurred_at": "2026-12-17",
+   "published_at": "2026-12-17",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/383",
+    "record_id": "bgbl-1/2026/383"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 383 vom 17.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Gesundheit",
+    "subject": "Ergänzende Vorschriften zur Krankenversicherung; Künstlersozialversicherung; Genehmigungs- und überwachungsbedürftige Anlagen; Landwirte; Krankheitsbekämpfung, Impfwesen; Versicherungsaufsichtsrecht; Apotheken- und Arzneimittelwesen, Gifte; Arbeitsvertragsrecht; Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "usgs:us7000u6nv",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 55 km ENE of Ossora, Russia",
+   "occurred_at": "2026-12-16T23:36:59Z",
+   "updated_at": "2026-12-17T00:06:25Z",
+   "place": {
+    "description": "55 km ENE of Ossora, Russia",
+    "latitude": 59.4585,
+    "longitude": 163.9458,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
+    "record_id": "us7000u6nv"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6me",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.7 earthquake, Rat Islands, Aleutian Islands, Alaska",
+   "occurred_at": "2026-12-16T21:13:02Z",
+   "updated_at": "2026-12-17T09:23:03Z",
+   "place": {
+    "description": "Rat Islands, Aleutian Islands, Alaska",
+    "latitude": 52.3539,
+    "longitude": 178.2,
+    "scope": "country",
+    "country_code": "us",
+    "country": "United States",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+    "record_id": "us7000u6me"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "depth_km": 146
+   }
+  },
+  {
+   "id": "usgs:us7000u6md",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 58 km ENE of Ossora, Russia",
+   "occurred_at": "2026-12-16T21:05:28Z",
+   "updated_at": "2026-12-17T00:06:27Z",
+   "place": {
+    "description": "58 km ENE of Ossora, Russia",
+    "latitude": 59.5079,
+    "longitude": 163.9544,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md",
+    "record_id": "us7000u6md"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6m1",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 64 km NE of Ossora, Russia",
+   "occurred_at": "2026-12-16T20:49:27Z",
+   "updated_at": "2026-12-16T21:12:01Z",
+   "place": {
+    "description": "64 km NE of Ossora, Russia",
+    "latitude": 59.5955,
+    "longitude": 163.9877,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
+    "record_id": "us7000u6m1"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6k3",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 268 km SSW of Severo-Kuril’sk, Russia",
+   "occurred_at": "2026-12-16T17:27:26Z",
+   "updated_at": "2026-12-16T18:22:00Z",
+   "place": {
+    "description": "268 km SSW of Severo-Kuril’sk, Russia",
+    "latitude": 48.4266,
+    "longitude": 154.79,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
+    "record_id": "us7000u6k3"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 62.8
+   }
+  },
+  {
+   "id": "federalregister:2026-25792",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "presidential document",
+   "title": "Executive Order 14444 signed: Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+   "occurred_at": "2026-12-11",
+   "published_at": "2026-12-17",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "President of the United States",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Executive Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+    "record_id": "91 FR 83711"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Executive Order",
+    "number": "14444",
+    "published": "2026-12-17"
+   }
+  }
+ ]
+}
