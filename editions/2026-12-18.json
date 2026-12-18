@@ -1,0 +1,756 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-18",
+ "generated_at": "2026-12-18T12:33:53Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 114,
+   "national": true
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 31,
+   "national": true
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 14,
+   "national": true
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 11,
+   "national": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u71v",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 48 km SE of San Pedro de Atacama, Chile",
+   "occurred_at": "2026-12-18T10:29:22Z",
+   "updated_at": "2026-12-18T12:06:22Z",
+   "place": {
+    "description": "48 km SE of San Pedro de Atacama, Chile",
+    "latitude": -23.1834,
+    "longitude": -67.831,
+    "scope": "country",
+    "country_code": "cl",
+    "country": "Chile",
+    "countries": [
+     {
+      "code": "cl",
+      "name": "Chile"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
+    "record_id": "us7000u71v"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 119.6
+   }
+  },
+  {
+   "id": "usgs:us7000u71r",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 296 km S of Sigatoka, Fiji",
+   "occurred_at": "2026-12-18T10:13:23Z",
+   "updated_at": "2026-12-18T12:20:40Z",
+   "place": {
+    "description": "296 km S of Sigatoka, Fiji",
+    "latitude": -20.8146,
+    "longitude": 177.2728,
+    "scope": "country",
+    "country_code": "fj",
+    "country": "Fiji",
+    "countries": [
+     {
+      "code": "fj",
+      "name": "Fiji"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
+    "record_id": "us7000u71r"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u71l",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 180 km S of Lata, Solomon Islands",
+   "occurred_at": "2026-12-18T08:57:58Z",
+   "updated_at": "2026-12-18T09:13:34Z",
+   "place": {
+    "description": "180 km S of Lata, Solomon Islands",
+    "latitude": -12.3537,
+    "longitude": 165.7096,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
+    "record_id": "us7000u71l"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6yx",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.9 earthquake, 76 km SSW of Ende, Indonesia",
+   "occurred_at": "2026-12-18T07:06:48Z",
+   "updated_at": "2026-12-18T09:52:28Z",
+   "place": {
+    "description": "76 km SSW of Ende, Indonesia",
+    "latitude": -9.4871,
+    "longitude": 121.3981,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+    "record_id": "us7000u6yx"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "depth_km": 104.5
+   }
+  },
+  {
+   "id": "usgs:us7000u6yw",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, south of the Fiji Islands",
+   "occurred_at": "2026-12-18T06:52:10Z",
+   "updated_at": "2026-12-18T07:08:22Z",
+   "place": {
+    "description": "south of the Fiji Islands",
+    "latitude": -24.3155,
+    "longitude": -179.9781,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw",
+    "record_id": "us7000u6yw"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 523.5
+   }
+  },
+  {
+   "id": "usgs:us7000u6ye",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 98 km WNW of Kirakira, Solomon Islands",
+   "occurred_at": "2026-12-18T04:21:35Z",
+   "updated_at": "2026-12-18T04:34:40Z",
+   "place": {
+    "description": "98 km WNW of Kirakira, Solomon Islands",
+    "latitude": -10.2636,
+    "longitude": 161.043,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye",
+    "record_id": "us7000u6ye"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 59.6
+   }
+  },
+  {
+   "id": "usgs:us7000u6ya",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 52 km ENE of Ossora, Russia",
+   "occurred_at": "2026-12-18T03:45:23Z",
+   "updated_at": "2026-12-18T04:01:33Z",
+   "place": {
+    "description": "52 km ENE of Ossora, Russia",
+    "latitude": 59.3649,
+    "longitude": 163.9563,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
+    "record_id": "us7000u6ya"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6y7",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 59 km ENE of Ossora, Russia",
+   "occurred_at": "2026-12-18T03:11:21Z",
+   "updated_at": "2026-12-18T03:24:46Z",
+   "place": {
+    "description": "59 km ENE of Ossora, Russia",
+    "latitude": 59.425,
+    "longitude": 164.0558,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
+    "record_id": "us7000u6y7"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6xp",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 277 km SSW of Ambon, Indonesia",
+   "occurred_at": "2026-12-18T01:40:56Z",
+   "updated_at": "2026-12-18T01:58:25Z",
+   "place": {
+    "description": "277 km SSW of Ambon, Indonesia",
+    "latitude": -5.932,
+    "longitude": 127.0568,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
+    "record_id": "us7000u6xp"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "federalregister:2026-25784",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Environmental Protection Agency): Interstate Transport Plan Review for the 2015 Ozone NAAQS",
+   "occurred_at": "2026-12-18",
+   "published_at": "2026-12-18",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Environmental Protection Agency",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs",
+    "record_id": "91 FR 83742"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Final rule.",
+    "effective_on": "2027-01-19",
+    "abstract": "Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions regarding interstate transport for the 2015 8-hour ozone National Ambient Air Quality Standards (NAAQS) from Alabama, Arizona, Kentucky, Minnesota, Mississippi, Nevada, New Mexico, and Tennessee. This action also withdraws previously proposed error-correction actions related to interstate transport obligations for Iowa and Kansas and SIP disapproval actions for Tennessee, New Mexico, and Arizona. The \"good neighbor\" or \"interstate transport\" provision requires that each SIP contain adequate provisions to prohibit emissions from within the State from significantly contributing to nonattainment or interfering with maintenance of the NAAQS in other States. This action resolves these 10 States' obligations to eliminate significant contribution to nonattainment or interference with maintenance of the 2015 8-hour ozone NAAQS in other States."
+   }
+  },
+  {
+   "id": "usgs:usd001616m",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, South Sandwich Islands region",
+   "occurred_at": "2026-12-17T18:57:20Z",
+   "updated_at": "2026-12-17T19:27:58Z",
+   "place": {
+    "description": "South Sandwich Islands region",
+    "latitude": -58.9473,
+    "longitude": -25.6355,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m",
+    "record_id": "usd001616m"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 103.6
+   }
+  },
+  {
+   "id": "usgs:us7000u6uf",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, Bonin Islands, Japan region",
+   "occurred_at": "2026-12-17T16:53:14Z",
+   "updated_at": "2026-12-17T17:11:44Z",
+   "place": {
+    "description": "Bonin Islands, Japan region",
+    "latitude": 27.964,
+    "longitude": 139.6236,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf",
+    "record_id": "us7000u6uf"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 511.1
+   }
+  },
+  {
+   "id": "usgs:us7000u6td",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 94 km N of Ruteng, Indonesia",
+   "occurred_at": "2026-12-17T15:42:26Z",
+   "updated_at": "2026-12-17T16:00:02Z",
+   "place": {
+    "description": "94 km N of Ruteng, Indonesia",
+    "latitude": -7.7548,
+    "longitude": 120.4365,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
+    "record_id": "us7000u6td"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u6t1",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 80 km N of Ruteng, Indonesia",
+   "occurred_at": "2026-12-17T14:36:57Z",
+   "updated_at": "2026-12-17T15:11:52Z",
+   "place": {
+    "description": "80 km N of Ruteng, Indonesia",
+    "latitude": -7.8869,
+    "longitude": 120.3596,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1",
+    "record_id": "us7000u6t1"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 13.1
+   }
+  },
+  {
+   "id": "eur-lex:32026R2825",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2825 of the European Parliament and of the Council of 16 December 2026 amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-18",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2825/oj",
+    "record_id": "32026R2825"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2026-12-19",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "usgs:aka2026ynckye",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 235 km W of Adak, Alaska",
+   "occurred_at": "2026-12-11T22:26:26Z",
+   "updated_at": "2026-12-17T22:54:25Z",
+   "place": {
+    "description": "235 km W of Adak, Alaska",
+    "latitude": 51.509,
+    "longitude": -179.989,
+    "scope": "country",
+    "country_code": "us",
+    "country": "United States",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynckye",
+    "record_id": "aka2026ynckye"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "ml",
+    "depth_km": 5
+   }
+  }
+ ]
+}

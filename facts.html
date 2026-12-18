@@ -53,7 +53,7 @@
 
   <div class="controls">
     <label><span class="mono">YOUR PLACE</span>
-      <input id="place" list="places" placeholder="Type a country or UK nation" autocomplete="off">
+      <input id="place" list="places" placeholder="Type a country, UK nation or UK council" autocomplete="off">
       <datalist id="places"></datalist>
     </label>
     <label class="small"><span class="mono">EDITION</span>
@@ -80,7 +80,7 @@
     recorded: ["RECORDED", "The record is the event: a law, rule or signed act, linked to the official publication."]
   };
   var DATE_LABEL = { law: "Royal Assent", "presidential document": "Signed", regulation: "Published" };
-  var state = { places: [], index: [], edition: null, place: null };
+  var state = { places: [], index: [], edition: null, place: null, parentOf: {} };
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -105,23 +105,38 @@
     return out;
   }
 
-  function placeLabel(p) { return p.admin1 ? p.admin1 + " (" + p.name + ")" : p.name; }
+  // A UK council reads "Cambridge (Cambridgeshire, England)": its county where it has one, then its nation.
+  function placeLabel(p) {
+    if (p.local) return p.local + " (" + (p.parent ? p.parent + ", " : "") + p.admin1 + ")";
+    return p.admin1 ? p.admin1 + " (" + p.name + ")" : p.name;
+  }
+  function shortName(p) { return p.local || p.admin1 || p.name; }
   function findPlace(text) {
     text = (text || "").trim().toLowerCase();
     for (var i = 0; i < state.places.length; i++) if (placeLabel(state.places[i]).toLowerCase() === text) return state.places[i];
     for (i = 0; i < state.places.length; i++) {
       var p = state.places[i];
-      if ((p.admin1 || p.name).toLowerCase() === text) return p;
+      if (shortName(p).toLowerCase() === text) return p;
     }
     return null;
   }
 
-  function concerns(fact, p) {
+  // Is the fact inside the reader's place at all? A country holds its nations and councils, a nation its councils.
+  function within(fact, p) {
     var codes = (fact.place.countries || []).map(function (c) { return c.code; });
     if (codes.indexOf(p.code) < 0) return false;
-    if (!p.admin1) return true; // a country sees everything in it, nations included
-    return !fact.place.admin1 || fact.place.admin1 === p.admin1; // a nation sees its own facts and UK-wide ones
+    return !p.admin1 || !fact.place.admin1 || fact.place.admin1 === p.admin1;
   }
+  // Does the fact belong in "In <place>"? A record about one council is shown to that council, to the county
+  // council above it and, from a county, to its districts; a country or nation lists such records separately.
+  function concerns(fact, p) {
+    if (!within(fact, p)) return false;
+    var lc = fact.place.local_code;
+    if (!lc) return true; // national and nation-level records reach every place inside
+    if (!p.local_code) return false;
+    return lc === p.local_code || lc === p.parent_code || state.parentOf[lc] === p.local_code;
+  }
+  function isLocalIn(fact, p) { return !p.local_code && !!fact.place.local_code && within(fact, p); }
 
   function renderFact(f) {
     var box = el("article", "fact");
@@ -135,7 +150,7 @@
     var when = (label ? label + " " : "") + fmtDate(f.occurred_at);
     if (f.published_at && f.published_at.slice(0, 10) !== f.occurred_at.slice(0, 10)) when += " · published " + fmtDate(f.published_at);
     meta.appendChild(el("span", "mono", when));
-    var where = f.place.admin1 || f.place.country || f.place.description;
+    var where = f.place.local || f.place.admin1 || f.place.country || f.place.description;
     if (f.kind === "earthquake") where = f.place.scope === "worldwide" ? f.place.description : (f.place.countries || []).map(function (c) { return c.name; }).join(" / ");
     meta.appendChild(el("span", "mono", where.toUpperCase()));
     box.appendChild(meta);
@@ -189,9 +204,10 @@
     document.getElementById("count").textContent =
       "EDITION " + fmtDate(ed.edition).toUpperCase() + " · " + all.length + " NEW FACTS · " + nM + " MEASURED · " + (all.length - nM) + " RECORDED";
 
-    var here = [], world = [], rest = [];
+    var here = [], local = [], world = [], rest = [];
     all.forEach(function (f) {
       if (p && concerns(f, p)) here.push(f);
+      else if (p && isLocalIn(f, p)) local.push(f);
       else if (f.place.scope === "worldwide") world.push(f);
       else rest.push(f);
     });
@@ -202,7 +218,17 @@
       if (!national) notices.appendChild(el("p", "notice plain",
         "No national official sources connected for " + p.name + " yet, so its own laws, rulings and decisions are missing here." +
         (covering.length ? " EU legislation that applies there is included." : "") + " Earthquakes are covered everywhere."));
-      content.appendChild(section("In " + placeLabel(p), here, "Nothing new recorded for " + (p.admin1 || p.name) + " in this edition."));
+      // No source places records at council level yet (ROADMAP L4/L5), so a council always gets this notice.
+      if (p.local) notices.appendChild(el("p", "notice plain",
+        "No local official sources connected for " + p.local + " yet, so its council's own decisions are missing here. " +
+        "Shown: records for " + p.admin1 + " and the whole United Kingdom."));
+      content.appendChild(section("In " + placeLabel(p), here, "Nothing new recorded for " + shortName(p) + " in this edition."));
+    }
+    if (local.length) { // records about single councils in the reader's country or nation, folded away
+      var ld = el("details");
+      ld.appendChild(el("summary", null, "Local records in " + shortName(p) + " (" + local.length + ")"));
+      local.forEach(function (f) { ld.appendChild(renderFact(f)); });
+      var ls = el("section"); ls.appendChild(ld); content.appendChild(ls);
     }
     content.appendChild(section("Worldwide", world, "Nothing new recorded worldwide in this edition."));
 
@@ -224,15 +250,21 @@
 
   // Past editions: the index counts each edition's facts per place ("de", "gb/Wales"), so the
   // picker can say how many facts an edition holds for the reader's place without loading it.
+  // Keys: "gb" (every fact in the UK), "gb/England" (facts in England), "gb/England/E07000008" (one council).
+  // Counted as in concerns(): national and nation-level facts, plus the council's own (and its county's).
   function countFor(entry, p) {
     if (!p || !entry.places) return entry.count + " new";
     var n = entry.places[p.code] || 0;
-    if (p.admin1) { // a nation sees its own facts plus the country-wide ones, as in concerns()
-      var others = 0;
-      for (var k in entry.places) if (k.indexOf(p.code + "/") === 0 && k !== p.code + "/" + p.admin1) others += entry.places[k];
-      n -= others;
+    for (var k in entry.places) {
+      var part = k.split("/");
+      if (part[0] !== p.code || part.length < 2) continue;
+      if (part.length === 2 && p.admin1 && part[1] !== p.admin1) n -= entry.places[k]; // another nation's facts
+      if (part.length === 3 && (!p.admin1 || part[1] === p.admin1)) { // a council's facts inside the reader's area
+        var mine = p.local_code && (part[2] === p.local_code || part[2] === p.parent_code || state.parentOf[part[2]] === p.local_code);
+        if (!mine) n -= entry.places[k];
+      }
     }
-    return n + " for " + (p.admin1 || p.name);
+    return n + " for " + shortName(p);
   }
   function labelEditions() {
     var sel = document.getElementById("edition");
@@ -271,7 +303,8 @@
 
   Promise.all([load("places.json"), load("editions/index.json")]).then(function (res) {
     var places = res[0];
-    state.places = places.admin1.concat(places.countries);
+    state.places = places.admin1.concat(places.countries, places.local || []);
+    (places.local || []).forEach(function (l) { if (l.parent_code) state.parentOf[l.local_code] = l.parent_code; });
     var dl = document.getElementById("places");
     state.places.forEach(function (p) { var o = el("option"); o.value = placeLabel(p); dl.appendChild(o); });
 
