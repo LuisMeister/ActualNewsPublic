@@ -218,10 +218,14 @@
       if (!national) notices.appendChild(el("p", "notice plain",
         "No national official sources connected for " + p.name + " yet, so its own laws, rulings and decisions are missing here." +
         (covering.length ? " EU legislation that applies there is included." : "") + " Earthquakes are covered everywhere."));
-      // No source places records at council level yet (ROADMAP L4/L5), so a council always gets this notice.
-      if (p.local) notices.appendChild(el("p", "notice plain",
-        "No local official sources connected for " + p.local + " yet, so its council's own decisions are missing here. " +
-        "Shown: records for " + p.admin1 + " and the whole United Kingdom."));
+      // Sources that place records at council level (UK statutory instruments) cover only what national
+      // records say about a council; the council's own decisions are not connected yet (ROADMAP L6).
+      var localSrc = covering.some(function (s) { return s.local; });
+      if (p.local) notices.appendChild(el("p", "notice plain", localSrc
+        ? "Local records for " + p.local + " come only from UK statutory instruments that name it (flying restrictions, electoral changes, development consents). " +
+          "Its council's own decisions are not connected yet. Also shown: records for " + p.admin1 + " and the whole United Kingdom."
+        : "No local official sources connected for " + p.local + " yet, so its council's own decisions are missing here. " +
+          "Shown: records for " + p.admin1 + " and the whole United Kingdom."));
       content.appendChild(section("In " + placeLabel(p), here, "Nothing new recorded for " + shortName(p) + " in this edition."));
     }
     if (local.length) { // records about single councils in the reader's country or nation, folded away

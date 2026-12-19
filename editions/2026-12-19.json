@@ -1,0 +1,1142 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-19",
+ "generated_at": "2026-12-19T12:05:58Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 116,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "local": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.legislation.gov.uk', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 6,
+   "national": true,
+   "local": true
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 34,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 14,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 11,
+   "national": false,
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "federalregister:2026-25904",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Land Management Bureau): Regulations for Grazing Administration, Exclusive of Alaska",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Land Management Bureau",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska",
+    "record_id": "91 FR 84382"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Final rule.",
+    "effective_on": "2027-01-20",
+    "abstract": "The Bureau of Land Management (BLM) and Office of Hearings and Appeals (OHA) have issued a final rule, Grazing Administration-- Exclusive of Alaska, to revise the regulations that administer the BLM's grazing program; establish a new part addressing land health management, with certain provisions relocated from existing regulations; and make conforming updates to the regulations that govern administrative appeals of BLM grazing decisions to OHA's Departmental Cases Hearings Division (DCHD)."
+   }
+  },
+  {
+   "id": "federalregister:2026-25903",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Industry and Security Bureau): Export Administration Regulations: Combined Space Reform (CSR)",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Industry and Security Bureau",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+    "record_id": "91 FR 84322"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Interim final rule with request for comments.",
+    "effective_on": "2027-06-01",
+    "abstract": "This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV (1400-AE73) (State IFR)). It also creates a new license exception and expands the scope of an existing license exception in the EAR. The new License Exception Commercial Space Activities (CSA) will authorize exports, reexports, and transfers (in- country) of certain items intended for eligible programs or use in space tourism and research, and the expanded License Exception Aircraft, vessels and spacecraft (AVS) will authorize retrieval of spacecraft after splash down. The new License Exception CSA will include most of the Artemis Programs, as well as several other NASA programs, but will not include the Human Landing System (HLS) at this time. The list of programs authorized under License Exception CSA is not static and agencies will update this list consistent with Administration space policy priorities while safeguarding national security."
+   }
+  },
+  {
+   "id": "federalregister:2026-25902",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (State Department): International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "State Department",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+    "record_id": "91 FR 84354"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Interim final rule; request for comments.",
+    "effective_on": "2027-06-01",
+    "abstract": "In support of the President's Executive Order on Reforming Foreign Defense Sales To Improve Speed and Accountability, of April 9, 2025, the Department of State (the Department) issues this interim final rule (IFR) removing those items that no longer warrant designation on the U.S. Munitions List (USML), adding new license exemptions for certain space-related activities, clarifying and standardizing the regulatory text, and making limited additions to the USML. The changes in this IFR also address the public comments received in response to the proposed rule published on October 23, 2024."
+   }
+  },
+  {
+   "id": "usgs:us7000u79f",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 43 km SE of Astypálaia, Greece",
+   "occurred_at": "2026-12-19T08:30:45Z",
+   "updated_at": "2026-12-19T09:24:16Z",
+   "place": {
+    "description": "43 km SE of Astypálaia, Greece",
+    "latitude": 36.2756,
+    "longitude": 26.6955,
+    "scope": "country",
+    "country_code": "gr",
+    "country": "Greece",
+    "countries": [
+     {
+      "code": "gr",
+      "name": "Greece"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
+    "record_id": "us7000u79f"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 127.9
+   }
+  },
+  {
+   "id": "usgs:us7000u79d",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 170 km ESE of Kimbe, Papua New Guinea",
+   "occurred_at": "2026-12-19T08:22:59Z",
+   "updated_at": "2026-12-19T10:26:28Z",
+   "place": {
+    "description": "170 km ESE of Kimbe, Papua New Guinea",
+    "latitude": -6.181,
+    "longitude": 151.5398,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
+    "record_id": "us7000u79d"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u78j",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.7 earthquake, 252 km SE of Masohi, Indonesia",
+   "occurred_at": "2026-12-19T06:03:01Z",
+   "updated_at": "2026-12-19T08:11:41Z",
+   "place": {
+    "description": "252 km SE of Masohi, Indonesia",
+    "latitude": -5.059,
+    "longitude": 130.4188,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+    "record_id": "us7000u78j"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u78h",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 44 km SSE of Champerico, Guatemala",
+   "occurred_at": "2026-12-19T05:42:53Z",
+   "updated_at": "2026-12-19T08:12:42Z",
+   "place": {
+    "description": "44 km SSE of Champerico, Guatemala",
+    "latitude": 13.9482,
+    "longitude": -91.7017,
+    "scope": "country",
+    "country_code": "gt",
+    "country": "Guatemala",
+    "countries": [
+     {
+      "code": "gt",
+      "name": "Guatemala"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
+    "record_id": "us7000u78h"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u78e",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.5 earthquake, 56 km S of Champerico, Guatemala",
+   "occurred_at": "2026-12-19T04:56:46Z",
+   "updated_at": "2026-12-19T11:36:45Z",
+   "place": {
+    "description": "56 km S of Champerico, Guatemala",
+    "latitude": 13.7809,
+    "longitude": -91.9133,
+    "scope": "country",
+    "country_code": "gt",
+    "country": "Guatemala",
+    "countries": [
+     {
+      "code": "gt",
+      "name": "Guatemala"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+    "record_id": "us7000u78e"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.5,
+    "magnitude_type": "mww",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u78b",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.3 earthquake, 45 km SSE of Champerico, Guatemala",
+   "occurred_at": "2026-12-19T04:12:31Z",
+   "updated_at": "2026-12-19T05:31:33Z",
+   "place": {
+    "description": "45 km SSE of Champerico, Guatemala",
+    "latitude": 13.8943,
+    "longitude": -91.8242,
+    "scope": "country",
+    "country_code": "gt",
+    "country": "Guatemala",
+    "countries": [
+     {
+      "code": "gt",
+      "name": "Guatemala"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+    "record_id": "us7000u78b"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.3,
+    "magnitude_type": "mww",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u789",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 16 km S of Nyaungdon, Burma (Myanmar)",
+   "occurred_at": "2026-12-19T04:00:35Z",
+   "updated_at": "2026-12-19T04:16:24Z",
+   "place": {
+    "description": "16 km S of Nyaungdon, Burma (Myanmar)",
+    "latitude": 16.9002,
+    "longitude": 95.6609,
+    "scope": "country",
+    "country_code": "mm",
+    "country": "Myanmar",
+    "countries": [
+     {
+      "code": "mm",
+      "name": "Myanmar"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
+    "record_id": "us7000u789"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u77a",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 17 km WSW of Charikar, Afghanistan",
+   "occurred_at": "2026-12-18T23:21:32Z",
+   "updated_at": "2026-12-19T01:25:10Z",
+   "place": {
+    "description": "17 km WSW of Charikar, Afghanistan",
+    "latitude": 34.9484,
+    "longitude": 69.0005,
+    "scope": "country",
+    "country_code": "af",
+    "country": "Afghanistan",
+    "countries": [
+     {
+      "code": "af",
+      "name": "Afghanistan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+    "record_id": "us7000u77a"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u775",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, central Mid-Atlantic Ridge",
+   "occurred_at": "2026-12-18T23:00:13Z",
+   "updated_at": "2026-12-18T23:32:12Z",
+   "place": {
+    "description": "central Mid-Atlantic Ridge",
+    "latitude": 1.0695,
+    "longitude": -26.4298,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+    "record_id": "us7000u775"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u76t",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 100 km W of El Aguilar, Argentina",
+   "occurred_at": "2026-12-18T22:38:17Z",
+   "updated_at": "2026-12-18T22:52:17Z",
+   "place": {
+    "description": "100 km W of El Aguilar, Argentina",
+    "latitude": -23.1934,
+    "longitude": -66.6654,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+    "record_id": "us7000u76t"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 202.8
+   }
+  },
+  {
+   "id": "usgs:us7000u76p",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.6 earthquake, 244 km N of Saipan, Northern Mariana Islands",
+   "occurred_at": "2026-12-18T22:28:12Z",
+   "updated_at": "2026-12-19T10:38:24Z",
+   "place": {
+    "description": "244 km N of Saipan, Northern Mariana Islands",
+    "latitude": 17.4092,
+    "longitude": 145.9585,
+    "scope": "country",
+    "country_code": "us",
+    "country": "United States",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+    "record_id": "us7000u76p"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.6,
+    "magnitude_type": "mb",
+    "depth_km": 112.6
+   }
+  },
+  {
+   "id": "usgs:us7000u76d",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, 57 km WSW of Puerto Madero, Mexico",
+   "occurred_at": "2026-12-18T22:11:23Z",
+   "updated_at": "2026-12-18T22:29:50Z",
+   "place": {
+    "description": "57 km WSW of Puerto Madero, Mexico",
+    "latitude": 14.553,
+    "longitude": -92.9272,
+    "scope": "country",
+    "country_code": "mx",
+    "country": "Mexico",
+    "countries": [
+     {
+      "code": "mx",
+      "name": "Mexico"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+    "record_id": "us7000u76d"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mww",
+    "depth_km": 86.1
+   }
+  },
+  {
+   "id": "usgs:us7000u76a",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 123 km SW of Puerto Madero, Mexico",
+   "occurred_at": "2026-12-18T22:05:27Z",
+   "updated_at": "2026-12-19T01:04:44Z",
+   "place": {
+    "description": "123 km SW of Puerto Madero, Mexico",
+    "latitude": 13.9309,
+    "longitude": -93.2239,
+    "scope": "country",
+    "country_code": "mx",
+    "country": "Mexico",
+    "countries": [
+     {
+      "code": "mx",
+      "name": "Mexico"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
+    "record_id": "us7000u76a"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u75e",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.5 earthquake, central Mid-Atlantic Ridge",
+   "occurred_at": "2026-12-18T19:42:55Z",
+   "updated_at": "2026-12-18T21:49:54Z",
+   "place": {
+    "description": "central Mid-Atlantic Ridge",
+    "latitude": 0.6797,
+    "longitude": -26.5235,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+    "record_id": "us7000u75e"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.5,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u74t",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 123 km WSW of Gorontalo, Indonesia",
+   "occurred_at": "2026-12-18T18:03:22Z",
+   "updated_at": "2026-12-18T18:24:22Z",
+   "place": {
+    "description": "123 km WSW of Gorontalo, Indonesia",
+    "latitude": 0.256,
+    "longitude": 121.9855,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+    "record_id": "us7000u74t"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 193.3
+   }
+  },
+  {
+   "id": "usgs:us7000u72r",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 90 km WNW of San Antonio de los Cobres, Argentina",
+   "occurred_at": "2026-12-18T14:24:18Z",
+   "updated_at": "2026-12-18T20:58:45Z",
+   "place": {
+    "description": "90 km WNW of San Antonio de los Cobres, Argentina",
+    "latitude": -23.8365,
+    "longitude": -67.1044,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
+    "record_id": "us7000u72r"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 179.3
+   }
+  },
+  {
+   "id": "usgs:us7000u72q",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 11 km SW of Ha, Bhutan",
+   "occurred_at": "2026-12-18T14:20:33Z",
+   "updated_at": "2026-12-18T20:43:15Z",
+   "place": {
+    "description": "11 km SW of Ha, Bhutan",
+    "latitude": 27.3048,
+    "longitude": 89.2048,
+    "scope": "country",
+    "country_code": "bt",
+    "country": "Bhutan",
+    "countries": [
+     {
+      "code": "bt",
+      "name": "Bhutan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
+    "record_id": "us7000u72q"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u72g",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 100 km SSE of Lorengau, Papua New Guinea",
+   "occurred_at": "2026-12-18T13:23:51Z",
+   "updated_at": "2026-12-18T13:44:00Z",
+   "place": {
+    "description": "100 km SSE of Lorengau, Papua New Guinea",
+    "latitude": -2.7961,
+    "longitude": 147.7652,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
+    "record_id": "us7000u72g"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u727",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 7.1 earthquake, East of Hokkaido, Japan",
+   "occurred_at": "2026-12-18T12:54:45Z",
+   "updated_at": "2026-12-19T02:49:55Z",
+   "place": {
+    "description": "East of Hokkaido, Japan",
+    "latitude": 44.0264,
+    "longitude": 147.6085,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+    "record_id": "us7000u727"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 7.1,
+    "magnitude_type": "mww",
+    "depth_km": 79.7
+   }
+  },
+  {
+   "id": "legislation.gov.uk:uksi/2026/1342",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "statutory instrument",
+   "title": "The North Somerset (Electoral Changes) Order 2026 made",
+   "occurred_at": "2026-12-10",
+   "published_at": "2026-12-17",
+   "place": {
+    "scope": "local",
+    "description": "North Somerset (England)",
+    "local": "North Somerset",
+    "local_code": "E06000024",
+    "admin1": "England",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Government",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "UK Statutory Instrument",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1342",
+    "record_id": "uksi/2026/1342"
+   },
+   "confidence": 99,
+   "confidence_reason": "the instrument as published on the official legislation database",
+   "details": {
+    "record_type": "UK Statutory Instrument",
+    "subjects": [
+     "LOCAL GOVERNMENT, ENGLAND"
+    ],
+    "placed_by": "council named in the title",
+    "summary": "This Order makes changes to electoral arrangements for the district of North Somerset following recommendations made by the Local Government Boundary Commission for England. This Order does not change the boundary of the district itself."
+   }
+  },
+  {
+   "id": "legislation.gov.uk:uksi/2026/1341",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "statutory instrument",
+   "title": "The Herefordshire (Electoral Changes) Order 2026 made",
+   "occurred_at": "2026-12-10",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "local",
+    "description": "Herefordshire, County of (England)",
+    "local": "Herefordshire, County of",
+    "local_code": "E06000019",
+    "admin1": "England",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Government",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "UK Statutory Instrument",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1341",
+    "record_id": "uksi/2026/1341"
+   },
+   "confidence": 99,
+   "confidence_reason": "the instrument as published on the official legislation database",
+   "details": {
+    "record_type": "UK Statutory Instrument",
+    "subjects": [
+     "LOCAL GOVERNMENT, ENGLAND"
+    ],
+    "placed_by": "council named in the title",
+    "summary": "This Order makes changes to electoral arrangements for the district of Herefordshire following recommendations made by the Local Government Boundary Commission for England. This Order does not change the boundary of the district itself."
+   }
+  },
+  {
+   "id": "legislation.gov.uk:uksi/2026/1340",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "statutory instrument",
+   "title": "The Darlington (Electoral Changes) Order 2026 made",
+   "occurred_at": "2026-12-10",
+   "published_at": "2026-12-16",
+   "place": {
+    "scope": "local",
+    "description": "Darlington (England)",
+    "local": "Darlington",
+    "local_code": "E06000005",
+    "admin1": "England",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Government",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "UK Statutory Instrument",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1340",
+    "record_id": "uksi/2026/1340"
+   },
+   "confidence": 99,
+   "confidence_reason": "the instrument as published on the official legislation database",
+   "details": {
+    "record_type": "UK Statutory Instrument",
+    "subjects": [
+     "LOCAL GOVERNMENT, ENGLAND"
+    ],
+    "placed_by": "council named in the title",
+    "summary": "This Order makes changes to electoral arrangements for the district of Darlington following recommendations made by the Local Government Boundary Commission for England. This Order does not change the boundary of the district itself."
+   }
+  },
+  {
+   "id": "legislation.gov.uk:uksi/2026/1282",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "statutory instrument",
+   "title": "The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026 made",
+   "occurred_at": "2026-12-03",
+   "published_at": "2026-12-07",
+   "place": {
+    "scope": "local",
+    "description": "Dumfries and Galloway (Scotland)",
+    "local": "Dumfries and Galloway",
+    "local_code": "S12000006",
+    "admin1": "Scotland",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Government",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "UK Statutory Instrument",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1282",
+    "record_id": "uksi/2026/1282"
+   },
+   "confidence": 99,
+   "confidence_reason": "the instrument as published on the official legislation database",
+   "details": {
+    "record_type": "UK Statutory Instrument",
+    "subjects": [
+     "CIVIL AVIATION"
+    ],
+    "placed_by": "council named in the title",
+    "summary": "These Regulations revoke the statutory instrument which imposed emergency restrictions on flying in the area specified in the Schedule to that instrument, the emergency in question having passed."
+   }
+  },
+  {
+   "id": "legislation.gov.uk:uksi/2026/1233",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "statutory instrument",
+   "title": "The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) Regulations 2026 made",
+   "occurred_at": "2026-11-24",
+   "published_at": "2026-11-24",
+   "place": {
+    "scope": "local",
+    "description": "Dumfries and Galloway (Scotland)",
+    "local": "Dumfries and Galloway",
+    "local_code": "S12000006",
+    "admin1": "Scotland",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Government",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "UK Statutory Instrument",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1233",
+    "record_id": "uksi/2026/1233"
+   },
+   "confidence": 99,
+   "confidence_reason": "the instrument as published on the official legislation database",
+   "details": {
+    "record_type": "UK Statutory Instrument",
+    "subjects": [
+     "CIVIL AVIATION"
+    ],
+    "placed_by": "council named in the title",
+    "summary": "These Regulations impose restrictions of an emergency nature on flying in the area specified in the Schedule. They are intended to be of temporary duration and will be revoked as soon as the emergency in question has passed."
+   }
+  },
+  {
+   "id": "legislation.gov.uk:uksi/2026/1229",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "statutory instrument",
+   "title": "The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) (Revocation) Regulations 2026 made",
+   "occurred_at": "2026-11-23",
+   "published_at": "2026-11-23",
+   "place": {
+    "scope": "local",
+    "description": "Perth and Kinross (Scotland)",
+    "local": "Perth and Kinross",
+    "local_code": "S12000048",
+    "admin1": "Scotland",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Government",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "UK Statutory Instrument",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1229",
+    "record_id": "uksi/2026/1229"
+   },
+   "confidence": 99,
+   "confidence_reason": "the instrument as published on the official legislation database",
+   "details": {
+    "record_type": "UK Statutory Instrument",
+    "subjects": [
+     "CIVIL AVIATION"
+    ],
+    "placed_by": "council named in the title",
+    "summary": "These Regulations revoke the statutory instrument which imposed emergency restrictions on flying in the area specified in the Schedule to that instrument, the emergency in question having passed."
+   }
+  }
+ ]
+}
