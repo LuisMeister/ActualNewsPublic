@@ -1,0 +1,757 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-20",
+ "generated_at": "2026-12-20T12:15:13Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 115,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "local": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.legislation.gov.uk', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "local": true,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.legislation.gov.uk', port=443): Read timed out. (read timeout=60)"
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 33,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 14,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 11,
+   "national": false,
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u7eh",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, southern Mid-Atlantic Ridge",
+   "occurred_at": "2026-12-20T09:44:15Z",
+   "updated_at": "2026-12-20T10:41:40Z",
+   "place": {
+    "description": "southern Mid-Atlantic Ridge",
+    "latitude": -43.9571,
+    "longitude": -16.2558,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
+    "record_id": "us7000u7eh"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7ea",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.4 earthquake, northern Mid-Atlantic Ridge",
+   "occurred_at": "2026-12-20T08:56:45Z",
+   "updated_at": "2026-12-20T11:01:45Z",
+   "place": {
+    "description": "northern Mid-Atlantic Ridge",
+    "latitude": 45.951,
+    "longitude": -27.619,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
+    "record_id": "us7000u7ea"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.4,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7e5",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 146 km WSW of Ternate, Indonesia",
+   "occurred_at": "2026-12-20T08:16:55Z",
+   "updated_at": "2026-12-20T08:33:52Z",
+   "place": {
+    "description": "146 km WSW of Ternate, Indonesia",
+    "latitude": 0.5122,
+    "longitude": 126.098,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
+    "record_id": "us7000u7e5"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u7e2",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, southeast of Easter Island",
+   "occurred_at": "2026-12-20T08:01:10Z",
+   "updated_at": "2026-12-20T08:16:47Z",
+   "place": {
+    "description": "southeast of Easter Island",
+    "latitude": -36.1957,
+    "longitude": -100.3591,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
+    "record_id": "us7000u7e2"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7dn",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 6 km E of Corinto, Nicaragua",
+   "occurred_at": "2026-12-20T05:48:14Z",
+   "updated_at": "2026-12-20T06:05:26Z",
+   "place": {
+    "description": "6 km E of Corinto, Nicaragua",
+    "latitude": 12.4815,
+    "longitude": -87.1141,
+    "scope": "country",
+    "country_code": "ni",
+    "country": "Nicaragua",
+    "countries": [
+     {
+      "code": "ni",
+      "name": "Nicaragua"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
+    "record_id": "us7000u7dn"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mww",
+    "depth_km": 123.4
+   }
+  },
+  {
+   "id": "usgs:us7000u7df",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 264 km W of Tual, Indonesia",
+   "occurred_at": "2026-12-20T04:49:09Z",
+   "updated_at": "2026-12-20T05:20:35Z",
+   "place": {
+    "description": "264 km W of Tual, Indonesia",
+    "latitude": -5.3676,
+    "longitude": 130.3766,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
+    "record_id": "us7000u7df"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 73.3
+   }
+  },
+  {
+   "id": "usgs:us7000u7db",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2026-12-20T04:03:16Z",
+   "updated_at": "2026-12-20T04:30:01Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.17,
+    "longitude": 58.5184,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
+    "record_id": "us7000u7db"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7da",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2026-12-20T04:01:03Z",
+   "updated_at": "2026-12-20T04:23:52Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.247,
+    "longitude": 58.4951,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
+    "record_id": "us7000u7da"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7d7",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 15 km SSE of Shūsh, Iran",
+   "occurred_at": "2026-12-20T03:54:51Z",
+   "updated_at": "2026-12-20T04:15:34Z",
+   "place": {
+    "description": "15 km SSE of Shūsh, Iran",
+    "latitude": 32.0558,
+    "longitude": 48.2911,
+    "scope": "country",
+    "country_code": "ir",
+    "country": "Iran",
+    "countries": [
+     {
+      "code": "ir",
+      "name": "Iran"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
+    "record_id": "us7000u7d7"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7ci",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.8 earthquake, South Sandwich Islands region",
+   "occurred_at": "2026-12-20T01:00:18Z",
+   "updated_at": "2026-12-20T03:06:04Z",
+   "place": {
+    "description": "South Sandwich Islands region",
+    "latitude": -60.9289,
+    "longitude": -23.2279,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
+    "record_id": "us7000u7ci"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7cg",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 43 km S of Guisa, Cuba",
+   "occurred_at": "2026-12-20T00:32:44Z",
+   "updated_at": "2026-12-20T02:26:14Z",
+   "place": {
+    "description": "43 km S of Guisa, Cuba",
+    "latitude": 19.8674,
+    "longitude": -76.6138,
+    "scope": "country",
+    "country_code": "cu",
+    "country": "Cuba",
+    "countries": [
+     {
+      "code": "cu",
+      "name": "Cuba"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
+    "record_id": "us7000u7cg"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7bx",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 57 km SW of Port-Vila, Vanuatu",
+   "occurred_at": "2026-12-19T22:17:53Z",
+   "updated_at": "2026-12-19T23:03:00Z",
+   "place": {
+    "description": "57 km SW of Port-Vila, Vanuatu",
+    "latitude": -18.1242,
+    "longitude": 167.9554,
+    "scope": "country",
+    "country_code": "vu",
+    "country": "Vanuatu",
+    "countries": [
+     {
+      "code": "vu",
+      "name": "Vanuatu"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+    "record_id": "us7000u7bx"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u7bu",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 105 km SSE of Lata, Solomon Islands",
+   "occurred_at": "2026-12-19T21:56:15Z",
+   "updated_at": "2026-12-19T22:18:43Z",
+   "place": {
+    "description": "105 km SSE of Lata, Solomon Islands",
+    "latitude": -11.6288,
+    "longitude": 166.0975,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+    "record_id": "us7000u7bu"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 75.0
+   }
+  },
+  {
+   "id": "usgs:us7000u7bn",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.8 earthquake, 34 km ESE of Erciş, Turkey",
+   "occurred_at": "2026-12-19T21:36:22Z",
+   "updated_at": "2026-12-20T04:55:18Z",
+   "place": {
+    "description": "34 km ESE of Erciş, Turkey",
+    "latitude": 38.91,
+    "longitude": 43.7259,
+    "scope": "country",
+    "country_code": "tr",
+    "country": "Turkey",
+    "countries": [
+     {
+      "code": "tr",
+      "name": "Turkey"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+    "record_id": "us7000u7bn"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7bi",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 181 km SSW of Severo-Kuril’sk, Russia",
+   "occurred_at": "2026-12-19T20:53:19Z",
+   "updated_at": "2026-12-19T21:14:05Z",
+   "place": {
+    "description": "181 km SSW of Severo-Kuril’sk, Russia",
+    "latitude": 49.1678,
+    "longitude": 155.1675,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
+    "record_id": "us7000u7bi"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 62.0
+   }
+  },
+  {
+   "id": "usgs:us7000u7b4",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, Kermadec Islands, New Zealand",
+   "occurred_at": "2026-12-19T18:29:59Z",
+   "updated_at": "2026-12-19T18:56:55Z",
+   "place": {
+    "description": "Kermadec Islands, New Zealand",
+    "latitude": -29.0162,
+    "longitude": -178.6966,
+    "scope": "country",
+    "country_code": "nz",
+    "country": "New Zealand",
+    "countries": [
+     {
+      "code": "nz",
+      "name": "New Zealand"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
+    "record_id": "us7000u7b4"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 213.8
+   }
+  },
+  {
+   "id": "usgs:us7000u7af",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 294 km E of Levuka, Fiji",
+   "occurred_at": "2026-12-19T14:43:33Z",
+   "updated_at": "2026-12-19T15:00:51Z",
+   "place": {
+    "description": "294 km E of Levuka, Fiji",
+    "latitude": -18.1089,
+    "longitude": -177.9005,
+    "scope": "country",
+    "country_code": "fj",
+    "country": "Fiji",
+    "countries": [
+     {
+      "code": "fj",
+      "name": "Fiji"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
+    "record_id": "us7000u7af"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 525.2
+   }
+  },
+  {
+   "id": "usgs:us7000u7ac",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 45 km S of Jurm, Afghanistan",
+   "occurred_at": "2026-12-19T14:13:58Z",
+   "updated_at": "2026-12-19T15:03:17Z",
+   "place": {
+    "description": "45 km S of Jurm, Afghanistan",
+    "latitude": 36.46,
+    "longitude": 70.8944,
+    "scope": "country",
+    "country_code": "af",
+    "country": "Afghanistan",
+    "countries": [
+     {
+      "code": "af",
+      "name": "Afghanistan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
+    "record_id": "us7000u7ac"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 210.6
+   }
+  },
+  {
+   "id": "usgs:us7000u75j",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 117 km SSW of Labuan, Indonesia",
+   "occurred_at": "2026-12-18T20:02:02Z",
+   "updated_at": "2026-12-19T16:01:18Z",
+   "place": {
+    "description": "117 km SSW of Labuan, Indonesia",
+    "latitude": -7.3562,
+    "longitude": 105.42,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
+    "record_id": "us7000u75j"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 18.3
+   }
+  }
+ ]
+}
