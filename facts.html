@@ -125,8 +125,12 @@
   function within(fact, p) {
     var codes = (fact.place.countries || []).map(function (c) { return c.code; });
     if (codes.indexOf(p.code) < 0) return false;
-    return !p.admin1 || !fact.place.admin1 || fact.place.admin1 === p.admin1;
+    if (!p.admin1) return true;
+    if (fact.place.admin1s) return fact.place.admin1s.indexOf(p.admin1) >= 0; // e.g. England and Wales
+    return !fact.place.admin1 || fact.place.admin1 === p.admin1;
   }
+  // UK regulations and orders shown to a whole nation or more: many a day, so folded below the other records.
+  function isRegulation(f) { return f.kind === "statutory instrument" && !f.place.local_code; }
   // Does the fact belong in "In <place>"? A record about one council is shown to that council, to the county
   // council above it and, from a county, to its districts; a country or nation lists such records separately.
   function concerns(fact, p) {
@@ -150,7 +154,7 @@
     var when = (label ? label + " " : "") + fmtDate(f.occurred_at);
     if (f.published_at && f.published_at.slice(0, 10) !== f.occurred_at.slice(0, 10)) when += " · published " + fmtDate(f.published_at);
     meta.appendChild(el("span", "mono", when));
-    var where = f.place.local || f.place.admin1 || f.place.country || f.place.description;
+    var where = f.place.local || f.place.admin1 || (f.place.admin1s && f.place.description) || f.place.country || f.place.description;
     if (f.kind === "earthquake") where = f.place.scope === "worldwide" ? f.place.description : (f.place.countries || []).map(function (c) { return c.name; }).join(" / ");
     meta.appendChild(el("span", "mono", where.toUpperCase()));
     box.appendChild(meta);
@@ -204,9 +208,10 @@
     document.getElementById("count").textContent =
       "EDITION " + fmtDate(ed.edition).toUpperCase() + " · " + all.length + " NEW FACTS · " + nM + " MEASURED · " + (all.length - nM) + " RECORDED";
 
-    var here = [], local = [], world = [], rest = [];
+    var here = [], regs = [], local = [], world = [], rest = [];
     all.forEach(function (f) {
-      if (p && concerns(f, p)) here.push(f);
+      if (p && concerns(f, p) && isRegulation(f)) regs.push(f);
+      else if (p && concerns(f, p)) here.push(f);
       else if (p && isLocalIn(f, p)) local.push(f);
       else if (f.place.scope === "worldwide") world.push(f);
       else rest.push(f);
@@ -220,13 +225,31 @@
         (covering.length ? " EU legislation that applies there is included." : "") + " Earthquakes are covered everywhere."));
       // Sources that place records at council level (UK statutory instruments) cover only what national
       // records say about a council; the council's own decisions are not connected yet (ROADMAP L6).
-      var localSrc = covering.some(function (s) { return s.local; });
-      if (p.local) notices.appendChild(el("p", "notice plain", localSrc
-        ? "Local records for " + p.local + " come only from UK statutory instruments that name it (flying restrictions, electoral changes, development consents). " +
-          "Its council's own decisions are not connected yet. Also shown: records for " + p.admin1 + " and the whole United Kingdom."
+      // A source with local_codes covers only those councils (tree preservation orders: councils whose
+      // register on planning.data.gov.uk has recent orders we can link). A county is covered through its districts.
+      var ownCodes = function (s) {
+        return s.local_codes.filter(function (c) { return c === p.local_code || state.parentOf[c] === p.local_code; });
+      };
+      var localSrc = covering.filter(function (s) { return s.local && (!s.local_codes || ownCodes(s).length); });
+      var what = localSrc.map(function (s) {
+        if (s.local_codes && ownCodes(s).indexOf(p.local_code) < 0) return "tree preservation orders from the registers of " + ownCodes(s).length + " district council(s) in it";
+        return s.local_codes ? "its tree preservation orders, from the council's own register"
+                             : "UK statutory instruments that name it (flying restrictions, electoral changes, development consents)";
+      });
+      if (p.local) notices.appendChild(el("p", "notice plain", what.length
+        ? "Local records for " + p.local + " come only from " + what.join(" and ") + ". " +
+          "Its council's other decisions are not connected yet. Also shown: records for " + p.admin1 + " and the whole United Kingdom."
         : "No local official sources connected for " + p.local + " yet, so its council's own decisions are missing here. " +
           "Shown: records for " + p.admin1 + " and the whole United Kingdom."));
-      content.appendChild(section("In " + placeLabel(p), here, "Nothing new recorded for " + shortName(p) + " in this edition."));
+      content.appendChild(section("In " + placeLabel(p), here, regs.length
+        ? "Only regulations and orders are new for " + shortName(p) + " in this edition (below)."
+        : "Nothing new recorded for " + shortName(p) + " in this edition."));
+    }
+    if (regs.length) { // national UK regulations and orders that apply here, folded away
+      var rd = el("details");
+      rd.appendChild(el("summary", null, "Regulations and orders for " + shortName(p) + " (" + regs.length + ")"));
+      regs.forEach(function (f) { rd.appendChild(renderFact(f)); });
+      var rs = el("section"); rs.appendChild(rd); content.appendChild(rs);
     }
     if (local.length) { // records about single councils in the reader's country or nation, folded away
       var ld = el("details");
@@ -262,7 +285,7 @@
     for (var k in entry.places) {
       var part = k.split("/");
       if (part[0] !== p.code || part.length < 2) continue;
-      if (part.length === 2 && p.admin1 && part[1] !== p.admin1) n -= entry.places[k]; // another nation's facts
+      if (part.length === 2 && p.admin1 && part[1].split("+").indexOf(p.admin1) < 0) n -= entry.places[k]; // other nations' facts ("gb/England+Wales")
       if (part.length === 3 && (!p.admin1 || part[1] === p.admin1)) { // a council's facts inside the reader's area
         var mine = p.local_code && (part[2] === p.local_code || part[2] === p.parent_code || state.parentOf[part[2]] === p.local_code);
         if (!mine) n -= entry.places[k];

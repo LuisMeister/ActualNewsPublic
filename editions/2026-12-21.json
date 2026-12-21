@@ -1,0 +1,1051 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-21",
+ "generated_at": "2026-12-21T14:45:14Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 104,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 6,
+   "national": true,
+   "local": true
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": true,
+   "count": 25,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 35,
+   "national": true,
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 32,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 21,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 13,
+   "national": false,
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u7lg",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.3 earthquake, 32 km ESE of Erciş, Turkey",
+   "occurred_at": "2026-12-21T12:40:37Z",
+   "updated_at": "2026-12-21T13:17:19Z",
+   "place": {
+    "description": "32 km ESE of Erciş, Turkey",
+    "latitude": 38.866,
+    "longitude": 43.6766,
+    "scope": "country",
+    "country_code": "tr",
+    "country": "Turkey",
+    "countries": [
+     {
+      "code": "tr",
+      "name": "Turkey"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
+    "record_id": "us7000u7lg"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.3,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7kb",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, 8 km NE of La Cocha, Argentina",
+   "occurred_at": "2026-12-21T07:23:11Z",
+   "updated_at": "2026-12-21T08:59:08Z",
+   "place": {
+    "description": "8 km NE of La Cocha, Argentina",
+    "latitude": -27.7143,
+    "longitude": -65.5325,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
+    "record_id": "us7000u7kb"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7j0",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 85 km SSW of Finschhafen, Papua New Guinea",
+   "occurred_at": "2026-12-21T04:11:00Z",
+   "updated_at": "2026-12-21T05:24:12Z",
+   "place": {
+    "description": "85 km SSW of Finschhafen, Papua New Guinea",
+    "latitude": -7.2934,
+    "longitude": 147.6117,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
+    "record_id": "us7000u7j0"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 46.9
+   }
+  },
+  {
+   "id": "usgs:us7000u7ir",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 132 km NW of Neiafu, Tonga",
+   "occurred_at": "2026-12-21T01:48:45Z",
+   "updated_at": "2026-12-21T02:06:47Z",
+   "place": {
+    "description": "132 km NW of Neiafu, Tonga",
+    "latitude": -17.842,
+    "longitude": -174.9116,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
+    "record_id": "us7000u7ir"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 205.1
+   }
+  },
+  {
+   "id": "usgs:us7000u7ic",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 150 km NW of Puerto Villamil, Ecuador",
+   "occurred_at": "2026-12-21T00:06:19Z",
+   "updated_at": "2026-12-21T04:23:06Z",
+   "place": {
+    "description": "150 km NW of Puerto Villamil, Ecuador",
+    "latitude": -0.0743,
+    "longitude": -92.0008,
+    "scope": "country",
+    "country_code": "ec",
+    "country": "Ecuador",
+    "countries": [
+     {
+      "code": "ec",
+      "name": "Ecuador"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
+    "record_id": "us7000u7ic"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/399",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Zweites Gesetz zur Änderung des Bundesbedarfsplangesetzes und weiterer Vorschriften",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/399",
+    "record_id": "bgbl-1/2026/399"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 399 vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Elektrizität und Gas",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/398",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Modernisierung des Berufsrechts der Wirtschaftsprüfer",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/398",
+    "record_id": "bgbl-1/2026/398"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 398 vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Berufsrecht; Handelsgesetzbuch; Wirtschaftsverwaltung",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/397",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Fünftes Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung \n„Mutter und Kind – Schutz des ungeborenen Lebens“ und zur Änderung weiterer Vorschriften",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/397",
+    "record_id": "bgbl-1/2026/397"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 397 vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend",
+    "subject": "Sozialhilfe und Wohlfahrtswesen; Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/396",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Änderung des Strafgesetzbuches – Stärkung des strafrechtlichen Schutzes vor sogenannten K.-o.-Tropfen",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/396",
+    "record_id": "bgbl-1/2026/396"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 396 vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Justiz und für Verbraucherschutz",
+    "subject": "Strafgesetzbuch und zugehörige Gesetze",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/395",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz über die Feststellung des Wirtschaftsplans des ERP-Sondervermögens für das Jahr 2027",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/395",
+    "record_id": "bgbl-1/2026/395"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 395 vom 21.12.2026",
+    "short_title": "ERP-Wirtschaftsplangesetz 2027",
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Bestand des Bundesvermögens",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/394",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/394",
+    "record_id": "bgbl-1/2026/394"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 394 vom 21.12.2026",
+    "short_title": "Haushaltsgesetz 2027 – HG 2027",
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Bundeshaushalt",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/393",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Haushaltsbegleitgesetz 2027",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/393",
+    "record_id": "bgbl-1/2026/393"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 393 vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Verbrauchsteuern und Monopole; Bildung, Wissenschaft und Forschung; Elektrizität und Gas; Bundeshaushalt; Wirtschaftsförderung; Sozialhilfe und Wohlfahrtswesen; Organisationsrecht; Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "usgs:us7000u7fm",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 101 km W of El Aguilar, Argentina",
+   "occurred_at": "2026-12-20T14:41:03Z",
+   "updated_at": "2026-12-20T21:40:33Z",
+   "place": {
+    "description": "101 km W of El Aguilar, Argentina",
+    "latitude": -23.2648,
+    "longitude": -66.6695,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm",
+    "record_id": "us7000u7fm"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 203.3
+   }
+  },
+  {
+   "id": "usgs:us7000u7fl",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 117 km SSE of Kūh Sefīd, Iran",
+   "occurred_at": "2026-12-20T14:37:03Z",
+   "updated_at": "2026-12-20T21:21:44Z",
+   "place": {
+    "description": "117 km SSE of Kūh Sefīd, Iran",
+    "latitude": 28.2863,
+    "longitude": 57.2327,
+    "scope": "country",
+    "country_code": "ir",
+    "country": "Iran",
+    "countries": [
+     {
+      "code": "ir",
+      "name": "Iran"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
+    "record_id": "us7000u7fl"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7f6",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 185 km NE of Neiafu, Tonga",
+   "occurred_at": "2026-12-20T13:09:25Z",
+   "updated_at": "2026-12-20T13:29:32Z",
+   "place": {
+    "description": "185 km NE of Neiafu, Tonga",
+    "latitude": -17.6194,
+    "longitude": -172.5998,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
+    "record_id": "us7000u7f6"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7ep",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 60 km E of Madang, Papua New Guinea",
+   "occurred_at": "2026-12-20T10:40:22Z",
+   "updated_at": "2026-12-20T12:22:30Z",
+   "place": {
+    "description": "60 km E of Madang, Papua New Guinea",
+    "latitude": -5.2479,
+    "longitude": 146.3345,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep",
+    "record_id": "us7000u7ep"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 143.9
+   }
+  },
+  {
+   "id": "eur-lex:32026D2645",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU decision signed: Decision (EU) 2026/2645 of the European Parliament and of the Council of 16 December 2026 amending Decision (EU) 2015/1814 as regards the invalidation of allowances in the market stability reserve (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/dec/2026/2645/oj",
+    "record_id": "32026D2645"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (decision)",
+    "in_force_on": "2026-12-24",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2699",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2699 of the European Parliament and of the Council of 25 November 2026 on jurisdiction, applicable law, recognition and enforcement of measures and cooperation in matters relating to the protection of adults",
+   "occurred_at": "2026-11-25",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2699/oj",
+    "record_id": "32026R2699"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "1001-01-01",
+    "date_label": "Signed"
+   }
+  }
+ ]
+}
