@@ -1,0 +1,1086 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-22",
+ "generated_at": "2026-12-22T14:01:32Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 101,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 6,
+   "national": true,
+   "local": true
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": true,
+   "count": 24,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_wsi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Welsh statutory instruments made by the Welsh Government, shown to Wales or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 11,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_ssi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Scottish statutory instruments made by the Scottish Government and courts, shown to Scotland or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 23,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_nisr",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Northern Ireland statutory rules made by the Northern Ireland departments, shown to Northern Ireland (legislation.gov.uk)",
+   "ok": true,
+   "count": 24,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 36,
+   "national": true,
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 33,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 26,
+   "national": true,
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 14,
+   "national": false,
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u7vj",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+   "occurred_at": "2026-12-22T11:33:18Z",
+   "updated_at": "2026-12-22T12:37:00Z",
+   "place": {
+    "description": "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+    "latitude": 55.5117,
+    "longitude": 165.4691,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
+    "record_id": "us7000u7vj"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7v7",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, 111 km SW of Bandar Lampung, Indonesia",
+   "occurred_at": "2026-12-22T09:30:13Z",
+   "updated_at": "2026-12-22T09:57:49Z",
+   "place": {
+    "description": "111 km SW of Bandar Lampung, Indonesia",
+    "latitude": -6.0516,
+    "longitude": 104.4741,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
+    "record_id": "us7000u7v7"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 30.8
+   }
+  },
+  {
+   "id": "usgs:us7000u7uc",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 41 km WSW of Carahue, Chile",
+   "occurred_at": "2026-12-22T05:42:50Z",
+   "updated_at": "2026-12-22T06:15:37Z",
+   "place": {
+    "description": "41 km WSW of Carahue, Chile",
+    "latitude": -38.9123,
+    "longitude": -73.5616,
+    "scope": "country",
+    "country_code": "cl",
+    "country": "Chile",
+    "countries": [
+     {
+      "code": "cl",
+      "name": "Chile"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
+    "record_id": "us7000u7uc"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 34.9
+   }
+  },
+  {
+   "id": "usgs:us7000u7u1",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 56 km ESE of Neiafu, Tonga",
+   "occurred_at": "2026-12-22T03:46:50Z",
+   "updated_at": "2026-12-22T04:03:52Z",
+   "place": {
+    "description": "56 km ESE of Neiafu, Tonga",
+    "latitude": -18.7536,
+    "longitude": -173.463,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
+    "record_id": "us7000u7u1"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7tr",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 53 km WSW of Carahue, Chile",
+   "occurred_at": "2026-12-22T02:20:41Z",
+   "updated_at": "2026-12-22T04:28:04Z",
+   "place": {
+    "description": "53 km WSW of Carahue, Chile",
+    "latitude": -38.8972,
+    "longitude": -73.7341,
+    "scope": "country",
+    "country_code": "cl",
+    "country": "Chile",
+    "countries": [
+     {
+      "code": "cl",
+      "name": "Chile"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
+    "record_id": "us7000u7tr"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 32.1
+   }
+  },
+  {
+   "id": "usgs:us7000u7tf",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 176 km SE of Vilyuchinsk, Russia",
+   "occurred_at": "2026-12-22T01:16:19Z",
+   "updated_at": "2026-12-22T01:30:32Z",
+   "place": {
+    "description": "176 km SE of Vilyuchinsk, Russia",
+    "latitude": 51.8132,
+    "longitude": 160.2466,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
+    "record_id": "us7000u7tf"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 23.3
+   }
+  },
+  {
+   "id": "federalregister:2026-26017",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Energy Department): Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Energy Department",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+    "record_id": "91 FR 84470"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Direct final rule; further delay of effective date.",
+    "effective_on": "2025-05-16",
+    "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025."
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/412",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Fortentwicklung von Kassenaufzeichnungen, zur Bekämpfung von Steuerhinterziehung, zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weiterer Gesetze",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/412",
+    "record_id": "bgbl-1/2026/412"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 412 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Allgemeines Steuerrecht; Besitz- und Verkehrsteuern, Vermögensabgaben; Bundesfernstraßen; Finanzverwaltung; Wohnungsbauwesen; Nebenvorschriften zum Handelsgesetzbuch; Zentrale öffentlich-rechtliche Kreditinstitute; Arbeitsvertragsrecht; Kartellrecht; Handelsgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/411",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Modernisierung und Digitalisierung der Arbeitsförderung",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/411",
+    "record_id": "bgbl-1/2026/411"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 411 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Arbeit und Soziales",
+    "subject": "Betriebsverfassung und Mitbestimmung; Arbeitsförderung; Arbeitsschutz; Arbeitsvertragsrecht; Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/410",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Änderung der Regelung über ärztliche Zwangsmaßnahmen im Betreuungsrecht und zur Stärkung des ultima-ratio-Gebots sowie der Selbstbestimmung der Betroffenen",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/410",
+    "record_id": "bgbl-1/2026/410"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 410 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Justiz und für Verbraucherschutz",
+    "subject": "Bürgerliches Gesetzbuch, Einführungsgesetz und zugehörige Gesetze; Freiwillige Gerichtsbarkeit; Notare, Rechtsanwälte, Rechtsberater; Beurkundung; Zwischenstaatliche Rechtshilfe",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/409",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Erstes Unternehmensstatistikreformgesetz",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/409",
+    "record_id": "bgbl-1/2026/409"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 409 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Wirtschaftsstatistik; Arbeitsvertragsrecht; Statistik; Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/408",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Jahressteuergesetz 2026",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/408",
+    "record_id": "bgbl-1/2026/408"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 408 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Allgemeines Steuerrecht; Verfassung und Verfahren der Finanzgerichte; Besitz- und Verkehrsteuern, Vermögensabgaben; Finanzverwaltung; Steuerverwaltung",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "usgs:us7000u7qu",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.5 earthquake, 54 km W of Atka, Alaska",
+   "occurred_at": "2026-12-21T20:47:04Z",
+   "updated_at": "2026-12-22T08:57:13Z",
+   "place": {
+    "description": "54 km W of Atka, Alaska",
+    "latitude": 52.2169,
+    "longitude": -174.9995,
+    "scope": "country",
+    "country_code": "us",
+    "country": "United States",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+    "record_id": "us7000u7qu"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.5,
+    "magnitude_type": "mb",
+    "depth_km": 118.5
+   }
+  },
+  {
+   "id": "usgs:us7000u7pn",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, Izu Islands, Japan region",
+   "occurred_at": "2026-12-21T18:55:31Z",
+   "updated_at": "2026-12-21T19:17:28Z",
+   "place": {
+    "description": "Izu Islands, Japan region",
+    "latitude": 29.1149,
+    "longitude": 141.4622,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
+    "record_id": "us7000u7pn"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 54.1
+   }
+  },
+  {
+   "id": "usgs:us7000u7nf",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 136 km S of Dampit, Indonesia",
+   "occurred_at": "2026-12-21T16:56:42Z",
+   "updated_at": "2026-12-21T19:46:20Z",
+   "place": {
+    "description": "136 km S of Dampit, Indonesia",
+    "latitude": -9.4352,
+    "longitude": 112.8761,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+    "record_id": "us7000u7nf"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u7n8",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 28 km W of Liuli, Tanzania",
+   "occurred_at": "2026-12-21T16:53:05Z",
+   "updated_at": "2026-12-21T17:12:52Z",
+   "place": {
+    "description": "28 km W of Liuli, Tanzania",
+    "latitude": -11.1023,
+    "longitude": 34.3729,
+    "scope": "country",
+    "country_code": "tz",
+    "country": "Tanzania",
+    "countries": [
+     {
+      "code": "tz",
+      "name": "Tanzania"
+     },
+     {
+      "code": "mw",
+      "name": "Malawi"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
+    "record_id": "us7000u7n8"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7lr",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 20 km SE of Ōfunato, Japan",
+   "occurred_at": "2026-12-21T13:15:54Z",
+   "updated_at": "2026-12-21T15:27:23Z",
+   "place": {
+    "description": "20 km SE of Ōfunato, Japan",
+    "latitude": 38.9596,
+    "longitude": 141.9074,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
+    "record_id": "us7000u7lr"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 56.7
+   }
+  },
+  {
+   "id": "usgs:us7000u7k7",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 15 km S of Ōarai, Japan",
+   "occurred_at": "2026-12-21T06:54:06Z",
+   "updated_at": "2026-12-21T17:01:27Z",
+   "place": {
+    "description": "15 km S of Ōarai, Japan",
+    "latitude": 36.1702,
+    "longitude": 140.5808,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
+    "record_id": "us7000u7k7"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 40.2
+   }
+  },
+  {
+   "id": "planning.data.gov.uk:tpo/7001159725",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "tree preservation order",
+   "title": "Tree preservation order made: Land At Little Linton Farm, Cambridge Road, Linton",
+   "occurred_at": "2026-12-17",
+   "published_at": "2026-12-17",
+   "place": {
+    "scope": "local",
+    "description": "South Cambridgeshire (England)",
+    "local": "South Cambridgeshire",
+    "local_code": "E07000012",
+    "admin1": "England",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "South Cambridgeshire District Council",
+   "source": {
+    "operator": "South Cambridgeshire District Council (listed on planning.data.gov.uk)",
+    "name": "Tree preservation order",
+    "url": "https://applications.greatercambridgeplanning.org//online-applications/treesDetails.do?activeTab=documents&keyVal=TQ6Q1DDX08G00",
+    "record_id": "TPO/35/2026"
+   },
+   "confidence": 95,
+   "confidence_reason": "the council's own page or document for the order, as listed in its register",
+   "details": {
+    "record_type": "Tree preservation order",
+    "reference": "TPO/35/2026",
+    "host": "applications.greatercambridgeplanning.org",
+    "register": "https://www.planning.data.gov.uk/entity/7001159725"
+   }
+  },
+  {
+   "id": "eur-lex:32026L2824",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU directive signed: Directive (EU) 2026/2824 of the European Parliament and of the Council of 16 December 2026 amending Directives 2014/65/EU and (EU) 2022/2557 as regards the extension of certain mitigating measures available for small and medium-sized enterprises to small mid-cap enterprises with a view to simplification (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/dir/2026/2824/oj",
+    "record_id": "32026L2824"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (directive)",
+    "in_force_on": "2027-01-11",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "planning.data.gov.uk:tpo/7001159724",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "tree preservation order",
+   "title": "Tree preservation order made: Land To The Right Of 33 Springfield Road - The tree stands towards the rear right corner of 33 Springfield Road, Sawston, CB22 3HT near to the boundary on land believed to be owned by the Crown Estate.",
+   "occurred_at": "2026-12-14",
+   "published_at": "2026-12-14",
+   "place": {
+    "scope": "local",
+    "description": "South Cambridgeshire (England)",
+    "local": "South Cambridgeshire",
+    "local_code": "E07000012",
+    "admin1": "England",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "South Cambridgeshire District Council",
+   "source": {
+    "operator": "South Cambridgeshire District Council (listed on planning.data.gov.uk)",
+    "name": "Tree preservation order",
+    "url": "https://applications.greatercambridgeplanning.org//online-applications/treesDetails.do?activeTab=documents&keyVal=TQ75DCDX0GX00",
+    "record_id": "TPO/36/2026"
+   },
+   "confidence": 95,
+   "confidence_reason": "the council's own page or document for the order, as listed in its register",
+   "details": {
+    "record_type": "Tree preservation order",
+    "reference": "TPO/36/2026",
+    "host": "applications.greatercambridgeplanning.org",
+    "register": "https://www.planning.data.gov.uk/entity/7001159724"
+   }
+  }
+ ]
+}
