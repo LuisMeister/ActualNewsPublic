@@ -53,7 +53,7 @@
 
   <div class="controls">
     <label><span class="mono">YOUR PLACE</span>
-      <input id="place" list="places" placeholder="Type a country, UK nation or UK council" autocomplete="off">
+      <input id="place" list="places" placeholder="Type a country, UK nation or council, German Land or Kreis" autocomplete="off">
       <datalist id="places"></datalist>
     </label>
     <label class="small"><span class="mono">EDITION</span>
@@ -106,6 +106,7 @@
   }
 
   // A UK council reads "Cambridge (Cambridgeshire, England)": its county where it has one, then its nation.
+  // A German Kreis reads "Frankfurt am Main (Hessen)": its Land.
   function placeLabel(p) {
     if (p.local) return p.local + " (" + (p.parent ? p.parent + ", " : "") + p.admin1 + ")";
     return p.admin1 ? p.admin1 + " (" + p.name + ")" : p.name;
@@ -236,11 +237,21 @@
         return s.local_codes ? "its tree preservation orders, from the council's own register"
                              : "statutory instruments that name it (flying restrictions, electoral and community changes, development consents)";
       });
+      // Province-level sources (a UK nation's own laws; none yet for a German Land). Older editions lack the
+      // flag: then say nothing rather than claim a nation's records are missing.
+      var flagged = covering.some(function (s) { return s.admin1 !== undefined; });
+      var ownAdmin1 = !flagged || covering.some(function (s) { return (s.admin1 || []).indexOf(p.admin1) >= 0; });
+      var country = p.code === "gb" ? "the whole United Kingdom" : "all of " + p.name;
+      var shown = ownAdmin1 ? "records for " + p.admin1 + " and " + country + "."
+                            : "records for " + country + "; " + p.admin1 + "'s own laws and decisions are not connected yet.";
+      if (p.admin1 && !p.local && !ownAdmin1) notices.appendChild(el("p", "notice plain",
+        "No official sources for " + p.admin1 + " itself connected yet, so its own laws and decisions are missing here. " +
+        "Shown: records for " + country + "."));
       if (p.local) notices.appendChild(el("p", "notice plain", what.length
         ? "Local records for " + p.local + " come only from " + what.join(" and ") + ". " +
-          "Its council's other decisions are not connected yet. Also shown: records for " + p.admin1 + " and the whole United Kingdom."
+          "Its council's other decisions are not connected yet. Also shown: " + shown
         : "No local official sources connected for " + p.local + " yet, so its council's own decisions are missing here. " +
-          "Shown: records for " + p.admin1 + " and the whole United Kingdom."));
+          "Shown: " + shown));
       content.appendChild(section("In " + placeLabel(p), here, regs.length
         ? "Only regulations and orders are new for " + shortName(p) + " in this edition (below)."
         : "Nothing new recorded for " + shortName(p) + " in this edition."));

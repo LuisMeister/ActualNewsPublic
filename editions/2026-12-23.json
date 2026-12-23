@@ -1,0 +1,1958 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-23",
+ "generated_at": "2026-12-23T13:37:42Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 94,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 6,
+   "national": true,
+   "admin1": [],
+   "local": true
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": true,
+   "count": 18,
+   "national": true,
+   "admin1": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_wsi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Welsh statutory instruments made by the Welsh Government, shown to Wales or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 11,
+   "national": true,
+   "admin1": [
+    "Wales"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_ssi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Scottish statutory instruments made by the Scottish Government and courts, shown to Scotland or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 23,
+   "national": true,
+   "admin1": [
+    "Scotland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_nisr",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Northern Ireland statutory rules made by the Northern Ireland departments, shown to Northern Ireland (legislation.gov.uk)",
+   "ok": true,
+   "count": 24,
+   "national": true,
+   "admin1": [
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 36,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 33,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 32,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl_ordinances",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal ordinances as promulgated in the Federal Law Gazette, except flight procedures for a single airport (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 35,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "ecb",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pt",
+    "sk",
+    "si",
+    "es"
+   ],
+   "description": "Euro area interest rate decisions of the ECB Governing Council (European Central Bank)",
+   "ok": true,
+   "count": 1,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 16,
+   "national": false,
+   "admin1": [],
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u82u",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, north of Svalbard",
+   "occurred_at": "2026-12-23T13:06:54Z",
+   "updated_at": "2026-12-23T13:21:23Z",
+   "place": {
+    "description": "north of Svalbard",
+    "latitude": 86.0119,
+    "longitude": 29.3635,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
+    "record_id": "us7000u82u"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u82k",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 33 km NE of Okhotsk, Russia",
+   "occurred_at": "2026-12-23T12:02:52Z",
+   "updated_at": "2026-12-23T12:18:46Z",
+   "place": {
+    "description": "33 km NE of Okhotsk, Russia",
+    "latitude": 59.5424,
+    "longitude": 143.6868,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
+    "record_id": "us7000u82k"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u820",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 99 km E of La Tirana, Chile",
+   "occurred_at": "2026-12-23T09:11:12Z",
+   "updated_at": "2026-12-23T11:13:42Z",
+   "place": {
+    "description": "99 km E of La Tirana, Chile",
+    "latitude": -20.3034,
+    "longitude": -68.7062,
+    "scope": "country",
+    "country_code": "cl",
+    "country": "Chile",
+    "countries": [
+     {
+      "code": "cl",
+      "name": "Chile"
+     },
+     {
+      "code": "bo",
+      "name": "Bolivia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+    "record_id": "us7000u820"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 122.8
+   }
+  },
+  {
+   "id": "usgs:us7000u81e",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, south of the Fiji Islands",
+   "occurred_at": "2026-12-23T07:10:52Z",
+   "updated_at": "2026-12-23T07:28:01Z",
+   "place": {
+    "description": "south of the Fiji Islands",
+    "latitude": -23.7772,
+    "longitude": 179.9064,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+    "record_id": "us7000u81e"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 521.8
+   }
+  },
+  {
+   "id": "usgs:us7000u804",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 7 km SE of El Cacao, Panama",
+   "occurred_at": "2026-12-23T00:45:13Z",
+   "updated_at": "2026-12-23T05:21:12Z",
+   "place": {
+    "description": "7 km SE of El Cacao, Panama",
+    "latitude": 7.406,
+    "longitude": -80.3572,
+    "scope": "country",
+    "country_code": "pa",
+    "country": "Panama",
+    "countries": [
+     {
+      "code": "pa",
+      "name": "Panama"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
+    "record_id": "us7000u804"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7zv",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 62 km NW of Abra Pampa, Argentina",
+   "occurred_at": "2026-12-23T00:05:05Z",
+   "updated_at": "2026-12-23T05:08:46Z",
+   "place": {
+    "description": "62 km NW of Abra Pampa, Argentina",
+    "latitude": -22.3661,
+    "longitude": -66.1691,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
+    "record_id": "us7000u7zv"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 266.7
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/426",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz für einen planbaren, kosteneffizienten, netzverträglichen und marktorientierten Ausbau der erneuerbaren Energien im Stromsektor",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/426",
+    "record_id": "bgbl-1/2026/426"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 426 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Energieversorgung; Elektrizität und Gas",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/425",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Änderung des Energiewirtschaftsrechts zur Synchronisierung des Anlagenzubaus mit dem Netzausbau sowie zur Verbesserung des Netzanschlussverfahrens",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/425",
+    "record_id": "bgbl-1/2026/425"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 425 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Energieversorgung; Elektrizität und Gas",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/424",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Zwölftes Gesetz zur Änderung des Gesetzes gegen Wettbewerbsbeschränkungen und anderer Gesetze",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/424",
+    "record_id": "bgbl-1/2026/424"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 424 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Verfassung und Verfahren der Sozialgerichte; Kartellrecht",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/423",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Vereinfachung und Fortentwicklung des Wohngeldgesetzes",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/423",
+    "record_id": "bgbl-1/2026/423"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 423 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen",
+    "subject": "Ergänzende Vorschriften zum SGB",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/422",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Änderung des Tierschutzgesetzes und des Tierhaltungskennzeichnungsgesetzes",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/422",
+    "record_id": "bgbl-1/2026/422"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 422 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+    "subject": "Tierzucht und Tierhaltung; Tierschutz",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/421",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Neuregelung des Rechts über entwaldungsfreie Produkte sowie zur Umsetzung von bestimmten Vorschriften der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/421",
+    "record_id": "bgbl-1/2026/421"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 421 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+    "subject": "Forstwirtschaft; Kartellrecht",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/419",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Zweite Verordnung zur Änderung der Zollverordnung und anderer Verordnungen",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium der Finanzen",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/419",
+    "record_id": "bgbl-1/2026/419"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 419 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Allgemeines Steuerrecht; Besitz- und Verkehrsteuern, Vermögensabgaben; Verbrauchsteuern und Monopole; Zölle",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/418",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Dreiundzwanzigste Verordnung zur Änderung der Bedarfsgegenständeverordnung",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/418",
+    "record_id": "bgbl-1/2026/418"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 418 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+    "subject": "Lebens- und Genussmittel, Bedarfsgegenstände",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/417",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Verordnung zur Umsetzung von § 27 Absatz 7 Satz 1 des Bundesbeamtengesetzes im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Arbeit und Soziales",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/417",
+    "record_id": "bgbl-1/2026/417"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 417 vom 23.12.2026",
+    "short_title": "BMAS-Abordnungsverordnung",
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Arbeit und Soziales",
+    "subject": "Beamte",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/416",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Zweite Verordnung zur Änderung der Unbilligkeitsverordnung",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Arbeit und Soziales",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/416",
+    "record_id": "bgbl-1/2026/416"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 416 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Arbeit und Soziales",
+    "subject": "Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/415",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Siebte Verordnung zur Änderung der Versorgungsmedizin-Verordnung",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Arbeit und Soziales",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/415",
+    "record_id": "bgbl-1/2026/415"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 415 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Arbeit und Soziales",
+    "subject": "Kriegsbeschädigte und Kriegshinterbliebene",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/414",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Erste Verordnung zur Änderung der BAFA Besondere Gebührenverordnung",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Wirtschaft und Energie",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/414",
+    "record_id": "bgbl-1/2026/414"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 414 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Verwaltungsgebühren",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/413",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Achtundsechzigste Verordnung zur Durchführung des § 172 des Bundesentschädigungsgesetzes",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium der Finanzen",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/413",
+    "record_id": "bgbl-1/2026/413"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 413 vom 23.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Entschädigung, Bereinigung von DDR-Unrecht",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "usgs:us7000u7y7",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 229 km SE of Hihifo, Tonga",
+   "occurred_at": "2026-12-22T20:21:08Z",
+   "updated_at": "2026-12-22T20:42:01Z",
+   "place": {
+    "description": "229 km SE of Hihifo, Tonga",
+    "latitude": -17.2391,
+    "longitude": -172.1082,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
+    "record_id": "us7000u7y7"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7y1",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 152 km WSW of Santa Genoveva de Docordó, Colombia",
+   "occurred_at": "2026-12-22T19:55:01Z",
+   "updated_at": "2026-12-22T21:02:34Z",
+   "place": {
+    "description": "152 km WSW of Santa Genoveva de Docordó, Colombia",
+    "latitude": 3.902,
+    "longitude": -78.6952,
+    "scope": "country",
+    "country_code": "co",
+    "country": "Colombia",
+    "countries": [
+     {
+      "code": "co",
+      "name": "Colombia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
+    "record_id": "us7000u7y1"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7xj",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.4 earthquake, 120 km S of Akureyri, Iceland",
+   "occurred_at": "2026-12-22T17:43:31Z",
+   "updated_at": "2026-12-22T19:50:56Z",
+   "place": {
+    "description": "120 km S of Akureyri, Iceland",
+    "latitude": 64.6137,
+    "longitude": -17.7905,
+    "scope": "country",
+    "country_code": "is",
+    "country": "Iceland",
+    "countries": [
+     {
+      "code": "is",
+      "name": "Iceland"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+    "record_id": "us7000u7xj"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.4,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7x8",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, Carlsberg Ridge",
+   "occurred_at": "2026-12-22T16:37:59Z",
+   "updated_at": "2026-12-22T17:25:50Z",
+   "place": {
+    "description": "Carlsberg Ridge",
+    "latitude": -1.3491,
+    "longitude": 67.6018,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
+    "record_id": "us7000u7x8"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u7x6",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 2 km WNW of Agrón, Spain",
+   "occurred_at": "2026-12-22T16:32:35Z",
+   "updated_at": "2026-12-23T02:46:31Z",
+   "place": {
+    "description": "2 km WNW of Agrón, Spain",
+    "latitude": 37.0406,
+    "longitude": -3.8537,
+    "scope": "country",
+    "country_code": "es",
+    "country": "Spain",
+    "countries": [
+     {
+      "code": "es",
+      "name": "Spain"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
+    "record_id": "us7000u7x6"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 7.4
+   }
+  },
+  {
+   "id": "usgs:us7000u7w9",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 46 km SW of Kandrian, Papua New Guinea",
+   "occurred_at": "2026-12-22T15:00:29Z",
+   "updated_at": "2026-12-22T15:53:56Z",
+   "place": {
+    "description": "46 km SW of Kandrian, Papua New Guinea",
+    "latitude": -6.5535,
+    "longitude": 149.3026,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
+    "record_id": "us7000u7w9"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 68.1
+   }
+  },
+  {
+   "id": "usgs:us7000u7tc",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 257 km W of Tual, Indonesia",
+   "occurred_at": "2026-12-22T00:48:58Z",
+   "updated_at": "2026-12-22T23:41:05Z",
+   "place": {
+    "description": "257 km W of Tual, Indonesia",
+    "latitude": -5.3599,
+    "longitude": 130.447,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tc",
+    "record_id": "us7000u7tc"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 101.0
+   }
+  },
+  {
+   "id": "usgs:us7000u7t6",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 178 km NE of Nagqu, China",
+   "occurred_at": "2026-12-22T00:13:16Z",
+   "updated_at": "2026-12-22T23:29:50Z",
+   "place": {
+    "description": "178 km NE of Nagqu, China",
+    "latitude": 32.3849,
+    "longitude": 93.6104,
+    "scope": "country",
+    "country_code": "cn",
+    "country": "China",
+    "countries": [
+     {
+      "code": "cn",
+      "name": "China"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6",
+    "record_id": "us7000u7t6"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "legislation.gov.uk:uksi/2026/1379",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "statutory instrument",
+   "title": "The Customs Tariff (Preferential Trade Arrangements) (Amendment) Regulations 2026 made",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "country",
+    "description": "United Kingdom",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "UK Government",
+   "source": {
+    "operator": "legislation.gov.uk (The National Archives)",
+    "name": "UK Statutory Instrument",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1379",
+    "record_id": "uksi/2026/1379"
+   },
+   "confidence": 99,
+   "confidence_reason": "the instrument as published on the official legislation database",
+   "details": {
+    "record_type": "UK Statutory Instrument",
+    "subjects": [
+     "CUSTOMS"
+    ],
+    "placed_by": "extent in the instrument's text",
+    "summary": "Regulation 2 amends the table in Schedule 1 to the Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020 (S.I. 2020/1457) to give effect to updated versions of the origin reference documents applicable in respect of preferential trade arrangements with the European Union and Turkey. The document in respect of the European Union has been updated to give effect to amendments made to accounting segregation and statement on origin provisions applicable to electrified vehicles and batteries, as set out in the UK-EU Partnership Council Decision No. 2/2026 of 21st December 2026. The document in respect of Turkey has been updated to give effect to amendments made to accounting segregation and origin declaration provisions applicable to electrified vehicles and batteries, as set out in the UK-Turkey Joint Committee Decision No. 1/2026 of 21st December 2026."
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/403a",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Zweite Verordnung zur Änderung der Biomasseverordnung",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Wirtschaft und Energie",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/403a",
+    "record_id": "bgbl-1/2026/403a"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 403a vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Energieversorgung",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/403",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Achtzehnte Verordnung zur Änderung der Lotstarifverordnung",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Verkehr",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/403",
+    "record_id": "bgbl-1/2026/403"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 403 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Verkehr",
+    "subject": "Seelotswesen",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/402",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals am Fachbereich Sozialversicherung der Hochschule des Bundes für öffentliche Verwaltung",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "DRV Bund",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/402",
+    "record_id": "bgbl-1/2026/402"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 402 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "DRV Bund",
+    "subject": "Beamte",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/401",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Verordnung zur Umsetzung von Regelungen der Durchführungsverordnung (EU) 2022/996 hinsichtlich der Akkreditierung von Zertifizierungsstellen für den Bereich erneuerbarer Kraftstoffe nicht biogenen Ursprungs",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/401",
+    "record_id": "bgbl-1/2026/401"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 401 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+    "subject": "Umweltschutz",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/400",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Erste Verordnung zur Änderung der Postbeamtenaltersteilzeitverordnung",
+   "occurred_at": "2026-12-22",
+   "published_at": "2026-12-22",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium der Finanzen",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/400",
+    "record_id": "bgbl-1/2026/400"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 400 vom 22.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Deutsche Post AG, Deutsche Postbank AG, Deutsche Telekom AG",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/392a",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Einunddreißigste Verordnung zur Änderung der FS-An- und Abflug-Kostenverordnung",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesaufsichtsamt für Flugsicherung",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/392a",
+    "record_id": "bgbl-1/2026/392a"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 392a vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesaufsichtsamt für Flugsicherung",
+    "subject": "Luftverkehr",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/391",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Verordnung über andere und ergänzende Maßstäbe zur Verteilung der Mittel für Eingliederungsleistungen und für Verwaltungskosten zur Durchführung der Grundsicherung für Arbeitsuchende im Jahr 2027",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Arbeit und Soziales",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/391",
+    "record_id": "bgbl-1/2026/391"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 391 vom 21.12.2026",
+    "short_title": "Eingliederungsmittel-Verordnung 2027",
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Arbeit und Soziales",
+    "subject": "Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/390a",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Vierte Verordnung zur Änderung der Pkw-Energieverbrauchskennzeichnungsverordnung",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Wirtschaft und Energie",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/390a",
+    "record_id": "bgbl-1/2026/390a"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 390a vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Energieversorgung",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/390",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Verordnung zum Schutz der Umwelt in der Seeschifffahrt",
+   "occurred_at": "2026-12-21",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium für Verkehr",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/390",
+    "record_id": "bgbl-1/2026/390"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 390 vom 21.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Verkehr",
+    "subject": "Umweltschutz; Schiffssicherheit; Verwaltungsgebühren",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2859",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU) 2025/40 (Text with EEA relevance)",
+   "occurred_at": "2026-12-18",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2859/oj",
+    "record_id": "32026R2859"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2026-12-26",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2817",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2817 of the European Parliament and of the Council of 16 December 2026 amending Regulation (EU) 2019/1753 as regards amendments to the Common Regulations under the Lisbon Agreement for the Protection of Appellations of Origin and their International Registration and the Geneva Act of the Lisbon Agreement on Appellations of Origin and Geographical Indications",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2817/oj",
+    "record_id": "32026R2817"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2026-12-24",
+    "date_label": "Signed"
+   }
+  }
+ ]
+}
