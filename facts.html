@@ -35,6 +35,7 @@
   .badge.measured { background: var(--m-bg); color: var(--m-fg); }
   .badge.recorded { background: var(--r-bg); color: var(--r-fg); }
   .title { margin: 0; font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; overflow-wrap: break-word; hyphens: auto; }
+  .decision { margin: 6px 0 0; font-size: 15px; line-height: 1.4; overflow-wrap: break-word; hyphens: auto; }
   .source a { color: var(--ink); font-weight: 500; }
   .empty { padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); }
   details summary { cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; padding: 6px 0; }
@@ -132,6 +133,8 @@
   }
   // UK regulations and orders shown to a whole nation or more: many a day, so folded below the other records.
   function isRegulation(f) { return f.kind === "statutory instrument" && !f.place.local_code; }
+  // A city council's decisions (Frankfurt: ~40 a week after a session), folded below the place's other records.
+  function isCouncilDecision(f) { return f.kind === "council decision"; }
   // Does the fact belong in "In <place>"? A record about one council is shown to that council, to the county
   // council above it and, from a county, to its districts; a country or nation lists such records separately.
   function concerns(fact, p) {
@@ -162,12 +165,18 @@
     var title = el("p", "title", f.title);
     if (d.title_language) title.lang = d.title_language; // official title kept in its own language
     box.appendChild(title);
+    if (d.decision) { // a council's decision text, as written in the record
+      var dec = el("p", "decision", d.decision);
+      if (d.title_language) dec.lang = d.title_language;
+      box.appendChild(dec);
+    }
 
     var facts = [];
     if (f.institution) facts.push(f.institution);
     if (d.depth_km != null) facts.push("Depth " + d.depth_km + " km");
     if (d.effective_on) facts.push("Takes effect " + fmtDate(d.effective_on));
     if (d.in_force_on) facts.push("Enters into force " + fmtDate(d.in_force_on));
+    if (d.until) facts.push("Until " + fmtDate(d.until)); // the end the record gives (roadworks)
     if (d.long_title) facts.push(d.long_title);
     if (d.citation) facts.push(d.citation);
     if (d.title_language === "de") facts.push("Official title in German");
@@ -209,9 +218,10 @@
     document.getElementById("count").textContent =
       "EDITION " + fmtDate(ed.edition).toUpperCase() + " · " + all.length + " NEW FACTS · " + nM + " MEASURED · " + (all.length - nM) + " RECORDED";
 
-    var here = [], regs = [], local = [], world = [], rest = [];
+    var here = [], regs = [], decs = [], local = [], world = [], rest = [];
     all.forEach(function (f) {
       if (p && concerns(f, p) && isRegulation(f)) regs.push(f);
+      else if (p && concerns(f, p) && isCouncilDecision(f)) decs.push(f);
       else if (p && concerns(f, p)) here.push(f);
       else if (p && isLocalIn(f, p)) local.push(f);
       else if (f.place.scope === "worldwide") world.push(f);
@@ -232,7 +242,10 @@
         return s.local_codes.filter(function (c) { return c === p.local_code || state.parentOf[c] === p.local_code; });
       };
       var localSrc = covering.filter(function (s) { return s.local && (!s.local_codes || ownCodes(s).length); });
+      var council = localSrc.some(function (s) { return s.key === "frankfurt_parlis"; });
       var what = localSrc.map(function (s) {
+        if (s.key === "frankfurt_parlis") return "the decisions of its city council and committees (PARLIS)";
+        if (s.key === "frankfurt_roadworks") return "road closures from the road traffic authority's roadworks register";
         if (s.local_codes && ownCodes(s).indexOf(p.local_code) < 0) return "tree preservation orders from the registers of " + ownCodes(s).length + " district council(s) in it";
         return s.local_codes ? "its tree preservation orders, from the council's own register"
                              : "statutory instruments that name it (flying restrictions, electoral and community changes, development consents)";
@@ -249,11 +262,12 @@
         "Shown: records for " + country + "."));
       if (p.local) notices.appendChild(el("p", "notice plain", what.length
         ? "Local records for " + p.local + " come only from " + what.join(" and ") + ". " +
-          "Its council's other decisions are not connected yet. Also shown: " + shown
+          (council ? "" : "Its council's other decisions are not connected yet. ") + "Also shown: " + shown
         : "No local official sources connected for " + p.local + " yet, so its council's own decisions are missing here. " +
           "Shown: " + shown));
-      content.appendChild(section("In " + placeLabel(p), here, regs.length
-        ? "Only regulations and orders are new for " + shortName(p) + " in this edition (below)."
+      content.appendChild(section("In " + placeLabel(p), here, regs.length || decs.length
+        ? "Only " + [regs.length ? "regulations and orders" : "", decs.length ? "council decisions" : ""].filter(Boolean).join(" and ") +
+          " are new for " + shortName(p) + " in this edition (below)."
         : "Nothing new recorded for " + shortName(p) + " in this edition."));
     }
     if (regs.length) { // national UK regulations and orders that apply here, folded away
@@ -261,6 +275,12 @@
       rd.appendChild(el("summary", null, "Regulations and orders for " + shortName(p) + " (" + regs.length + ")"));
       regs.forEach(function (f) { rd.appendChild(renderFact(f)); });
       var rs = el("section"); rs.appendChild(rd); content.appendChild(rs);
+    }
+    if (decs.length) { // the city council's decisions, folded away
+      var dd = el("details");
+      dd.appendChild(el("summary", null, "Decisions of the city council of " + shortName(p) + " (" + decs.length + ")"));
+      decs.forEach(function (f) { dd.appendChild(renderFact(f)); });
+      var dsec = el("section"); dsec.appendChild(dd); content.appendChild(dsec);
     }
     if (local.length) { // records about single councils in the reader's country or nation, folded away
       var ld = el("details");
