@@ -1,0 +1,785 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-25",
+ "generated_at": "2026-12-25T13:36:46Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 99,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [],
+   "local": true
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_wsi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Welsh statutory instruments made by the Welsh Government, shown to Wales or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 10,
+   "national": true,
+   "admin1": [
+    "Wales"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_ssi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Scottish statutory instruments made by the Scottish Government and courts, shown to Scotland or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 22,
+   "national": true,
+   "admin1": [
+    "Scotland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_nisr",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Northern Ireland statutory rules made by the Northern Ireland departments, shown to Northern Ireland (legislation.gov.uk)",
+   "ok": true,
+   "count": 22,
+   "national": true,
+   "admin1": [
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 36,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 34,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 32,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl_ordinances",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal ordinances as promulgated in the Federal Law Gazette, except flight procedures for a single airport (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 28,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "pegelonline",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "River levels at federal waterway gauges rising above the operator's high-water marks MHW and HSW (WSV, PEGELONLINE)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "frankfurt_parlis",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Decisions of the city council of Frankfurt am Main and its committees (Beschlussausfertigungen, PARLIS)",
+   "ok": true,
+   "count": 45,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "frankfurt_roadworks",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Road closures for roadworks in Frankfurt am Main (Straßenverkehrsamt, roadworks register)",
+   "ok": true,
+   "count": 3,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "ecb",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pt",
+    "sk",
+    "si",
+    "es"
+   ],
+   "description": "Euro area interest rate decisions of the ECB Governing Council (European Central Bank)",
+   "ok": true,
+   "count": 1,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "hessen_gvbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Laws and ordinances of the Land Hessen as promulgated in its official gazette (GVBl. für das Land Hessen, verkuendung.hessen.de)",
+   "ok": true,
+   "count": 41,
+   "national": true,
+   "admin1": [
+    "Hessen"
+   ],
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 14,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "eu_sanctions",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU sanctions (restrictive measures) as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 29,
+   "national": false,
+   "admin1": [],
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u8gw",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, South Sandwich Islands region",
+   "occurred_at": "2026-12-25T11:45:56Z",
+   "updated_at": "2026-12-25T12:05:29Z",
+   "place": {
+    "description": "South Sandwich Islands region",
+    "latitude": -56.0527,
+    "longitude": -27.7758,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+    "record_id": "us7000u8gw"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 114.6
+   }
+  },
+  {
+   "id": "usgs:us7000u8fv",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 173 km ESE of Gizo, Solomon Islands",
+   "occurred_at": "2026-12-25T09:16:36Z",
+   "updated_at": "2026-12-25T09:33:16Z",
+   "place": {
+    "description": "173 km ESE of Gizo, Solomon Islands",
+    "latitude": -8.9773,
+    "longitude": 158.1527,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+    "record_id": "us7000u8fv"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u8ep",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 93 km SSW of Atocha, Bolivia",
+   "occurred_at": "2026-12-25T03:29:13Z",
+   "updated_at": "2026-12-25T04:15:01Z",
+   "place": {
+    "description": "93 km SSW of Atocha, Bolivia",
+    "latitude": -21.6658,
+    "longitude": -66.6767,
+    "scope": "country",
+    "country_code": "bo",
+    "country": "Bolivia",
+    "countries": [
+     {
+      "code": "bo",
+      "name": "Bolivia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
+    "record_id": "us7000u8ep"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 236.4
+   }
+  },
+  {
+   "id": "usgs:us7000u8ek",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 17 km WSW of Orkney, South Africa",
+   "occurred_at": "2026-12-25T02:47:09Z",
+   "updated_at": "2026-12-25T11:36:18Z",
+   "place": {
+    "description": "17 km WSW of Orkney, South Africa",
+    "latitude": -27.0567,
+    "longitude": 26.5181,
+    "scope": "country",
+    "country_code": "za",
+    "country": "South Africa",
+    "countries": [
+     {
+      "code": "za",
+      "name": "South Africa"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
+    "record_id": "us7000u8ek"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u8dl",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 2 km S of Yamato, Japan",
+   "occurred_at": "2026-12-24T23:00:23Z",
+   "updated_at": "2026-12-25T12:28:39Z",
+   "place": {
+    "description": "2 km S of Yamato, Japan",
+    "latitude": 35.4465,
+    "longitude": 139.4503,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
+    "record_id": "us7000u8dl"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 106.9
+   }
+  },
+  {
+   "id": "usgs:us7000u8cg",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2026-12-24T17:35:11Z",
+   "updated_at": "2026-12-24T18:00:46Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.2808,
+    "longitude": 58.4175,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg",
+    "record_id": "us7000u8cg"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u8cb",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 130 km S of Kokopo, Papua New Guinea",
+   "occurred_at": "2026-12-24T16:59:57Z",
+   "updated_at": "2026-12-24T17:19:15Z",
+   "place": {
+    "description": "130 km S of Kokopo, Papua New Guinea",
+    "latitude": -5.5214,
+    "longitude": 152.1982,
+    "scope": "country",
+    "country_code": "pg",
+    "country": "Papua New Guinea",
+    "countries": [
+     {
+      "code": "pg",
+      "name": "Papua New Guinea"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
+    "record_id": "us7000u8cb"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u8c3",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, 17 km NNE of Dharamsala, India",
+   "occurred_at": "2026-12-24T16:23:53Z",
+   "updated_at": "2026-12-25T05:20:48Z",
+   "place": {
+    "description": "17 km NNE of Dharamsala, India",
+    "latitude": 32.3667,
+    "longitude": 76.39,
+    "scope": "country",
+    "country_code": "in",
+    "country": "India",
+    "countries": [
+     {
+      "code": "in",
+      "name": "India"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
+    "record_id": "us7000u8c3"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u8bu",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, western Indian-Antarctic Ridge",
+   "occurred_at": "2026-12-24T15:25:17Z",
+   "updated_at": "2026-12-24T20:08:25Z",
+   "place": {
+    "description": "western Indian-Antarctic Ridge",
+    "latitude": -49.758,
+    "longitude": 125.5391,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu",
+    "record_id": "us7000u8bu"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u8bl",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 17 km ENE of San Clemente, Chile",
+   "occurred_at": "2026-12-24T14:41:51Z",
+   "updated_at": "2026-12-24T19:51:23Z",
+   "place": {
+    "description": "17 km ENE of San Clemente, Chile",
+    "latitude": -35.4832,
+    "longitude": -71.3057,
+    "scope": "country",
+    "country_code": "cl",
+    "country": "Chile",
+    "countries": [
+     {
+      "code": "cl",
+      "name": "Chile"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
+    "record_id": "us7000u8bl"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 93.2
+   }
+  },
+  {
+   "id": "usgs:us7000u8bk",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.3 earthquake, 76 km SSE of Pondaguitan, Philippines",
+   "occurred_at": "2026-12-24T14:37:12Z",
+   "updated_at": "2026-12-25T03:11:14Z",
+   "place": {
+    "description": "76 km SSE of Pondaguitan, Philippines",
+    "latitude": 5.6923,
+    "longitude": 126.344,
+    "scope": "country",
+    "country_code": "ph",
+    "country": "Philippines",
+    "countries": [
+     {
+      "code": "ph",
+      "name": "Philippines"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
+    "record_id": "us7000u8bk"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.3,
+    "magnitude_type": "mww",
+    "depth_km": 114.9
+   }
+  },
+  {
+   "id": "usgs:us7000u8bi",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 78 km WSW of Tuapejat, Indonesia",
+   "occurred_at": "2026-12-24T14:22:39Z",
+   "updated_at": "2026-12-24T15:17:03Z",
+   "place": {
+    "description": "78 km WSW of Tuapejat, Indonesia",
+    "latitude": -2.1893,
+    "longitude": 98.8987,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
+    "record_id": "us7000u8bi"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  }
+ ]
+}
