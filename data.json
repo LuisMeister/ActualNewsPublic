@@ -1,6 +1,56 @@
 {
   "1": [
     {
+      "Headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "URL": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+      "Category": "CONFLICT",
+      "ImageURL": "https://static.dw.com/image/77072079_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israel",
+        "Lebanon"
+      ],
+      "TriggerADM1": [
+        "east"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Cuba's president vows 'no surrender' as US tensions rise",
+      "URL": "https://www.dw.com/en/cubas-president-vows-no-surrender-as-us-tensions-rise/a-80299523",
+      "Category": "CONFLICT",
+      "ImageURL": "https://static.dw.com/image/77536249_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Cuba",
+        "US"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Russia launches deadly strikes on Ukraine as Christmas truce ends",
+      "URL": "https://www.dw.com/en/russia-launches-deadly-strikes-on-ukraine-as-christmas-truce-ends/video-80298717",
+      "Category": "CONFLICT",
+      "ImageURL": "https://static.dw.com/image/80298302_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Russia",
+        "Ukraine"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
       "Headline": "ASML: New US chip bill threatens Dutch firm's China business",
       "URL": "https://www.dw.com/en/asml-new-us-chip-bill-threatens-dutch-firms-china-business/video-80284514",
       "Category": "Status Quo",
@@ -36,22 +86,6 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
-      "URL": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926",
-      "Category": "CONFLICT",
-      "ImageURL": "https://static.dw.com/image/80293002_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Ukraine",
-        "Russia"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
       "Headline": "India and Pakistan close 2026 with old rows, new accusations",
       "URL": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177",
       "Category": "Status Quo",
@@ -68,17 +102,34 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Cyberattack fears: Europe urges people to keep cash at home",
-      "URL": "https://www.dw.com/en/cyberattack-fears-europe-urges-people-to-keep-cash-at-home/video-80286665",
-      "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/77097142_6.jpg",
+      "Headline": "Thousands flee Sudan\u2019s Gallabat as army, RSF battle near Ethiopia border",
+      "URL": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+      "Category": "CONFLICT",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644846106-1797324628.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
-      "TriggerRegion": [
-        "Europe"
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sudan",
+        "Ethiopia"
       ],
-      "TriggerCountry": [],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Israel pounds Lebanon\u2019s Bekaa after killing top Hezbollah commander",
+      "URL": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+      "Category": "CONFLICT",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T205844Z_799056674_RC2WFPAGYBYR_RTRMADP_3_LEBANON-ISRAEL-1798333925.jpg?resize=1920%2C1440",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israel",
+        "Lebanon"
+      ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
@@ -99,40 +150,40 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Russia attacks Ukraine after Christmas ceasefire ends, mayor says",
-      "URL": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-      "Category": "Rumour",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/AP26357481254003-ad5532.jpg",
+      "Headline": "3,Dominican Republic seizes Cuba-bound fuel shipment",
+      "URL": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+      "Category": "CONFLICT",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Russia",
-        "Ukraine"
+        "Dominican Republic",
+        "Cuba"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Bangladesh\u2019s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-      "URL": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
+      "Headline": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+      "URL": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
       "Category": "Rumour",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2025-07/250710-Sheikh-Hasina-rs-696cb7.jpg",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Bangladesh",
-        "India"
+        "Cuba",
+        "U.S."
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Warning issued December 26 at 3:58AM PST until December 26 at 6:00AM PST by NWS Eureka CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9f36a06cac8d6683bf7269afeb91833fb83dd2c.003.1",
+      "Headline": "Storm Warning issued December 27 at 2:28AM PST until December 28 at 4:00AM PST by NWS Eureka CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60e309110ed9a1e676af783e7741e2507b3d692a.001.4",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -148,55 +199,22 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Storm Warning issued December 26 at 3:02AM PST until December 26 at 7:00AM PST by NWS Eureka CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea29ecab7bfeb5b9913191fa3c6aaa0d7bb1cef1.002.1",
+      "Headline": "High Wind Watch issued December 27 at 2:39AM EST until December 29 at 1:00AM EST by NWS Gray ME",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5eab2debba719361b29af589fa175f14b78fde38.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
       "Longitude": null,
       "EventSource": "NWS Alert",
-      "TriggerRegion": [
-        "Eu"
-      ],
+      "TriggerRegion": [],
       "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 25 at 3:20PM PST until December 26 at 4:00PM PST by NWS Eureka CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.be5b3fa1ecb534ba4850f8c98b5a352b828044d0.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [
-        "Eu"
-      ],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Coastal Flood Warning issued December 25 at 3:16PM PST until December 26 at 3:00PM PST by NWS Eureka CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71873fd08650b142151388cf8e07ea1189946fbb.001.3",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [
-        "Eu"
-      ],
-      "TriggerCountry": [
-        "United States"
+        "Sa",
+        "Roc",
+        "Roc"
       ],
       "TriggerADM1": [
-        "Northern"
+        "EST",
+        "EST"
       ],
       "TriggerCity": []
     },
@@ -5462,10 +5480,44 @@
   ],
   "2": [
     {
-      "Headline": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-      "URL": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150",
+      "Headline": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+      "URL": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524",
       "Category": "CONFLICT",
-      "ImageURL": "https://static.dw.com/image/80297039_6.jpg",
+      "ImageURL": "https://static.dw.com/image/80299544_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israel"
+      ],
+      "TriggerADM1": [
+        "south"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "2 women killed in Riyadh as Yemen fighting escalates",
+      "URL": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718",
+      "Category": "Status Quo",
+      "ImageURL": "https://static.dw.com/image/80298807_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Yemen"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Riyadh"
+      ]
+    },
+    {
+      "Headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "URL": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150",
+      "Category": "Rumour",
+      "ImageURL": "https://static.dw.com/image/80298288_6.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -5478,62 +5530,31 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Finland downs likely Russian cruise missile",
-      "URL": "https://www.dw.com/en/finland-downs-likely-russian-cruise-missile/video-80296505",
-      "Category": "CONFLICT",
-      "ImageURL": "https://static.dw.com/image/80296076_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Finland",
-        "Russian"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "DR Congo: Ebola outbreak death toll tops 7,000",
-      "URL": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7000/a-80297642",
-      "Category": "Natural Disaster",
-      "ImageURL": "https://static.dw.com/image/80159145_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "DR Congo"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "URL": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108",
-      "Category": "Rumour",
-      "ImageURL": "https://static.dw.com/image/74873667_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Chadian"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Palestinian Christians mark Christmas amid Israeli settler violence",
-      "URL": "https://www.dw.com/en/palestinian-christians-mark-christmas-amid-israeli-settler-violence/video-80296271",
+      "Headline": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "URL": "https://www.dw.com/en/russia-ukraine-war-mariupol-graveyard-housing/a-78360176",
       "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/80296293_6.jpg",
+      "ImageURL": "https://static.dw.com/image/78236479_6.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Israeli"
+        "Ukraine"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Mada Masr case puts press freedom on trial in Egypt",
+      "URL": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
+      "Category": "Status Quo",
+      "ImageURL": "https://static.dw.com/image/79736768_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Egypt"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
@@ -5569,86 +5590,73 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "URL": "https://www.dw.com/en/falling-birth-rates-russias-controversial-anti-abortion-drive/a-80111404",
-      "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/79701498_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Russia"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Finland downed suspected Russian cruise missile, Stubb says",
-      "URL": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962",
+      "Headline": "Afghan foreign minister says Pakistan\u2019s demands \u2018unacceptable\u2019",
+      "URL": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable",
       "Category": "Rumour",
-      "ImageURL": "https://static.dw.com/image/80296045_6.jpg",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2023/05/AP23127424791913-1683532561.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Finland",
-        "Russian"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Pakistan's mineral ambitions hampered by division, violence",
-      "URL": "https://www.dw.com/en/pakistans-mineral-ambitions-hampered-by-division-violence/a-80287877",
-      "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/80152666_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
+        "Afghan",
         "Pakistan"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Bangladesh's viral birdkeeper inspired to protect wildlife",
-      "URL": "https://www.dw.com/en/bangladeshs-viral-birdkeeper-inspired-to-protect-wildlife/video-80260151",
+      "Headline": "\u2018You think things can\u2019t get worse\u2019: Iran\u2019s civilians endure tumultuous year",
+      "URL": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year",
       "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/80254879_6.jpg",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Bangladesh"
+        "Iran"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Chad says 56 soldiers killed in Boko Haram attack",
-      "URL": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-      "Category": "Rumour",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_86P84R7-1777286325.jpg?resize=1200%2C675",
+      "Headline": "Yemen gov\u2019t forces launch air raids on Houthi targets in several provinces",
+      "URL": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
+      "Category": "Status Quo",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2daa9ca06e-1798154908.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Chad"
+        "Yemen"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Thousands of flights disrupted, power cut due to US storms: The latest",
-      "URL": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+      "Headline": "Netanyahu rallies thousands against Israel\u2019s new government in Tel Aviv",
+      "URL": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
       "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6bdc75a7-1798204380.jpg?resize=1920%2C1440",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b308d100848-1798343952.jpg?resize=1920%2C1440",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israel"
+      ],
+      "TriggerADM1": [
+        "Tel Aviv"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Trump has not lost his power to shape US politics",
+      "URL": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics",
+      "Category": "Sports Results",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2da3a7b92f-1798153127_d96f6f-1798355072.jpg?resize=1200%2C630&quality=80",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -5660,26 +5668,40 @@
       "TriggerCity": []
     },
     {
-      "Headline": "6,US warship spotted off Cuban coast as fears of a strike grow",
-      "URL": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
-      "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
+      "Headline": "Trump says \u2018we\u2019ll figure out\u2019 whether to take military action against Cuba",
+      "URL": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-09/260908-marco-rubio-ch-1244-525394.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "US",
+        "Cuba"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Rubio in talks with Cuban officials, Trump says",
+      "URL": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
         "Cuban"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Partial dam failure in Georgia forces evacuations",
-      "URL": "https://www.nbcnews.com/nightly-news/video/severe-flooding-hits-northeast-and-south-georgia-275897925942",
-      "Category": "Natural Disaster",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798241803634_nn_sb_christmas_day_flooding_261225_S3_1920x1080-24nstu.jpg",
+      "Headline": "Floodwater swamps areas from New England to Georgia",
+      "URL": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636",
+      "Category": "Status Quo",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798330030031_wnn_jki_holiday_storms_261226_S3_1920x1080-9a7iij.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -5688,9 +5710,91 @@
         "Georgia"
       ],
       "TriggerADM1": [
+        "England",
         "Georgia"
       ],
       "TriggerCity": []
+    },
+    {
+      "Headline": "Israel\u2019s latest anti-government protest turns violent as new leader warns against incitement",
+      "URL": "https://www.nbcnews.com/world/israel/israel-anti-government-protests-rcna616510",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261226-protest-israel-ch-1304-6b80b1.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israel"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "URL": "https://www.nbcnews.com/world/middle-east/idf-targets-hezbollah-official-rcna616520",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261226-mount-lebanon-ch-1356-ecfb6a.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israel",
+        "Lebanese"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Four dead after Florida man told 911 he \u2018killed his family\u2019 in stabbing, police say",
+      "URL": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261226-marisol-vista-apt-complex-fla-ch-0807-8f3eb8.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [
+        "Florida"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+      "URL": "https://www.nbcnews.com/sports/nfl/packers-zaire-franklin-family-threatened-play-bears-monangai-rcna616506",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261226-Zaire-Franklin-ch-1152-0708e7.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [
+        "Zaire"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Iraqi militia warns residents near U.S. embassy to move, sparking Baghdad clampdown",
+      "URL": "https://www.nbcnews.com/world/middle-east/iraqi-militia-warns-residents-us-embassy-move-rcna616476",
+      "Category": "Rumour",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261226-Baghdad-embassy-ch-0750-f4826a.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Iraqi",
+        "U.S."
+      ],
+      "TriggerADM1": [
+        "Baghdad"
+      ],
+      "TriggerCity": [
+        "Baghdad"
+      ]
     },
     {
       "Headline": "Congo\u2019s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
@@ -5711,7 +5815,7 @@
       "Headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
       "URL": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
       "Category": "CONFLICT",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/AP26359481498546-7604e8.jpg",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261226-russian-strike-ch-0800-49b02a.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -5724,53 +5828,26 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
-      "URL": "https://www.nbcnews.com/news/us-news/virginia-doctor-shot-hospital-parking-lot-self-described-ex-patient-rcna616403",
-      "Category": "Rumour",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261225-virginia-shooting-vl-1043a-1958e5.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
+      "Headline": "Special Marine Warning issued December 27 at 6:36AM CST until December 27 at 7:15AM CST by NWS Mobile AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a60b58cbf465150b382741ad0630fc43e546f250.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.40466666666667,
+      "Longitude": -86.96466666666667,
+      "EventSource": "NWS Alert",
       "TriggerRegion": [],
-      "TriggerCountry": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
       "TriggerADM1": [
-        "Virginia"
+        "Bay",
+        "Santa Rosa"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Magnitude 5.8 earthquake strikes 34 km ESE of Erci\u015f, Turkey",
-      "URL": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 38.91,
-      "Longitude": 43.7259,
-      "EventSource": "USGS Earthquake",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Turkey"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:07AM CST until December 26 at 11:30AM CST by NWS Lincoln IL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d1093b4aa5891e4b6944da5d8958843a9d1b3e7.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 38.69142857142857,
-      "Longitude": -88.36714285714287,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 26 at 2:22AM PST until December 26 at 7:00AM PST by NWS Medford OR",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cc38d3ba6612634192eedb3dc3649683bc4df013.001.1",
+      "Headline": "Red Flag Warning issued December 27 at 2:14AM HST until December 27 at 6:00PM HST by NWS Honolulu HI",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.995169738a85b1b379375b97c4b84e0e325c7c4b.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5784,8 +5861,74 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Coastal Flood Warning issued December 26 at 1:26AM PST until December 26 at 11:00AM PST by NWS Seattle WA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f52d09e5c7f3b1775e3a64732a61670aa4266a8e.005.1",
+      "Headline": "Storm Warning issued December 27 at 3:01AM AKST until December 28 at 3:00AM AKST by NWS Juneau AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3e3c36c66ac2ca741973d612f869baa1838ff1a.001.4",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued December 27 at 1:28AM PST until December 30 at 7:00PM PST by NWS Sacramento CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1991c1fe7340876bed47b547fb6337307dd4c229.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "South",
+        "Central",
+        "Eastern",
+        "Nevada",
+        "Northern",
+        "Central",
+        "Southern",
+        "Northern",
+        "Central",
+        "Eastern",
+        "Western",
+        "Central",
+        "Eastern",
+        "Western",
+        "Central",
+        "Northeast",
+        "Western",
+        "Central",
+        "Delta",
+        "Delta",
+        "Central",
+        "Eastern",
+        "Western",
+        "Central"
+      ],
+      "TriggerCity": [
+        "Sacramento",
+        "Sacramento",
+        "Sacramento",
+        "Sacramento"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued December 27 at 4:14AM EST until December 28 at 7:00AM EST by NWS Raleigh NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.182911a6b059dc3d8d5e8a882ef84e5e2be40166.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5796,16 +5939,115 @@
         "Sa"
       ],
       "TriggerADM1": [
-        "San Juan",
-        "Western"
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued December 27 at 1:01AM PST until December 30 at 4:00PM PST by NWS San Francisco CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1baaa0ea2227d8e8662f77948ea94b7344ad690d.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "North",
+        "Bay",
+        "East",
+        "Bay"
       ],
       "TriggerCity": [
-        "Seattle"
+        "San Francisco",
+        "San Jose"
       ]
     },
     {
-      "Headline": "Winter Storm Watch issued December 26 at 2:23AM EST until December 28 at 6:00AM EST by NWS Blacksburg VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55d1dc85f30f1bbadd52fc13baf9d85bf69ec857.001.2",
+      "Headline": "Flood Watch issued December 27 at 3:32AM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.737222a4c3e1b56d7093583be023f9950dbc2fa3.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Delaware",
+        "Western",
+        "Eastern",
+        "Delaware",
+        "Western",
+        "Eastern",
+        "Western",
+        "Eastern"
+      ],
+      "TriggerCity": [
+        "Salem",
+        "Philadelphia"
+      ]
+    },
+    {
+      "Headline": "Storm Watch issued December 27 at 2:34AM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a558c46c0b45043ce78708b20c6739dfb19bfb.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Washington",
+        "Bay",
+        "North",
+        "Bay",
+        "North",
+        "Bay",
+        "Eastern",
+        "Bay"
+      ],
+      "TriggerCity": [
+        "Baltimore",
+        "Tangier"
+      ]
+    },
+    {
+      "Headline": "Storm Warning issued December 27 at 2:28AM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.75ffc6e98a837a8a7e1e5f70372cf18e11149875.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 27 at 2:27AM EST until December 28 at 9:00AM EST by NWS Baltimore MD/Washington DC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5e47f192177c105d0a19e31a0a4370fe6cb3114.001.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5817,13 +6059,16 @@
       ],
       "TriggerADM1": [
         "EST",
-        "EST"
+        "EST",
+        "Washington"
       ],
-      "TriggerCity": []
+      "TriggerCity": [
+        "Baltimore"
+      ]
     },
     {
-      "Headline": "Flood Watch issued December 26 at 1:53AM EST until December 29 at 7:00AM EST by NWS Upton NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a489e2bbfd45a4f3bb9e557926164829dff99ac0.001.1",
+      "Headline": "Flood Watch issued December 27 at 1:58AM EST until December 29 at 7:00AM EST by NWS Upton NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9f172428674519d9a663666be6fef05fb88cfa60.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5869,26 +6114,8 @@
       ]
     },
     {
-      "Headline": "Flood Watch issued December 26 at 1:53AM EST until December 29 at 1:00AM EST by NWS State College PA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c224cc8f0d616d537bba052fd578de45a556e27.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Lebanon"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Watch issued December 26 at 1:40AM EST until December 28 at 10:00PM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d7673666e9d54aa761f9d6cee2dd2f677e67ecf.001.1",
+      "Headline": "Winter Storm Warning issued December 27 at 1:56AM EST until December 28 at 9:00AM EST by NWS Blacksburg VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5407df60fd9e99da72be4fe634c6a8c0c4601cf.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5905,8 +6132,72 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 26 at 1:34AM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4632815489215f249c0ee17c7ed72115c5359fb.001.1",
+      "Headline": "Flood Watch issued December 27 at 1:54AM EST until December 29 at 1:00AM EST by NWS State College PA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b6f5b2a54b97a8357dcee159ed3ef1cd695f835.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Lebanon"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued December 27 at 1:52AM EST until December 28 at 7:00PM EST by NWS Upton NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07d970ecc8acfc05fa5fe9ff74de597a4259f605.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Roc"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Northern",
+        "Northern",
+        "Northern",
+        "Northern",
+        "Southern",
+        "Southern",
+        "Southern",
+        "Southern",
+        "Eastern",
+        "Western",
+        "Eastern",
+        "Western",
+        "Eastern",
+        "Western",
+        "Eastern",
+        "Northern",
+        "Southern",
+        "New York",
+        "Northeast",
+        "Southwest",
+        "Southeast",
+        "Northern",
+        "Northern",
+        "Southern",
+        "Southern"
+      ],
+      "TriggerCity": [
+        "London",
+        "London"
+      ]
+    },
+    {
+      "Headline": "High Wind Watch issued December 27 at 1:16AM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.958d606452f2a2ba2fab9a7a606fa1f39acd07e6.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5923,9 +6214,7 @@
         "Western",
         "Eastern",
         "Delaware",
-        "Western",
         "Eastern",
-        "Western",
         "Eastern"
       ],
       "TriggerCity": [
@@ -5934,8 +6223,8 @@
       ]
     },
     {
-      "Headline": "Winter Storm Watch issued December 25 at 8:44PM AKST until December 28 at 9:00AM AKST by NWS Juneau AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ae1d3d766b7811594f6ecd77b8f558a0e0bab617.001.1",
+      "Headline": "Winter Storm Watch issued December 26 at 8:51PM AKST until December 29 at 3:00AM AKST by NWS Juneau AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09c0443278da497b6b92476554cbca95c86894a1.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5949,8 +6238,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Warning issued December 25 at 10:42PM MST until December 27 at 2:00AM MST by NWS Great Falls MT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24067fb53ce8d0f84ec5dad3be02ced93d260cce.001.2",
+      "Headline": "High Wind Watch issued December 26 at 8:48PM AKST until December 28 at 6:00AM AKST by NWS Juneau AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6e7e85bda03f8e749819e0af949363e5dae55ac.001.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5964,8 +6253,29 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 26 at 12:37AM EST until December 29 at 7:00AM EST by NWS Albany NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.542a5a94723345daf870bfd8036f127eaa503f13.001.1",
+      "Headline": "Flood Warning issued December 27 at 12:47AM EST until December 28 at 3:00PM EST by NWS Indianapolis IN",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9a3def4e227abfe18a5a295614aeba03c43623c.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 38.93,
+      "Longitude": -85.98428571428572,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "India"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Washington"
+      ],
+      "TriggerCity": [
+        "Indianapolis"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued December 27 at 12:31AM EST until December 29 at 7:00AM EST by NWS Albany NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ba575b8009a6a3a2792b066e8c6628cbe736b0d.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -5989,8 +6299,23 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 11:55PM EST until December 26 at 10:45AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ecc8534bf00b56121613a780b6c34509b6eb534e.001.1",
+      "Headline": "Storm Warning issued December 26 at 7:11PM AKST until December 28 at 5:00AM AKST by NWS Juneau AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ddc88151781fa5f0edf01d10fbc47074818ba9b1.012.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 10:12PM EST until December 27 at 10:45AM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ce32c062c47f8f065a7cb79ea3eaed031db6839.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 39.47500000000001,
@@ -6009,28 +6334,8 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 10:02PM EST until December 27 at 7:00AM EST by NWS Northern Indiana",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99c13b4a078b3ac1992dbd7247ded7cff2cda479.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.67,
-      "Longitude": -85.05799999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "India"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Northern",
-        "Indiana"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 10:02PM EST until December 29 at 7:00AM EST by NWS Northern Indiana",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99c13b4a078b3ac1992dbd7247ded7cff2cda479.002.1",
+      "Headline": "Flood Warning issued December 26 at 9:41PM EST until December 29 at 4:00AM EST by NWS Northern Indiana",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ec37a9d449ef543b9838be65311478da39270c5.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 41.42833333333333,
@@ -6049,62 +6354,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 8:22PM CST until December 27 at 6:00PM CST by NWS Mobile AL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.47818e7e0855d7a96ba748f82960db1e944651c8.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.73142857142857,
-      "Longitude": -86.54714285714284,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:58PM EST until December 29 at 2:30AM EST by NWS Indianapolis IN",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5ba37d33ddcb2c76172a225fe38f216d536b53f.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 38.93,
-      "Longitude": -85.98428571428572,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "India"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Washington"
-      ],
-      "TriggerCity": [
-        "Indianapolis"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 7:58PM EST until December 26 at 10:00AM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aab64cfae18dc3f223a25dbe8c2cdd7290607b1f.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 44.123,
-      "Longitude": -70.081,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 25 at 3:49PM AKST until December 26 at 5:00PM AKST by NWS Fairbanks AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9bb0149779cd0532836954d3291bc3b5b5cc1ec8.014.1",
+      "Headline": "Heavy Freezing Spray Warning issued December 26 at 3:49PM AKST until December 27 at 5:00PM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54690c4a0fbc80f241e5b294c491c3059e781267.014.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6120,8 +6371,53 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Heavy Freezing Spray Warning issued December 25 at 3:39PM AKST until December 26 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6d19b386f2278179c5d43a8489db2ed0e941e94.037.2",
+      "Headline": "Flood Warning issued December 26 at 6:40PM CST until December 29 at 6:00PM CST by NWS Mobile AL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af12cf8241f0af95a12825dd0ffb41d707ac0556.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.73142857142857,
+      "Longitude": -86.54714285714284,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Storm Warning issued December 26 at 2:22PM AKST until December 27 at 5:00PM AKST by NWS Juneau AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e9795539d00fe89fd38dfddc3fd8acc863dd607.012.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Storm Warning issued December 26 at 1:55PM AKST until December 28 at 5:00AM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3d793feeb9f3996951f4f4fe75811d96564da0e2.029.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Heavy Freezing Spray Warning issued December 26 at 1:55PM AKST until December 28 at 5:00AM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3d793feeb9f3996951f4f4fe75811d96564da0e2.037.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6130,6 +6426,53 @@
       "TriggerRegion": [],
       "TriggerCountry": [
         "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Storm Warning issued December 26 at 1:55PM AKST until December 27 at 5:00PM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3d793feeb9f3996951f4f4fe75811d96564da0e2.028.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Heavy Freezing Spray Warning issued December 26 at 3:46AM AKST until December 27 at 5:00AM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.385ddb916952455438fc54545f8d63dd530e5bb2.014.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "Southwest"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Storm Warning issued December 26 at 3:44AM AKST until December 27 at 5:00PM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4026f76b179cf42f7686adcce814862f6030c20.028.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
@@ -6148,140 +6491,6 @@
       ],
       "TriggerADM1": [],
       "TriggerCity": []
-    },
-    {
-      "Headline": "Coastal Flood Warning issued December 25 at 1:32PM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.228e42efff01e2199b4de70f03adc8fe2f74a937.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "Southern",
-        "Bay"
-      ],
-      "TriggerCity": [
-        "San Francisco"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 25 at 12:08PM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "Nevada",
-        "Nevada",
-        "Nevada",
-        "Nevada",
-        "Nevada",
-        "Nevada",
-        "Nevada",
-        "Northern",
-        "Nevada",
-        "Nevada",
-        "Southern"
-      ],
-      "TriggerCity": [
-        "Sacramento"
-      ]
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 25 at 3:46AM AKST until December 26 at 5:00AM AKST by NWS Fairbanks AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.26fcdaa9baf72c1c0e7dc0b6f2d6c325bcdba1d8.014.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "Southwest"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 24 at 3:40PM AKST until December 26 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1911a0c229677f381dd54ee298977da1df2ff1cb.037.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "River discharge near Shantou, China running 2.2x above its typical range, indicating elevated flood risk",
-      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=23.375&longitude=116.67502",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 23.35489,
-      "Longitude": 116.67876,
-      "EventSource": "Open-Meteo Flood",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "China"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "Shantou"
-      ]
-    },
-    {
-      "Headline": "River discharge near Shanwei, China running 2.0x above its typical range, indicating elevated flood risk",
-      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=22.775002&longitude=115.32501",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 22.78199,
-      "Longitude": 115.3475,
-      "EventSource": "Open-Meteo Flood",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "China"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "Shanwei"
-      ]
-    },
-    {
-      "Headline": "River discharge near Taoyuan, Taiwan running 1.6x above its typical range, indicating elevated flood risk",
-      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=24.975006&longitude=121.275024",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 24.99368,
-      "Longitude": 121.29696,
-      "EventSource": "Open-Meteo Flood",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Taiwan"
-      ],
-      "TriggerADM1": [
-        "Taoyuan"
-      ],
-      "TriggerCity": [
-        "Taoyuan"
-      ]
     },
     {
       "Headline": "Eruptive activity reported at Karangtang Volcano, Indonesia",
@@ -67523,145 +67732,8 @@
   ],
   "3": [
     {
-      "Headline": "New York family killed in car crash while driving wrongly accused son home from jail",
-      "URL": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413",
-      "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261225-jordy-lopez-vl-217p-8b4818.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [],
-      "TriggerADM1": [
-        "New York",
-        "car"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Alarmed New Jersey lawmakers seek restrictions on gambling following NBC News reporting",
-      "URL": "https://www.nbcnews.com/news/us-news/new-jersey-lawmakers-seek-restrictions-online-gambling-sports-betting-rcna615405",
-      "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261223-new-jersey-gambling-impact-cs-56eb72.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [],
-      "TriggerADM1": [
-        "New Jersey"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 7:19AM EST until December 26 at 1:00PM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f97651b7676388c6871ff36598f60c4bfeed9eaf.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.92,
-      "Longitude": -74.266,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 7:18AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fee92a1ff5367eccbe5f2cc1ece688e6d1d4919a.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.48,
-      "Longitude": -74.58571428571429,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 7:16AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.67994b1bb7d70718a9665ef1525fa6199d3efa15.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.87,
-      "Longitude": -74.38000000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 7:12AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6986473027ccad0d896b5d6b20c6cdc01d7fe8f8.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.854,
-      "Longitude": -74.314,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 7:12AM EST until December 27 at 10:00AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6986473027ccad0d896b5d6b20c6cdc01d7fe8f8.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.66800000000001,
-      "Longitude": -74.534,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Warning issued December 26 at 4:04AM PST until December 26 at 11:00AM PST by NWS Seattle WA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c879b2a4533e85cd1657e4b05808a475b101e384.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Northern"
-      ],
-      "TriggerCity": [
-        "Seattle"
-      ]
-    },
-    {
-      "Headline": "Flood Watch issued December 26 at 6:52AM EST until December 29 at 7:00AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61f33d05b17e819837a7b6f2bed6e64c7e94de89.001.1",
+      "Headline": "Storm Watch issued December 27 at 7:00AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2aa90897b968a2dc85bf8de595195f4c086f0320.006.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67673,15 +67745,18 @@
       ],
       "TriggerADM1": [
         "EST",
-        "EST"
+        "EST",
+        "Bay",
+        "Bay",
+        "Bay",
+        "Bay",
+        "Bay"
       ],
-      "TriggerCity": [
-        "Boston"
-      ]
+      "TriggerCity": []
     },
     {
-      "Headline": "Storm Watch issued December 26 at 6:45AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.be71c83116bef63a216bb1914aae742a33fd8819.008.1",
+      "Headline": "Storm Watch issued December 27 at 7:00AM EST until December 29 at 12:00AM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2aa90897b968a2dc85bf8de595195f4c086f0320.004.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -67693,236 +67768,15 @@
       ],
       "TriggerADM1": [
         "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Warning issued December 26 at 3:39AM PST until December 26 at 7:00AM PST by NWS Medford OR",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c6a983e538885ff34a91a0b8c1d23727c13eb0c.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Central"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Warning issued December 26 at 3:39AM PST until December 26 at 12:00PM PST by NWS Medford OR",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c6a983e538885ff34a91a0b8c1d23727c13eb0c.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Central",
-        "Eastern"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:24AM EST until December 26 at 9:43PM EST by NWS State College PA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a77224abc5ee5877cf1889fce48b10fa267f60.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.23,
-      "Longitude": -77.24600000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
         "EST",
-        "EST"
+        "Virginia",
+        "North Carolina"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 26 at 6:17AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82f03a1541bb88400f933de13d3c4938df033c62.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.49399999999999,
-      "Longitude": -72.52,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:17AM EST until December 26 at 5:30PM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.129475cdca43550fbadd345613bdb2721dba6dcc.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.81,
-      "Longitude": -72.80000000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:17AM EST until December 27 at 1:00AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.129475cdca43550fbadd345613bdb2721dba6dcc.010.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.94199999999999,
-      "Longitude": -72.656,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:16AM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cc0d1225801591f6f13fe26b427482a3e0175075.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 36.26571428571429,
-      "Longitude": -76.99000000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:15AM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0f4b8291da87591e04025b7ef346d77c81e2798.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 38.23428571428571,
-      "Longitude": -75.45000000000002,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:13AM EST until December 27 at 1:00AM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e2b891aa29588367644ffdeab9e233e1138fa2b.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 36.036,
-      "Longitude": -76.992,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 6:11AM EST until December 26 at 8:48PM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca4b3bbde1104311d547e1a459634d0021ac9180.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 37.59333333333333,
-      "Longitude": -77.67999999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 26 at 2:50AM PST until December 26 at 10:00PM PST by NWS Medford OR",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ad6b5322320e5a528d2af69d41aa83219e4c693.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "South",
-        "Central",
-        "Oregon",
-        "Cascades",
-        "Southern",
-        "Oregon",
-        "Cascades"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 5:49AM EST until December 29 at 5:00AM EST by NWS Columbia SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3852d0f3f128c59a14a3421ddb610b83eb6bd6d.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 33.81,
-      "Longitude": -80.878,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 5:49AM EST until December 28 at 1:36PM EST by NWS Columbia SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3852d0f3f128c59a14a3421ddb610b83eb6bd6d.002.1",
+      "Headline": "Flood Warning issued December 27 at 6:23AM EST until December 28 at 12:15PM EST by NWS Columbia SC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d83e727bcfbbdbfa6fba81772f754f908b97cca.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 33.904,
@@ -67939,33 +67793,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Warning issued December 26 at 3:17AM MST until December 26 at 2:00PM MST by NWS Midland/Odessa TX",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.595e11751a9e72ee162a74c434fb1d620c72bb1c.001.1",
+      "Headline": "Flood Warning issued December 27 at 6:23AM EST until December 29 at 10:00PM EST by NWS Columbia SC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d83e727bcfbbdbfa6fba81772f754f908b97cca.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Delaware"
-      ],
-      "TriggerCity": [
-        "Guadalupe",
-        "Guadalupe",
-        "Guadalupe"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 5:02AM EST until December 26 at 7:00PM EST by NWS Caribou ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.135b61737a20801b935da1ca97a08daac7e48f50.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 45.15666666666667,
-      "Longitude": -68.64222222222222,
+      "Latitude": 33.81,
+      "Longitude": -80.878,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -67978,12 +67811,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 26 at 4:38AM EST until December 26 at 2:46PM EST by NWS Caribou ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a7ffb3057787a709b51bd0e103796f7db218b48.001.1",
+      "Headline": "Storm Watch issued December 27 at 6:20AM EST until December 29 at 1:00AM EST by NWS Gray ME",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e65864e18c864264e0a53866dc13c14505887048.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 45.255,
-      "Longitude": -68.8325,
+      "Latitude": null,
+      "Longitude": null,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -67996,12 +67829,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 26 at 4:32AM EST until December 26 at 8:00AM EST by NWS Upton NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82b1c89a19dca1c3c5413ecbfd414a00182a1248.001.1",
+      "Headline": "Flood Watch issued December 27 at 5:35AM EST until December 29 at 7:00PM EST by NWS Caribou ME",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8af4a39f0c9a35c87685433326d913a34a825b6.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 41.42888888888889,
-      "Longitude": -73.45666666666666,
+      "Latitude": null,
+      "Longitude": null,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68009,59 +67842,21 @@
       ],
       "TriggerADM1": [
         "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Coastal Flood Warning issued December 26 at 1:26AM PST until December 26 at 10:00AM PST by NWS Seattle WA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f52d09e5c7f3b1775e3a64732a61670aa4266a8e.006.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Western",
-        "South",
+        "EST",
+        "Central",
         "Southern",
+        "Central",
+        "Washington",
+        "Washington",
         "Southern",
-        "Southern",
-        "Northern",
-        "Eastern"
-      ],
-      "TriggerCity": [
-        "Seattle",
-        "Seattle"
-      ]
-    },
-    {
-      "Headline": "Coastal Flood Warning issued December 26 at 1:26AM PST until December 26 at 5:00PM PST by NWS Seattle WA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f52d09e5c7f3b1775e3a64732a61670aa4266a8e.001.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
         "Northern",
         "Washington"
       ],
-      "TriggerCity": [
-        "Seattle"
-      ]
+      "TriggerCity": []
     },
     {
-      "Headline": "High Wind Watch issued December 26 at 2:18AM MST until December 26 at 12:00PM MST by NWS Cheyenne WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b4ba6ff731a0701241558badb964401be65a876.001.2",
+      "Headline": "Flood Watch issued December 27 at 5:35AM EST until December 28 at 1:00PM EST by NWS Blacksburg VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4ea3da7a9491e43e313007d386090230d49332b.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68072,13 +67867,34 @@
         "United States"
       ],
       "TriggerADM1": [
-        "North"
+        "EST",
+        "EST",
+        "Charlotte"
+      ],
+      "TriggerCity": [
+        "Charlotte"
+      ]
+    },
+    {
+      "Headline": "High Wind Warning issued December 27 at 1:25AM PST until December 28 at 10:00AM PST by NWS Medford OR",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab153ea2f0d2ddb8c15c1789cc35edb47facfeb8.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Central"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Watch issued December 26 at 2:18AM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b4ba6ff731a0701241558badb964401be65a876.002.1",
+      "Headline": "High Wind Watch issued December 27 at 1:21AM PST until December 30 at 7:00PM PST by NWS Hanford CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.364bbb873e960d1cfdfba3554872a3914d068bad.003.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68089,35 +67905,20 @@
         "United States"
       ],
       "TriggerADM1": [
-        "South",
+        "West",
+        "north",
+        "West",
         "South"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 26 at 3:49AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73315aa9a7df03911c69e518152573e4c05c79aa.001.1",
+      "Headline": "Storm Warning issued December 27 at 3:55AM EST until December 28 at 7:00PM EST by NWS Upton NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb278c9a53edb9fe859ba57dad8fd3b98d3ea749.001.3",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 41.0,
-      "Longitude": -74.32857142857142,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 3:43AM EST until December 27 at 1:22AM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7939ab653579f599ba5480942b8e01936520dc2.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 44.45333333333333,
-      "Longitude": -70.65083333333332,
+      "Latitude": null,
+      "Longitude": null,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68130,8 +67931,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Freeze Warning issued December 26 at 3:18AM EST until December 26 at 9:00AM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2885e55ea28e51406faa2022ad2a912417154abe.002.1",
+      "Headline": "Flood Watch issued December 27 at 3:44AM EST until December 29 at 1:00PM EST by NWS Gray ME",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fee7f486eba6f4e96eb72ba2e947409b3c8c150.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68144,123 +67945,15 @@
       "TriggerADM1": [
         "EST",
         "EST",
-        "Eastern",
-        "Eastern",
-        "Eastern",
-        "Western",
-        "Western",
-        "Western",
-        "Western",
-        "Central",
-        "Northern",
-        "Western",
-        "Western",
-        "Northern",
         "Southern",
-        "Western"
-      ],
-      "TriggerCity": [
-        "Jacksonville",
-        "Hamilton",
-        "Hamilton"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 2:17AM EST until December 28 at 2:12AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.720d0555356b162af9b491ca2dc5e3670f055417.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 31.12,
-      "Longitude": -85.77,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 2:17AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.720d0555356b162af9b491ca2dc5e3670f055417.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.54571428571429,
-      "Longitude": -85.93857142857142,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "Washington"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 2:17AM EST until December 30 at 4:00PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.720d0555356b162af9b491ca2dc5e3670f055417.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.85571428571429,
-      "Longitude": -85.85857142857142,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Washington"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 26 at 2:06AM EST until December 29 at 7:00AM EST by NWS State College PA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ccfd890d8c18a1899893b77808ea5830b6438b87.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
+        "Southern",
         "Northern"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Storm Warning issued December 25 at 11:06PM PST until December 26 at 7:00AM PST by NWS Portland OR",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e2e97abb37c9ba565dc9c72c6455402e3b47e3a8.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Portland"
-      ],
-      "TriggerCity": [
-        "Portland"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 26 at 2:02AM EST until December 29 at 7:00AM EST by NWS Binghamton NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.180b9a1d26ef2cae91a388b5382ffeeb59587194.001.1",
+      "Headline": "High Wind Watch issued December 27 at 3:40AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c64f1de0a53aba35058b8265f8a05e99e05ee175.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68273,204 +67966,14 @@
       "TriggerADM1": [
         "EST",
         "EST",
-        "Delaware"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 2:01AM EST until December 26 at 11:30PM EST by NWS Burlington VT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.05039ae5bdb3e1ba76fff5034a8ef6dce4c040df.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 43.61647058823529,
-      "Longitude": -73.03764705882352,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 26 at 1:59AM EST until December 29 at 1:00PM EST by NWS Albany NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4afc11289997f4e892cd4995c50ab6416ba138eb.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Northern",
-        "Northern",
-        "Western",
-        "Western",
-        "Western",
-        "Ulster",
-        "Western"
-      ],
-      "TriggerCity": [
-        "Hamilton"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 26 at 1:58AM EST until December 28 at 12:00PM EST by NWS Baltimore MD/Washington DC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17cd58f6e682548140dc643856e1e76c44443b01.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Washington",
-        "Northern",
-        "Virginia",
-        "Central",
+        "Maryland",
         "Virginia"
       ],
-      "TriggerCity": [
-        "Baltimore"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 26 at 1:55AM EST until December 29 at 1:00PM EST by NWS Burlington VT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c3fa623ddcfaff37498a78119a96150d97c21ad.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Northern",
-        "Northern",
-        "Eastern",
-        "Southern",
-        "Western",
-        "Western",
-        "Eastern",
-        "Eastern",
-        "Eastern",
-        "Eastern",
-        "Eastern",
-        "Western"
-      ],
       "TriggerCity": []
     },
     {
-      "Headline": "Freeze Warning issued December 26 at 1:53AM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3bb523ab50bbf912152253864443b78623b0d197.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "South",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 1:17AM EST until December 27 at 3:20PM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1026ec139a17010c7e6930db4dfe1af5f4b13d6c.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 44.342,
-      "Longitude": -69.74,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 1:07AM EST until December 27 at 1:00PM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6afb0f5517ebd90e2dfcc7a8a8f4ffc83202273e.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 44.26799999999999,
-      "Longitude": -69.774,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Watch issued December 25 at 11:06PM MST until December 27 at 9:00AM MST by NWS Billings MT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0a867b228511776c956fe0a8e4446d830265226.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Northern"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 26 at 12:43AM EST until December 27 at 5:00AM EST by NWS Albany NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6cb5465a05c0e1acd5e847e01e572e15b0e4c5db.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.386,
-      "Longitude": -73.168,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Warning issued December 25 at 10:42PM MST until December 27 at 3:00PM MST by NWS Great Falls MT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24067fb53ce8d0f84ec5dad3be02ced93d260cce.002.2",
+      "Headline": "High Wind Warning issued December 27 at 1:36AM MST until December 27 at 3:00PM MST by NWS Great Falls MT",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4ebba0a2f83107b1192644fd9490a2a692adb53c.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68487,8 +67990,127 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 26 at 12:41AM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5b074c54f71f98da43404826a292e3b5685597f.001.1",
+      "Headline": "High Wind Warning issued December 27 at 1:24AM MST until December 27 at 8:00PM MST by NWS Cheyenne WY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8554dff4bbd16c58cc015ebf07772fb702a338f2.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Central",
+        "Southwest",
+        "North",
+        "South",
+        "South"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 27 at 2:45AM EST until December 31 at 7:00PM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63b1b5990c7151ff075ec261b1399b8a66ba1478.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 36.036,
+      "Longitude": -76.992,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued December 27 at 2:37AM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.12578015328db7bd7ef2726afce75962476b4aaf.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Washington",
+        "District of Columbia",
+        "Northern",
+        "Southern",
+        "Central",
+        "Southeast",
+        "Central",
+        "Southeast",
+        "Southeast",
+        "Northern",
+        "Southern",
+        "Western",
+        "Eastern",
+        "Central",
+        "Southeast"
+      ],
+      "TriggerCity": [
+        "Baltimore",
+        "Baltimore",
+        "Baltimore",
+        "Alexandria"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued December 27 at 2:37AM EST until December 28 at 1:00PM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.670f522cc53ac28876bcaa646f5ca6929ba68f1a.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Maryland",
+        "Western",
+        "Eastern",
+        "Westmoreland",
+        "Virginia",
+        "Western",
+        "Eastern",
+        "Western",
+        "Hanover",
+        "Eastern",
+        "Hanover",
+        "Western",
+        "Eastern",
+        "Western",
+        "Eastern",
+        "Western",
+        "Eastern",
+        "Western",
+        "Eastern",
+        "Western",
+        "Eastern"
+      ],
+      "TriggerCity": [
+        "Hanover",
+        "Hanover"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued December 27 at 2:33AM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b904e1766363c6abfa4da6a8fa276387a88211e.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68521,8 +68143,283 @@
       ]
     },
     {
-      "Headline": "High Wind Watch issued December 26 at 12:25AM EST until December 28 at 10:00PM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76cb0be46e2ebc6bf752b5fbbff4daeec90c7f31.001.1",
+      "Headline": "Winter Storm Warning issued December 27 at 2:27AM EST until December 28 at 12:00PM EST by NWS Baltimore MD/Washington DC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5e47f192177c105d0a19e31a0a4370fe6cb3114.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Washington",
+        "Northern",
+        "Virginia",
+        "Central",
+        "Virginia"
+      ],
+      "TriggerCity": [
+        "Baltimore"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Watch issued December 27 at 2:20AM EST until December 30 at 7:00AM EST by NWS Buffalo NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02e72072372f1e8a4b9560e7454fe7cb3f08c7c4.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Watch issued December 27 at 1:59AM EST until December 29 at 7:00AM EST by NWS State College PA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc075a8279e8a6453b906faaec024b64a7950d8b.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Northern"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Storm Watch issued December 27 at 1:58AM EST until December 29 at 1:00AM EST by NWS Caribou ME",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e86a5d8d3b2f6a8135fb7a6bce35752ec94acd36.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "the Hague"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Watch issued December 27 at 1:30AM EST until December 29 at 1:00PM EST by NWS Albany NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e63f38491cd7893af3e7499f9498a0fd6bc76ff7.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Northern",
+        "Western"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 27 at 1:30AM EST until December 29 at 1:00PM EST by NWS Albany NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e63f38491cd7893af3e7499f9498a0fd6bc76ff7.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Northern"
+      ],
+      "TriggerCity": [
+        "Hamilton"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 27 at 1:26AM EST until December 29 at 1:00PM EST by NWS Burlington VT",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e31d59ebd5d9ef23cf0114ff80065456923187d.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Northern",
+        "Southern",
+        "Western",
+        "Western"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Watch issued December 27 at 1:26AM EST until December 29 at 1:00PM EST by NWS Burlington VT",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e31d59ebd5d9ef23cf0114ff80065456923187d.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Northern",
+        "Eastern",
+        "Eastern",
+        "Eastern",
+        "Eastern",
+        "Eastern",
+        "Eastern",
+        "Western"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Watch issued December 27 at 1:14AM EST until December 29 at 7:00AM EST by NWS Binghamton NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83971cd17e4a8a4091a6304ea1f4564558a8c683.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Wyoming"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Watch issued December 27 at 12:37AM EST until December 28 at 7:00AM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c2a28358b4dcd8288b4c6d3d3e3d7fc7e2d0a2a.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Washington",
+        "Northern",
+        "Southern",
+        "West",
+        "East",
+        "Northern"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued December 27 at 12:30AM EST until December 28 at 10:00PM EST by NWS Albany NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c6dae7f108409765ed3f3a5ffcbbbecf00a6dc8.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Northern",
+        "Southern",
+        "Northern",
+        "Southern"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued December 27 at 12:01AM EST until December 28 at 10:00PM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb2c16fcf6337d7dfb035c233fe0bb92150b1383.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Western",
+        "Eastern",
+        "Northern",
+        "Central",
+        "Western",
+        "Western",
+        "Western",
+        "Eastern",
+        "Eastern",
+        "Southern",
+        "Western",
+        "Northern",
+        "Western",
+        "Southern",
+        "Southern",
+        "Southeast",
+        "Western",
+        "Eastern",
+        "Washington"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "High Wind Warning issued December 27 at 12:01AM EST until December 28 at 10:00PM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb2c16fcf6337d7dfb035c233fe0bb92150b1383.001.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68545,8 +68442,96 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 11:56PM EST until December 26 at 11:00AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e419594336c3f961567d4b26c28ffb458a3e108b.001.1",
+      "Headline": "Flood Watch issued December 27 at 12:01AM EST until December 29 at 7:00AM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24d088b2d7452b058e3123fd4fcec31b1d663384.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Western",
+        "Eastern",
+        "Northern",
+        "Central",
+        "Western",
+        "Eastern",
+        "Western",
+        "Western",
+        "Eastern",
+        "Eastern",
+        "Southern",
+        "Western",
+        "Southeast",
+        "Eastern",
+        "Northern",
+        "Western",
+        "Eastern",
+        "Southern",
+        "Southern",
+        "Southeast",
+        "Western",
+        "Eastern",
+        "Washington"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "Storm Warning issued December 26 at 11:59PM EST until December 28 at 4:00PM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43e90b106ac28f5bbf9b9fafc873668def406c19.001.3",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Bay"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "Storm Warning issued December 26 at 11:59PM EST until December 28 at 9:00PM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43e90b106ac28f5bbf9b9fafc873668def406c19.008.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Massachusetts",
+        "Bay",
+        "Bay"
+      ],
+      "TriggerCity": [
+        "Boston",
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 10:15PM EST until December 27 at 11:00AM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b345ef30dc3a7c6cbc1bb652f42763f0e4c9ba45.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 40.41375,
@@ -68563,12 +68548,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 11:18PM EST until December 27 at 1:00AM EST by NWS Albany NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.729d4ba3bdcb28bffe519d35a51114b5d79f7ffc.001.1",
+      "Headline": "Flood Warning issued December 26 at 10:11PM EST until December 27 at 8:00AM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c234e88ca0def43f4165bbf734c532dcbcd9956a.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 41.626,
-      "Longitude": -73.448,
+      "Latitude": 39.55666666666666,
+      "Longitude": -74.83555555555556,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68581,33 +68566,137 @@
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Warning issued December 25 at 8:17PM PST until December 26 at 4:00PM PST by NWS Pendleton OR",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.db58f7bcd1ae5fef7628f3536d7b6cc78fe926fb.002.1",
+      "Headline": "Flood Warning issued December 26 at 9:54PM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13973459079e5a7ea34acdea5a5072eeb93a3e7e.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 39.97428571428571,
+      "Longitude": -74.71571428571428,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
         "United States"
       ],
       "TriggerADM1": [
-        "Northern",
-        "Oregon",
-        "Southern",
-        "Oregon",
-        "Washington"
+        "EST"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 11:16PM EST until December 26 at 7:00PM EST by NWS Albany NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25ed8181c6cffe6dd5403da03d3e2b025e25ffe4.001.1",
+      "Headline": "Flood Warning issued December 26 at 9:43PM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f01daf4480472a3346ee44634a5f8b2e3617e11.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 41.85384615384615,
-      "Longitude": -73.39615384615385,
+      "Latitude": 40.48,
+      "Longitude": -74.58571428571429,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 9:40PM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b07175bc7f98fadfc4906402da093ec1172c6806.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 40.87,
+      "Longitude": -74.38000000000001,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 9:36PM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dee826648fd5e78e2ff12939922741a434b5630d.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 40.66800000000001,
+      "Longitude": -74.534,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 9:28PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87d2517313b8abdcd4a147933f631a18a6b043af.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.406,
+      "Longitude": -80.88,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 9:21PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee39ac6bddbe5e4a63f8943f81456133ed1a6816.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.692,
+      "Longitude": -81.10600000000001,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 9:16PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17583e364b5e9fba4236726cdc72f95f2f36bf60.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.80399999999999,
+      "Longitude": -81.266,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 9:10PM EST until December 27 at 11:20AM EST by NWS Gray ME",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ba1d601c1f736c9e5613c44905306b4c5d165b55.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 44.342,
+      "Longitude": -69.74,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68620,96 +68709,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 11:06PM EST until December 28 at 1:00AM EST by NWS Charleston SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.636e4f511b1a8231358f24e7498009e01339105c.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 32.192,
-      "Longitude": -81.922,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 11:06PM EST by NWS Charleston SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.636e4f511b1a8231358f24e7498009e01339105c.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 33.34714285714286,
-      "Longitude": -79.72,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 11:06PM EST until December 30 at 1:00PM EST by NWS Charleston SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.636e4f511b1a8231358f24e7498009e01339105c.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 32.8,
-      "Longitude": -82.14714285714285,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 10:46PM EST until December 27 at 11:00AM EST by NWS Newport/Morehead City NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54d2a4fe8408db0e87e9e4f7f57855537ce398b9.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 35.05125,
-      "Longitude": -77.47375000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 10:45PM EST by NWS Newport/Morehead City NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9a0db8a074ca46d83ed2126199568916bfd9fa6e.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 34.86142857142857,
-      "Longitude": -77.86571428571429,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 10:28PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f080b216383ed9409cc0bca106ee2561c321917.002.1",
+      "Headline": "Flood Warning issued December 26 at 9:05PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5877c39556385f96f9301b9a99d80010ac8e8c3.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 31.228,
@@ -68727,12 +68728,12 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 10:02PM EST by NWS Wilmington NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2246c9955b997fb2ded4066033ed7dcbf1a533f.001.1",
+      "Headline": "Flood Warning issued December 26 at 9:05PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2138d3b60ffd004b22f5618a0e50e2e176dc5a19.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 34.61142857142858,
-      "Longitude": -79.06857142857142,
+      "Latitude": 28.982,
+      "Longitude": -81.402,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68741,15 +68742,17 @@
       "TriggerADM1": [
         "EST"
       ],
-      "TriggerCity": []
+      "TriggerCity": [
+        "Melbourne"
+      ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 9:55PM EST until December 30 at 9:00AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.762e18ee9a06c8ea8c5db4f1e022499ba14c0731.001.1",
+      "Headline": "Flood Warning issued December 26 at 9:00PM EST until December 28 at 9:00AM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.741341fe92c0cf53f0b5240969a7303198ddc099.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 30.95571428571429,
-      "Longitude": -84.57428571428571,
+      "Latitude": 35.50875,
+      "Longitude": -77.6775,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68762,12 +68765,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 9:54PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b990ba2a35948ab2271a29d0132b7c86ac44f8c0.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:57PM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b02c1f31dd819505e9a48c541bc0ffed754c793c.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 30.18428571428571,
-      "Longitude": -85.02999999999999,
+      "Latitude": 29.186,
+      "Longitude": -81.536,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68776,141 +68779,17 @@
       "TriggerADM1": [
         "EST"
       ],
-      "TriggerCity": []
+      "TriggerCity": [
+        "Melbourne"
+      ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 9:53PM EST until December 26 at 11:36PM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d5e0775e084d4706697321fc03462ac5fabf475.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:52PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd016778d5b3bbe801177de7a3637cd67c17d15e.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 44.49399999999999,
-      "Longitude": -69.64599999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 9:53PM EST until December 27 at 1:00AM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d5e0775e084d4706697321fc03462ac5fabf475.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 43.286,
-      "Longitude": -71.348,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 9:52PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e359bf1284a95450e91df5090e91ac16883a1c6.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.79142857142856,
-      "Longitude": -85.22571428571428,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 9:06PM EST until December 31 at 1:00AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.24857142857143,
-      "Longitude": -84.65285714285713,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Leon"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.63833333333334,
-      "Longitude": -84.30666666666666,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "Leon"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 9:06PM EST until December 29 at 1:00PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.90285714285714,
-      "Longitude": -84.03714285714285,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 9:00PM EST until December 27 at 1:00AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5bc49eb1a06249b37317827c58f3b8d65393c2e.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.034,
-      "Longitude": -74.28200000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:57PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.173958f472a440fbeda30707ee7130cb53ed1598.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.69428571428572,
-      "Longitude": -83.04285714285713,
+      "Latitude": 31.698,
+      "Longitude": -81.84599999999999,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68924,50 +68803,12 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 8:56PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7460122bfe32c2cb96a0ee7d705c896d4caa0705.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:49PM EST until December 28 at 7:00AM EST by NWS Albany NY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b8198afbc633404c3ec89c8b6c331293554d8f1.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 30.73714285714286,
-      "Longitude": -83.39428571428572,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:49PM EST until December 26 at 5:30PM EST by NWS Baltimore MD/Washington DC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ed4bb69fde0f3c9bbcabe10dba5be094c5c783b.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 39.08374999999999,
-      "Longitude": -78.00625000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Washington"
-      ],
-      "TriggerCity": [
-        "Baltimore"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:48PM EST until December 28 at 7:45AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8edc5e0efaa822e7a3c476709f07cd8f5ea9954d.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.94285714285715,
-      "Longitude": -83.41571428571429,
+      "Latitude": 41.386,
+      "Longitude": -73.168,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68980,12 +68821,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 8:47PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a4ab7cdca58c5f841f648df11cd6c4dafbe060c.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:48PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9cb3517c956e0fc5dfc71a63fa532ec448687021.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 29.90857142857143,
-      "Longitude": -82.57142857142857,
+      "Latitude": 30.44714285714286,
+      "Longitude": -82.10571428571428,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -68999,8 +68840,61 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 8:46PM EST until December 29 at 7:00PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fb2908f2439fd1a89e2ae45fd5a9dc9969c20ad4.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:48PM EST by NWS Charleston SC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.12d6836c6c9165e99966322c4c8a4175502bb605.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.34714285714286,
+      "Longitude": -79.72,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:48PM EST until December 27 at 1:00PM EST by NWS Charleston SC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.12d6836c6c9165e99966322c4c8a4175502bb605.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 32.192,
+      "Longitude": -81.922,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:48PM EST until December 29 at 1:00PM EST by NWS Charleston SC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.12d6836c6c9165e99966322c4c8a4175502bb605.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 32.8,
+      "Longitude": -82.14714285714285,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:48PM EST until December 31 at 7:00AM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d60f87cf079354d05d86076c2d101f34cdde17ef.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 29.93714285714286,
@@ -69019,106 +68913,12 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 8:42PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1de22496335ce27f4840cadcc1b379c5de07f0f.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:44PM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f051b57b86bf3a975064788969bedb735baadcf.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 30.44714285714286,
-      "Longitude": -82.10571428571428,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:21PM EST until December 26 at 1:00PM EST by NWS Gray ME",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c41f8df84ab5d095bb71ba0639f47f176419436b.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 44.48428571428572,
-      "Longitude": -71.13285714285713,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:21PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13d0649e0714564410cff60e843f36eb98b5ec9f.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 29.186,
-      "Longitude": -81.536,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:15PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d649960c9a58a399fbba4739a6da3877d797d98f.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 28.982,
-      "Longitude": -81.402,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:09PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.459e8b85dab25b2c1044b781e3209e9840780ef4.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 28.80399999999999,
-      "Longitude": -81.266,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 8:09PM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3934817d4bc782c8997688a74e3528f07e439eea.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 39.97428571428571,
-      "Longitude": -74.71571428571428,
+      "Latitude": 35.61857142857143,
+      "Longitude": -77.34428571428573,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -69130,12 +68930,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 8:03PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac1181fb31ac72688944c38bc21a95c6c551fbf9.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:44PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2c0a18304c3cc8f88bb551b1e2e3c69567e37d0.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 28.692,
-      "Longitude": -81.10600000000001,
+      "Latitude": 31.02666666666666,
+      "Longitude": -84.74,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -69144,13 +68944,11 @@
       "TriggerADM1": [
         "EST"
       ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
+      "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 7:59PM EST until December 30 at 7:00AM EST by NWS Tampa Bay Ruskin FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6982cde7dbc168dbfa94a6c58794dea3c0e66b68.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:44PM EST until December 29 at 1:00AM EST by NWS Tampa Bay Ruskin FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eee56632d82b6f677bb2265fda33a6d7805b495.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 27.21166666666666,
@@ -69168,49 +68966,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 7:59PM EST until December 28 at 7:00AM EST by NWS Tampa Bay Ruskin FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d902b7aa9f248c842cdede68f625db8389537990.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:43PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ddc0f5c86499f8d4c01b987fd1134af79171b3df.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 27.188,
-      "Longitude": -81.978,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 7:56PM EST until December 26 at 8:00PM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.946ea7a4fd1f36d93c0345e1dcf3b3ccc7ccc998.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 39.55666666666666,
-      "Longitude": -74.83555555555556,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 25 at 7:56PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e2b015b928cd499fb415e485efc237b4cc0040ab.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 28.406,
-      "Longitude": -80.88,
+      "Latitude": 29.90857142857143,
+      "Longitude": -82.57142857142857,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -69220,47 +68981,355 @@
         "EST"
       ],
       "TriggerCity": [
-        "Melbourne"
+        "Jacksonville"
       ]
     },
     {
-      "Headline": "Heavy Freezing Spray Warning issued December 25 at 3:39PM AKST until December 26 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6d19b386f2278179c5d43a8489db2ed0e941e94.036.1",
+      "Headline": "Flood Warning issued December 26 at 8:42PM EST until December 30 at 10:00PM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e81d695dae1434918c9d09cd9b67571e56cecd.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 35.05125,
+      "Longitude": -77.47375000000001,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
         "United States"
       ],
       "TriggerADM1": [
-        "North",
-        "West"
+        "EST",
+        "EST"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Heavy Freezing Spray Warning issued December 25 at 3:39PM AKST until December 27 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6d19b386f2278179c5d43a8489db2ed0e941e94.034.1",
+      "Headline": "Flood Warning issued December 26 at 8:41PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9db9efb92e1381aed936866e09f46fc5b6b7ef7.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 31.26285714285714,
+      "Longitude": -82.34142857142857,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
         "United States"
       ],
       "TriggerADM1": [
-        "Delta"
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:40PM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef3f940f7c0b9d8b2e2f88e8b4dfa24497c2d024.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.86142857142857,
+      "Longitude": -77.86571428571429,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 7:33PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3fdea9a3865c00965446e5444a6d4b26eb26da1.001.1",
+      "Headline": "Flood Warning issued December 26 at 8:35PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.968d27cf9c34717088970e7cc38d4cdb8ebe4f85.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.69428571428572,
+      "Longitude": -83.04285714285713,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:10PM EST by NWS Wilmington NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4048ee9127844e0a033f9a379db581777b17865.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.60285714285714,
+      "Longitude": -77.87571428571428,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:08PM EST until December 30 at 1:00AM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4df98b1bb00d89c7fc4d8232cd9c513aad48ea8.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.24857142857143,
+      "Longitude": -84.65285714285713,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Leon"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:07PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c53d28f9c40615849813c193ab291c0738fddaad.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.50857142857143,
+      "Longitude": -84.41,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "Leon"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:06PM EST until December 31 at 7:00AM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8392323e513d1d5d344077945d2a250d9c6dd3ed.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.63833333333334,
+      "Longitude": -84.30666666666666,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Leon"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:05PM EST until December 28 at 10:00AM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4f292865ab72cec62c87c5a1cb38f172d740903.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.94285714285715,
+      "Longitude": -83.41571428571429,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:05PM EST until December 28 at 3:00PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0816bc6b58faed3403fbb85b2a46009456c62892.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.90285714285714,
+      "Longitude": -84.03714285714285,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:04PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d3c3661d4dac7ee9486a19ee854c66c4053e4733.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.51714285714286,
+      "Longitude": -83.24428571428572,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Hamilton"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:03PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.124c086966b254beab819ff66d206cb66a9991ed.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.73714285714286,
+      "Longitude": -83.39428571428572,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 8:01PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9f0333b5a2d8b1dfec2bfdbfee1b1702d2bc441.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.932,
+      "Longitude": -83.298,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 7:57PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4d20b12ad540332f892fd7e5267e35d234fc461a.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.54571428571429,
+      "Longitude": -85.93857142857142,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "Washington"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 7:56PM EST until December 28 at 2:12AM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2acc8e5bfc98d2d90f5c654b77a380235206aeec.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 31.12,
+      "Longitude": -85.77,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 7:55PM EST until December 30 at 2:30PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.332ded45da427a99b52752133dd0152f76a89702.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.85571428571429,
+      "Longitude": -85.85857142857142,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST",
+        "Washington"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 7:53PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9a17024f0ff924c989661447af8eb0f07a1d4505.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.40571428571429,
+      "Longitude": -85.16428571428571,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 7:52PM EST until December 31 at 9:00PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.db5adce1e9354963d43f9dc529ac02f378c0980d.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.79142857142856,
+      "Longitude": -85.22571428571428,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 7:51PM EST until December 31 at 5:30PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4b6239d8abc489237b0401c451210efbe13139d.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.18428571428571,
+      "Longitude": -85.02999999999999,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 26 at 7:33PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de06087711058d2c7e85ccdefafa1545675daa87.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 31.90571428571429,
@@ -69278,8 +69347,8 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 7:32PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.178f37786cae97a66a8eeb23c43ccad04d2f3fbc.001.1",
+      "Headline": "Flood Warning issued December 26 at 7:33PM EST until December 31 at 7:00AM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de06087711058d2c7e85ccdefafa1545675daa87.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 31.972,
@@ -69290,6 +69359,7 @@
         "United States"
       ],
       "TriggerADM1": [
+        "EST",
         "EST"
       ],
       "TriggerCity": [
@@ -69297,25 +69367,8 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 25 at 3:45PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b6954637bd4f4cacd06e280adac129cdf260648.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 31.02666666666666,
-      "Longitude": -84.74,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Freeze Warning issued December 25 at 3:23PM EST until December 26 at 8:00AM EST by NWS Tampa Bay Ruskin FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c06e9f1e90dd75fa0f6f39ac872dae0813dce7ca.001.1",
+      "Headline": "Heavy Freezing Spray Warning issued December 26 at 3:44AM AKST until December 27 at 5:00AM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4026f76b179cf42f7686adcce814862f6030c20.035.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -69326,69 +69379,13 @@
         "United States"
       ],
       "TriggerADM1": [
-        "EST",
-        "EST",
-        "Bay"
+        "Delta"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 25 at 2:53PM EST until December 26 at 3:00PM EST by NWS Newport/Morehead City NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c3828aa7c7fd16a00bd7a7709e022d8f806a6966.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 34.78692307692308,
-      "Longitude": -76.86,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "The Freeze Watch has been replaced. Please see the latest information from NWS Tallahassee FL on this developing situation.",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "South",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.001.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Eastern",
-        "Eastern"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 25 at 3:48AM AKST until December 26 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9a1610502e9087f310c0e3bd5604b1435c94f4da.034.1",
+      "Headline": "Heavy Freezing Spray Warning issued December 25 at 3:39PM AKST until December 27 at 5:00AM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6d19b386f2278179c5d43a8489db2ed0e941e94.034.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -113356,29 +113353,12 @@
   ],
   "4": [
     {
-      "Headline": "Flood Warning issued December 26 at 4:17AM PST until December 29 at 2:20PM PST by NWS Seattle WA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1268cec0797dddf998614a9e3154b1cc67fc1616.001.1",
+      "Headline": "Flood Warning issued December 27 at 4:03AM PST until December 27 at 2:16PM PST by NWS Seattle WA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5b13d20ca9a4481d973ec3116d30fdc4057c61d7.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 47.32571428571428,
       "Longitude": -123.1828571428571,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "Seattle"
-      ]
-    },
-    {
-      "Headline": "Storm Warning issued December 26 at 12:01AM PST until December 26 at 2:00PM PST by NWS Seattle WA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0aab46c82181407449c56557c8e9a65471e40b3c.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -113396,11 +113376,11 @@
       "Arctic",
       "EU",
       "Eu",
-      "Europe",
       "SCO",
       "Sco"
     ],
     "TriggerCountry": [
+      "Afghan",
       "Albania",
       "American",
       "Angola",
@@ -113419,19 +113399,17 @@
       "Canada",
       "Central African Republic",
       "Chad",
-      "Chadian",
       "Chile",
       "China",
       "Colombia",
       "Congo",
       "Cuba",
       "Cuban",
-      "DR Congo",
+      "Dominican Republic",
       "Dutch",
       "Ecuador",
       "Egypt",
       "Ethiopia",
-      "Finland",
       "France",
       "Gabon",
       "Georgia",
@@ -113443,12 +113421,15 @@
       "Iceland",
       "India",
       "Indonesia",
-      "Israeli",
+      "Iran",
+      "Iraqi",
+      "Israel",
       "Italy",
       "Japan",
       "Kazakhstan",
       "Kenya",
       "Laos",
+      "Lebanese",
       "Lebanon",
       "Liberia",
       "Madagascar",
@@ -113483,16 +113464,17 @@
       "South Africa",
       "Sudan",
       "Swiss",
-      "Taiwan",
       "Tanzania",
       "Thailand",
       "Tonga",
       "Turkey",
+      "U.S.",
       "US",
       "Ukraine",
       "United States",
       "Vanuatu",
       "Venezuela",
+      "Yemen",
       "Zambia",
       "Zimbabwe"
     ],
@@ -113503,12 +113485,13 @@
       "Arizona",
       "Arkansas",
       "BAY",
+      "Baghdad",
       "Bay",
       "CENTRAL",
       "California",
       "Cascade",
-      "Cascades",
       "Central",
+      "Charlotte",
       "Chin",
       "Colorado",
       "Delaware",
@@ -113518,9 +113501,11 @@
       "EST",
       "East",
       "Eastern",
+      "England",
       "Florida",
       "Georgia",
       "Guatemala",
+      "Hanover",
       "Hawaii",
       "Idaho",
       "Illinois",
@@ -113564,7 +113549,6 @@
       "Pasco",
       "Pennsylvania",
       "Pool",
-      "Portland",
       "SOUTH",
       "Saint George",
       "San Juan",
@@ -113578,7 +113562,7 @@
       "Southeast",
       "Southern",
       "Southwest",
-      "Taoyuan",
+      "Tel Aviv",
       "Tennessee",
       "Texas",
       "Ulster",
@@ -113593,25 +113577,31 @@
       "West",
       "West Virginia",
       "Western",
+      "Westmoreland",
       "Wisconsin",
       "Wyoming",
       "Yukon",
-      "car"
+      "Zaire",
+      "east",
+      "north",
+      "south"
     ],
     "TriggerCity": [
       "AUSTIN",
       "Alexandria",
       "Athens",
       "Austin",
+      "Baghdad",
       "Baltimore",
       "Birmingham",
       "Boston",
+      "Charlotte",
       "Columbus",
       "El Paso",
       "FRESNO",
       "Fresno",
-      "Guadalupe",
       "Hamilton",
+      "Hanover",
       "Houston",
       "Indianapolis",
       "Jacksonville",
@@ -113623,19 +113613,19 @@
       "Melbourne",
       "Mesa",
       "Philadelphia",
-      "Portland",
+      "Riyadh",
       "SAN FRANCISCO",
       "Sacramento",
       "Salem",
       "San Diego",
       "San Francisco",
+      "San Jose",
       "Seattle",
-      "Shantou",
-      "Shanwei",
-      "Taoyuan",
+      "Tangier",
       "VAN",
       "Valencia",
-      "Van"
+      "Van",
+      "the Hague"
     ]
   },
   "allLocations": {
