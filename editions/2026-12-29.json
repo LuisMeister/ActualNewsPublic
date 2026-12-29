@@ -1,0 +1,1920 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-29",
+ "generated_at": "2026-12-29T15:06:47Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 92,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [],
+   "local": true
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": true,
+   "count": 2,
+   "national": true,
+   "admin1": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_wsi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Welsh statutory instruments made by the Welsh Government, shown to Wales or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 6,
+   "national": true,
+   "admin1": [
+    "Wales"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_ssi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Scottish statutory instruments made by the Scottish Government and courts, shown to Scotland or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 20,
+   "national": true,
+   "admin1": [
+    "Scotland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_nisr",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Northern Ireland statutory rules made by the Northern Ireland departments, shown to Northern Ireland (legislation.gov.uk)",
+   "ok": true,
+   "count": 20,
+   "national": true,
+   "admin1": [
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 38,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 31,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 34,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl_ordinances",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal ordinances as promulgated in the Federal Law Gazette, except flight procedures for a single airport (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 31,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "pegelonline",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "River levels at federal waterway gauges rising above the operator's high-water marks MHW and HSW (WSV, PEGELONLINE)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "frankfurt_parlis",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Decisions of the city council of Frankfurt am Main and its committees (Beschlussausfertigungen, PARLIS)",
+   "ok": true,
+   "count": 39,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "frankfurt_roadworks",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Road closures for roadworks in Frankfurt am Main (Straßenverkehrsamt, roadworks register)",
+   "ok": true,
+   "count": 2,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "ecb",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pt",
+    "sk",
+    "si",
+    "es"
+   ],
+   "description": "Euro area interest rate decisions of the ECB Governing Council (European Central Bank)",
+   "ok": true,
+   "count": 1,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "hessen_gvbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Laws and ordinances of the Land Hessen as promulgated in its official gazette (GVBl. für das Land Hessen, verkuendung.hessen.de)",
+   "ok": true,
+   "count": 37,
+   "national": true,
+   "admin1": [
+    "Hessen"
+   ],
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 15,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "eu_sanctions",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU sanctions (restrictive measures) as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 27,
+   "national": false,
+   "admin1": [],
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u97g",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.3 earthquake, 48 km E of ‘Ohonua, Tonga",
+   "occurred_at": "2026-12-29T13:17:41Z",
+   "updated_at": "2026-12-29T13:38:51Z",
+   "place": {
+    "description": "48 km E of ‘Ohonua, Tonga",
+    "latitude": -21.3759,
+    "longitude": -174.4942,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g",
+    "record_id": "us7000u97g"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.3,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u96k",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 167 km SSW of Severo-Kuril’sk, Russia",
+   "occurred_at": "2026-12-29T08:59:11Z",
+   "updated_at": "2026-12-29T09:31:40Z",
+   "place": {
+    "description": "167 km SSW of Severo-Kuril’sk, Russia",
+    "latitude": 49.2113,
+    "longitude": 155.5883,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
+    "record_id": "us7000u96k"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 35
+   }
+  },
+  {
+   "id": "usgs:us7000u96g",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 6 km NNW of Cepitá, Colombia",
+   "occurred_at": "2026-12-29T08:50:21Z",
+   "updated_at": "2026-12-29T11:56:48Z",
+   "place": {
+    "description": "6 km NNW of Cepitá, Colombia",
+    "latitude": 6.8046,
+    "longitude": -72.9947,
+    "scope": "country",
+    "country_code": "co",
+    "country": "Colombia",
+    "countries": [
+     {
+      "code": "co",
+      "name": "Colombia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g",
+    "record_id": "us7000u96g"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 143.0
+   }
+  },
+  {
+   "id": "usgs:us7000u94w",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, southern Mid-Atlantic Ridge",
+   "occurred_at": "2026-12-29T04:46:17Z",
+   "updated_at": "2026-12-29T05:02:55Z",
+   "place": {
+    "description": "southern Mid-Atlantic Ridge",
+    "latitude": -14.2084,
+    "longitude": -13.7961,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
+    "record_id": "us7000u94w"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u93a",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2026-12-29T01:08:14Z",
+   "updated_at": "2026-12-29T01:25:26Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.2929,
+    "longitude": 58.3322,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a",
+    "record_id": "us7000u93a"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/433",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen",
+   "occurred_at": "2026-12-29",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/433",
+    "record_id": "bgbl-1/2026/433"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 433 vom 29.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+    "subject": "Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen; Ackerbau und Pflanzenbau; Organisation des Gesundheitswesens; Lebens- und Genussmittel, Bedarfsgegenstände; Tierseuchenbekämpfung; Organisation und Aufbau; Apotheken- und Arzneimittelwesen, Gifte; Sozialgesetzbuch; Schädlingsbekämpfung und Pflanzenschutz",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/432",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz für mehr Gerechtigkeit durch die Stärkung der Zollverwaltung und die Bekämpfung der Finanzkriminalität",
+   "occurred_at": "2026-12-29",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/432",
+    "record_id": "bgbl-1/2026/432"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 432 vom 29.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Finanzverwaltung; Umweltschutz; Geldwäsche; Verfassung und Verfahren der Finanzgerichte; Kostenrecht; Besitz- und Verkehrsteuern, Vermögensabgaben; Durchführung völkerrechtlicher und zwischenstaatlicher Vereinbarungen; Verwaltung und allgemeine Ordnung der Seeschifffahrt; Einzelne strafrechtliche Nebengesetze; Verbrauchsteuern und Monopole; Verfassungsschutz, Nachrichtendienst; Zollverwaltung; Forstwirtschaft; Versicherungsaufsichtsrecht; Waffen; Allgemeines Steuerrecht; Freiwillige Gerichtsbarkeit; Ausländerrecht; Datenschutz; Arbeitsschutz; Verwaltung der Bundeswasserstraßen; Besoldung, Reise- und Umzugskosten, Unterhaltszuschuss; Apotheken- und Arzneimittelwesen, Gifte; Energieversorgung; Tarifvertrag und Mindestarbeitsbedingungen; Luftverkehr; Deutsche Post AG, Deutsche Postbank AG, Deutsche Telekom AG; Allgemeine Kulturpflege, Kulturschutz und Archivwesen; Güterbeförderung; Gewerbeordnung; Außenwirtschaft im Allgemeinen; Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen; Naturschutz; Vertriebene, Flüchtlinge; Verwaltungsverfahren und -zwangsverfahren; Beamte; Allgemeines Straßenverkehrsrecht; Einzelne staats- und verfassungsrechtliche Rechtsvorschriften zum Grundgesetz; Arbeitsförderung; Lebens- und Genussmittel, Bedarfsgegenstände; Zölle; Kernenergie; Verwaltung und allgemeine Ordnung der Binnenschifffahrt; Zulassung zum Straßenverkehr; Strafverfahren, Strafvollzug, Bundeszentralregister; Öffentliche Informationstechnik; Recht der Ordnungswidrigkeiten; Pass-, Ausweis- und Meldewesen; Aufsichtsrechtliche Vorschriften; Bundeskriminalpolizei",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/434",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Vierte Verordnung zur Änderung der Steueroasen-Abwehrverordnung",
+   "occurred_at": "2026-12-29",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium der Finanzen",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/434",
+    "record_id": "bgbl-1/2026/434"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 434 vom 29.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium der Finanzen",
+    "subject": "Allgemeines Steuerrecht",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "usgs:us7000u928",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.3 earthquake, 86 km SSW of Acajutla, El Salvador",
+   "occurred_at": "2026-12-28T19:48:14Z",
+   "updated_at": "2026-12-29T10:16:54Z",
+   "place": {
+    "description": "86 km SSW of Acajutla, El Salvador",
+    "latitude": 12.8949,
+    "longitude": -90.1782,
+    "scope": "country",
+    "country_code": "sv",
+    "country": "El Salvador",
+    "countries": [
+     {
+      "code": "sv",
+      "name": "El Salvador"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
+    "record_id": "us7000u928"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.3,
+    "magnitude_type": "mww",
+    "depth_km": 26.2
+   }
+  },
+  {
+   "id": "usgs:us7000u921",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 153 km NNW of Caluula, Somalia",
+   "occurred_at": "2026-12-28T19:28:21Z",
+   "updated_at": "2026-12-28T19:43:45Z",
+   "place": {
+    "description": "153 km NNW of Caluula, Somalia",
+    "latitude": 13.291,
+    "longitude": 50.3283,
+    "scope": "country",
+    "country_code": "so",
+    "country": "Somalia",
+    "countries": [
+     {
+      "code": "so",
+      "name": "Somalia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921",
+    "record_id": "us7000u921"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u91t",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 61 km WSW of Ternate, Indonesia",
+   "occurred_at": "2026-12-28T18:45:33Z",
+   "updated_at": "2026-12-28T19:30:44Z",
+   "place": {
+    "description": "61 km WSW of Ternate, Indonesia",
+    "latitude": 0.5208,
+    "longitude": 126.9013,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
+    "record_id": "us7000u91t"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 64.5
+   }
+  },
+  {
+   "id": "usgs:us7000u91j",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 18 km ESE of Jurm, Afghanistan",
+   "occurred_at": "2026-12-28T17:47:07Z",
+   "updated_at": "2026-12-28T18:00:04Z",
+   "place": {
+    "description": "18 km ESE of Jurm, Afghanistan",
+    "latitude": 36.8105,
+    "longitude": 71.0275,
+    "scope": "country",
+    "country_code": "af",
+    "country": "Afghanistan",
+    "countries": [
+     {
+      "code": "af",
+      "name": "Afghanistan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j",
+    "record_id": "us7000u91j"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 92.2
+   }
+  },
+  {
+   "id": "usgs:us7000u8zi",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 90 km SE of Georgetown, Saint Helena",
+   "occurred_at": "2026-12-27T21:34:03Z",
+   "updated_at": "2026-12-28T21:39:26Z",
+   "place": {
+    "description": "90 km SE of Georgetown, Saint Helena",
+    "latitude": -8.5565,
+    "longitude": -13.8803,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zi",
+    "record_id": "us7000u8zi"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u85g",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 251 km WNW of Tual, Indonesia",
+   "occurred_at": "2026-12-23T19:45:57Z",
+   "updated_at": "2026-12-28T16:34:58Z",
+   "place": {
+    "description": "251 km WNW of Tual, Indonesia",
+    "latitude": -5.0358,
+    "longitude": 130.5594,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85g",
+    "record_id": "us7000u85g"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 9.6
+   }
+  },
+  {
+   "id": "planning.data.gov.uk:tpo/7001161225",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "tree preservation order",
+   "title": "Tree preservation order made: 50 Heydon Road Great And Little Chishill SG8 8SR",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "local",
+    "description": "South Cambridgeshire (England)",
+    "local": "South Cambridgeshire",
+    "local_code": "E07000012",
+    "admin1": "England",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "South Cambridgeshire District Council",
+   "source": {
+    "operator": "South Cambridgeshire District Council (listed on planning.data.gov.uk)",
+    "name": "Tree preservation order",
+    "url": "https://applications.greatercambridgeplanning.org//online-applications/treesDetails.do?activeTab=documents&keyVal=TQI5CLDX0GX00",
+    "record_id": "TPO/38/2026"
+   },
+   "confidence": 95,
+   "confidence_reason": "the council's own page or document for the order, as listed in its register",
+   "details": {
+    "record_type": "Tree preservation order",
+    "reference": "TPO/38/2026",
+    "host": "applications.greatercambridgeplanning.org",
+    "register": "https://www.planning.data.gov.uk/entity/7001161225"
+   }
+  },
+  {
+   "id": "planning.data.gov.uk:tpo/7001161232",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "tree preservation order",
+   "title": "Tree preservation order made: 25 Madingley Road Cambridge - Front and rear gardens",
+   "occurred_at": "2026-12-23",
+   "published_at": "2026-12-23",
+   "place": {
+    "scope": "local",
+    "description": "Cambridge (England)",
+    "local": "Cambridge",
+    "local_code": "E07000008",
+    "admin1": "England",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "countries": [
+     {
+      "code": "gb",
+      "name": "United Kingdom"
+     }
+    ]
+   },
+   "institution": "Cambridge City Council",
+   "source": {
+    "operator": "Cambridge City Council (listed on planning.data.gov.uk)",
+    "name": "Tree preservation order",
+    "url": "https://applications.greatercambridgeplanning.org//online-applications/treesDetails.do?activeTab=documents&keyVal=TQHZTEDX0GX00",
+    "record_id": "TPO/37/2026"
+   },
+   "confidence": 95,
+   "confidence_reason": "the council's own page or document for the order, as listed in its register",
+   "details": {
+    "record_type": "Tree preservation order",
+    "reference": "TPO/37/2026",
+    "host": "applications.greatercambridgeplanning.org",
+    "register": "https://www.planning.data.gov.uk/entity/7001161232"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2835",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2835 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/679, (EU) 2016/1036, (EU) 2016/1037, (EU) 2017/1129, (EU) 2023/1542 and (EU) 2024/573 as regards the extension of certain mitigating measures available for small and medium-sized enterprises to small mid-cap enterprises and further simplification measures (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2835/oj",
+    "record_id": "32026R2835"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2027-01-18",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2810",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2810/oj",
+    "record_id": "32026R2810"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2027-01-18",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2830",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2830 of the European Parliament and of the Council of 16 December 2026 establishing a framework to strengthen the security of supply and the availability of critical medicinal products, as well as the availability and accessibility of medicinal products of common interest, and amending Regulation (EU) 2024/795 (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2830/oj",
+    "record_id": "32026R2830"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "1001-01-01",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2818",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2818 of the European Parliament and of the Council of 16 December 2026 amending Regulation (EU) 2018/848 as regards certain production, labelling and certification rules and certain rules on trade with third countries (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2818/oj",
+    "record_id": "32026R2818"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2026-12-30",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026L2867",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU directive signed: Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards digitalisation and common specifications (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/dir/2026/2867/oj",
+    "record_id": "32026L2867"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (directive)",
+    "in_force_on": "2027-01-18",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2773",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2773 of the European Parliament and of the Council of 16 December 2026 on the European Chemicals Agency and amending Regulations (EC) No 1907/2006, (EU) No 528/2012, (EU) No 649/2012 and (EU) 2019/1021 (Text with EEA relevance)",
+   "occurred_at": "2026-12-16",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2773/oj",
+    "record_id": "32026R2773"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2027-01-18",
+    "date_label": "Signed"
+   }
+  },
+  {
+   "id": "eur-lex:32026R2655",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "EU regulation signed: Regulation (EU) 2026/2655 of the European Parliament and of the Council of 25 November 2026 amending Regulations (EC) No 1272/2008, (EC) No 1223/2009, (EU) 2019/1009 and (EU) 2024/2865 as regards simplification of certain requirements and procedures for chemical products (Text with EEA relevance)",
+   "occurred_at": "2026-11-25",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "European Parliament and Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg/2026/2655/oj",
+    "record_id": "32026R2655"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU legislative act (regulation)",
+    "in_force_on": "2027-01-18",
+    "date_label": "Signed"
+   }
+  }
+ ]
+}
