@@ -1,0 +1,874 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-30",
+ "generated_at": "2026-12-30T14:15:59Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 86,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [],
+   "local": true
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": true,
+   "count": 2,
+   "national": true,
+   "admin1": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_wsi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Welsh statutory instruments made by the Welsh Government, shown to Wales or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 6,
+   "national": true,
+   "admin1": [
+    "Wales"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_ssi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Scottish statutory instruments made by the Scottish Government and courts, shown to Scotland or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 20,
+   "national": true,
+   "admin1": [
+    "Scotland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_nisr",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Northern Ireland statutory rules made by the Northern Ireland departments, shown to Northern Ireland (legislation.gov.uk)",
+   "ok": true,
+   "count": 20,
+   "national": true,
+   "admin1": [
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 37,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 33,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 37,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl_ordinances",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal ordinances as promulgated in the Federal Law Gazette, except flight procedures for a single airport (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 32,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "pegelonline",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "River levels at federal waterway gauges rising above the operator's high-water marks MHW and HSW (WSV, PEGELONLINE)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "frankfurt_parlis",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Decisions of the city council of Frankfurt am Main and its committees (Beschlussausfertigungen, PARLIS)",
+   "ok": true,
+   "count": 39,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "frankfurt_roadworks",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Road closures for roadworks in Frankfurt am Main (Straßenverkehrsamt, roadworks register)",
+   "ok": true,
+   "count": 2,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "ecb",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pt",
+    "sk",
+    "si",
+    "es"
+   ],
+   "description": "Euro area interest rate decisions of the ECB Governing Council (European Central Bank)",
+   "ok": true,
+   "count": 1,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "hessen_gvbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Laws and ordinances of the Land Hessen as promulgated in its official gazette (GVBl. für das Land Hessen, verkuendung.hessen.de)",
+   "ok": true,
+   "count": 37,
+   "national": true,
+   "admin1": [
+    "Hessen"
+   ],
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 19,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "eu_sanctions",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU sanctions (restrictive measures) as published in the Official Journal of the EU (Publications Office)",
+   "ok": false,
+   "count": 0,
+   "national": false,
+   "admin1": [],
+   "local": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)"
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u9d2",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 6.0 earthquake, 50 km WNW of San Antonio de los Cobres, Argentina",
+   "occurred_at": "2026-12-30T13:08:41Z",
+   "updated_at": "2026-12-30T14:00:52Z",
+   "place": {
+    "description": "50 km WNW of San Antonio de los Cobres, Argentina",
+    "latitude": -23.9806,
+    "longitude": -66.7402,
+    "scope": "country",
+    "country_code": "ar",
+    "country": "Argentina",
+    "countries": [
+     {
+      "code": "ar",
+      "name": "Argentina"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+    "record_id": "us7000u9d2"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "depth_km": 186.9
+   }
+  },
+  {
+   "id": "usgs:us7000u9ay",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 88 km S of Lata, Solomon Islands",
+   "occurred_at": "2026-12-30T04:22:47Z",
+   "updated_at": "2026-12-30T04:38:40Z",
+   "place": {
+    "description": "88 km S of Lata, Solomon Islands",
+    "latitude": -11.523,
+    "longitude": 165.6935,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
+    "record_id": "us7000u9ay"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9an",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, West Chile Rise",
+   "occurred_at": "2026-12-30T03:48:10Z",
+   "updated_at": "2026-12-30T04:06:56Z",
+   "place": {
+    "description": "West Chile Rise",
+    "latitude": -40.9735,
+    "longitude": -86.1878,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
+    "record_id": "us7000u9an"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mww",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9ah",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 13 km SSE of Aomori, Japan",
+   "occurred_at": "2026-12-30T02:14:09Z",
+   "updated_at": "2026-12-30T08:16:24Z",
+   "place": {
+    "description": "13 km SSE of Aomori, Japan",
+    "latitude": 40.7188,
+    "longitude": 140.8193,
+    "scope": "country",
+    "country_code": "jp",
+    "country": "Japan",
+    "countries": [
+     {
+      "code": "jp",
+      "name": "Japan"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+    "record_id": "us7000u9ah"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mww",
+    "depth_km": 10.3
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/438",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Neuordnung der Pflegeversicherung",
+   "occurred_at": "2026-12-30",
+   "published_at": "2026-12-30",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/438",
+    "record_id": "bgbl-1/2026/438"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 438 vom 30.12.2026",
+    "short_title": "Pflegeneuordnungsgesetz",
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Gesundheit",
+    "subject": "Künstlersozialversicherung; Apotheken- und Arzneimittelwesen, Gifte; Beamte; Sozialgesetzbuch",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/437",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
+   "occurred_at": "2026-12-30",
+   "published_at": "2026-12-30",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/437",
+    "record_id": "bgbl-1/2026/437"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 437 vom 30.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Energieversorgung; Kartellrecht",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/436",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Modernisierung des Städtebau- und Raumordnungsrechts",
+   "occurred_at": "2026-12-30",
+   "published_at": "2026-12-30",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/436",
+    "record_id": "bgbl-1/2026/436"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 436 vom 30.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen",
+    "subject": "Verfassung und Verfahren der Verwaltungsgerichte; Allgemeines Steuerrecht; Energieversorgung; Wasserwirtschaft; Umweltschutz; Naturschutz; Bauwesen; Nebengesetze zum Recht der Schuldverhältnisse; Raumordnung",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/438a",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Federal ordinance promulgated: Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums des Innern",
+   "occurred_at": "2026-12-30",
+   "published_at": "2026-12-30",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundesministerium des Innern",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/438a",
+    "record_id": "bgbl-1/2026/438a"
+   },
+   "confidence": 99,
+   "confidence_reason": "the ordinance as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal ordinance (Verordnung)",
+    "citation": "BGBl. 2026 I Nr. 438a vom 30.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium des Innern",
+    "subject": "Recht der Ordnungswidrigkeiten",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "usgs:us7000u99t",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, South Sandwich Islands region",
+   "occurred_at": "2026-12-29T23:12:44Z",
+   "updated_at": "2026-12-29T23:39:56Z",
+   "place": {
+    "description": "South Sandwich Islands region",
+    "latitude": -60.7182,
+    "longitude": -25.9346,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t",
+    "record_id": "us7000u99t"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u983",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, 103 km W of Lata, Solomon Islands",
+   "occurred_at": "2026-12-29T17:01:53Z",
+   "updated_at": "2026-12-29T17:22:11Z",
+   "place": {
+    "description": "103 km W of Lata, Solomon Islands",
+    "latitude": -10.6589,
+    "longitude": 164.8563,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983",
+    "record_id": "us7000u983"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 77.2
+   }
+  },
+  {
+   "id": "usgs:us7000u97x",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, Bonin Islands, Japan region",
+   "occurred_at": "2026-12-29T16:03:36Z",
+   "updated_at": "2026-12-29T16:53:12Z",
+   "place": {
+    "description": "Bonin Islands, Japan region",
+    "latitude": 27.4162,
+    "longitude": 142.87,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97x",
+    "record_id": "us7000u97x"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u95d",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 93 km WNW of Aksu, China",
+   "occurred_at": "2026-12-29T05:54:21Z",
+   "updated_at": "2026-12-30T08:25:12Z",
+   "place": {
+    "description": "93 km WNW of Aksu, China",
+    "latitude": 41.5054,
+    "longitude": 79.2497,
+    "scope": "country",
+    "country_code": "cn",
+    "country": "China",
+    "countries": [
+     {
+      "code": "cn",
+      "name": "China"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95d",
+    "record_id": "us7000u95d"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "federalregister:2026-26472",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Committee for Purchase From People Who Are Blind or Severely Disabled): Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program",
+   "occurred_at": "2026-12-29",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Committee for Purchase From People Who Are Blind or Severely Disabled",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
+    "record_id": "91 FR 86843"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Final rule.",
+    "effective_on": "2027-01-28",
+    "abstract": "This final rule amends the Committee regulations to formally codify the congressionally mandated requirements set forth in the Consolidated Appropriations Act of 2016, which requires the Committee and central nonprofit agencies to enter into a written agreement before the Committee can authorize the central nonprofit agencies to perform functions under its regulations and central nonprofit agencies can collect fees from nonprofit agencies under Committee regulations. The final rule also requires that the instrument be a cooperative agreement governed by statutes and the Code of Federal Regulations. Lastly, the final rule amends the Committee's regulations to clarify the definition of subcontracting within the AbilityOne Program, amend and reduce regulatory requirements to subcontract, streamline the approval process for use of subcontracting, and lessen the administrative burdens for selecting subcontractors."
+   }
+  },
+  {
+   "id": "federalregister:2026-26468",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "regulation",
+   "title": "Final rule (Labor Department): Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+   "occurred_at": "2026-12-29",
+   "published_at": "2026-12-29",
+   "place": {
+    "scope": "country",
+    "description": "United States",
+    "country": "United States",
+    "country_code": "us",
+    "countries": [
+     {
+      "code": "us",
+      "name": "United States"
+     }
+    ]
+   },
+   "institution": "Labor Department",
+   "source": {
+    "operator": "Federal Register (Office of the Federal Register, National Archives)",
+    "name": "Significant final rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+    "record_id": "91 FR 87762"
+   },
+   "confidence": 99,
+   "confidence_reason": "published in the Federal Register, the official journal of the US government",
+   "details": {
+    "record_type": "Final rule (significant, EO 12866)",
+    "action": "Final rule.",
+    "effective_on": "2027-03-01",
+    "abstract": "Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these regulations in Part 791 of Title 29, where its joint employer regulations were located prior to 2021. The rule establishes distinct analyses for vertical and horizontal joint employment, as well as a provision identifying certain business models and business practices that by themselves do not make joint employer status more or less likely. Additionally, this rule amends provisions in its regulations implementing the Family and Medical Leave Act (FMLA) and Migrant and Seasonal Agricultural Worker Protection Act (MSPA) to provide that joint employer status under those laws is determined using the same analysis applicable under the FLSA, as the FMLA and MSPA both incorporate the FLSA's relevant employment definitions. The Department expects that this rule will promote more consistent enforcement, help workers better understand their rights and available remedies, reduce compliance and litigation costs, encourage beneficial business practices, and promote greater uniformity in the analysis applied by courts."
+   }
+  }
+ ]
+}
