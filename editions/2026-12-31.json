@@ -1,0 +1,1029 @@
+{
+ "schema_version": 1,
+ "edition": "2026-12-31",
+ "generated_at": "2026-12-31T14:27:34Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 85,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": true,
+   "count": 3,
+   "national": true,
+   "admin1": [
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": true,
+   "count": 4,
+   "national": true,
+   "admin1": [],
+   "local": true
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_wsi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Welsh statutory instruments made by the Welsh Government, shown to Wales or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 6,
+   "national": true,
+   "admin1": [
+    "Wales"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_ssi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Scottish statutory instruments made by the Scottish Government and courts, shown to Scotland or to the council they name (legislation.gov.uk)",
+   "ok": true,
+   "count": 20,
+   "national": true,
+   "admin1": [
+    "Scotland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_nisr",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Northern Ireland statutory rules made by the Northern Ireland departments, shown to Northern Ireland (legislation.gov.uk)",
+   "ok": true,
+   "count": 20,
+   "national": true,
+   "admin1": [
+    "Northern Ireland"
+   ],
+   "local": false
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 36,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 33,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false,
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "key": "bgbl_ordinances",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal ordinances as promulgated in the Federal Law Gazette, except flight procedures for a single airport (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 32,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "pegelonline",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "River levels at federal waterway gauges rising above the operator's high-water marks MHW and HSW (WSV, PEGELONLINE)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "frankfurt_parlis",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Decisions of the city council of Frankfurt am Main and its committees (Beschlussausfertigungen, PARLIS)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "frankfurt_roadworks",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Road closures for roadworks in Frankfurt am Main (Straßenverkehrsamt, roadworks register)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "ecb",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pt",
+    "sk",
+    "si",
+    "es"
+   ],
+   "description": "Euro area interest rate decisions of the ECB Governing Council (European Central Bank)",
+   "ok": true,
+   "count": 1,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "hessen_gvbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Laws and ordinances of the Land Hessen as promulgated in its official gazette (GVBl. für das Land Hessen, verkuendung.hessen.de)",
+   "ok": true,
+   "count": 37,
+   "national": true,
+   "admin1": [
+    "Hessen"
+   ],
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 19,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "eu_sanctions",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU sanctions (restrictive measures) as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 35,
+   "national": false,
+   "admin1": [],
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u9l8",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 73 km SW of Lixoúri, Greece",
+   "occurred_at": "2026-12-31T13:02:45Z",
+   "updated_at": "2026-12-31T13:20:31Z",
+   "place": {
+    "description": "73 km SW of Lixoúri, Greece",
+    "latitude": 37.7929,
+    "longitude": 19.781,
+    "scope": "country",
+    "country_code": "gr",
+    "country": "Greece",
+    "countries": [
+     {
+      "code": "gr",
+      "name": "Greece"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
+    "record_id": "us7000u9l8"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9kz",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, 248 km ESE of Biak, Indonesia",
+   "occurred_at": "2026-12-31T11:37:04Z",
+   "updated_at": "2026-12-31T11:57:00Z",
+   "place": {
+    "description": "248 km ESE of Biak, Indonesia",
+    "latitude": -2.1748,
+    "longitude": 138.0829,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
+    "record_id": "us7000u9kz"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 25.6
+   }
+  },
+  {
+   "id": "usgs:us7000u9k0",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 23 km ESE of Flor de Cacao, Mexico",
+   "occurred_at": "2026-12-31T06:44:19Z",
+   "updated_at": "2026-12-31T07:10:43Z",
+   "place": {
+    "description": "23 km ESE of Flor de Cacao, Mexico",
+    "latitude": 16.0463,
+    "longitude": -90.2528,
+    "scope": "country",
+    "country_code": "mx",
+    "country": "Mexico",
+    "countries": [
+     {
+      "code": "mx",
+      "name": "Mexico"
+     },
+     {
+      "code": "gt",
+      "name": "Guatemala"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
+    "record_id": "us7000u9k0"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9jb",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 15 km SSW of Methóni, Greece",
+   "occurred_at": "2026-12-31T04:49:38Z",
+   "updated_at": "2026-12-31T06:53:19Z",
+   "place": {
+    "description": "15 km SSW of Methóni, Greece",
+    "latitude": 36.693,
+    "longitude": 21.6329,
+    "scope": "country",
+    "country_code": "gr",
+    "country": "Greece",
+    "countries": [
+     {
+      "code": "gr",
+      "name": "Greece"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
+    "record_id": "us7000u9jb"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9hv",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 6.0 earthquake, 144 km S of Boyolangu, Indonesia",
+   "occurred_at": "2026-12-31T02:17:00Z",
+   "updated_at": "2026-12-31T13:39:12Z",
+   "place": {
+    "description": "144 km S of Boyolangu, Indonesia",
+    "latitude": -9.4194,
+    "longitude": 111.8264,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+    "record_id": "us7000u9hv"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "depth_km": 67
+   }
+  },
+  {
+   "id": "usgs:us7000u9hu",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2026-12-31T02:06:04Z",
+   "updated_at": "2026-12-31T02:33:41Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.2906,
+    "longitude": 58.3831,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu",
+    "record_id": "us7000u9hu"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9hn",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 273 km E of Levuka, Fiji",
+   "occurred_at": "2026-12-31T00:36:12Z",
+   "updated_at": "2026-12-31T02:29:50Z",
+   "place": {
+    "description": "273 km E of Levuka, Fiji",
+    "latitude": -17.9585,
+    "longitude": -178.1052,
+    "scope": "country",
+    "country_code": "fj",
+    "country": "Fiji",
+    "countries": [
+     {
+      "code": "fj",
+      "name": "Fiji"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn",
+    "record_id": "us7000u9hn"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 626.0
+   }
+  },
+  {
+   "id": "usgs:us7000u9fv",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, central Mid-Atlantic Ridge",
+   "occurred_at": "2026-12-30T21:24:59Z",
+   "updated_at": "2026-12-30T21:53:50Z",
+   "place": {
+    "description": "central Mid-Atlantic Ridge",
+    "latitude": -0.1716,
+    "longitude": -18.1903,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
+    "record_id": "us7000u9fv"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9fb",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 5 km N of Ahuehuepan, Mexico",
+   "occurred_at": "2026-12-30T20:41:46Z",
+   "updated_at": "2026-12-31T08:23:26Z",
+   "place": {
+    "description": "5 km N of Ahuehuepan, Mexico",
+    "latitude": 18.0594,
+    "longitude": -99.496,
+    "scope": "country",
+    "country_code": "mx",
+    "country": "Mexico",
+    "countries": [
+     {
+      "code": "mx",
+      "name": "Mexico"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
+    "record_id": "us7000u9fb"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 72.8
+   }
+  },
+  {
+   "id": "usgs:us7000u9f6",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.4 earthquake, 62 km NNE of Hihifo, Tonga",
+   "occurred_at": "2026-12-30T20:25:18Z",
+   "updated_at": "2026-12-30T22:30:49Z",
+   "place": {
+    "description": "62 km NNE of Hihifo, Tonga",
+    "latitude": -15.3972,
+    "longitude": -173.6792,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+    "record_id": "us7000u9f6"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.4,
+    "magnitude_type": "mww",
+    "depth_km": 105.9
+   }
+  },
+  {
+   "id": "usgs:us7000u9ey",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, South Indian Ocean",
+   "occurred_at": "2026-12-30T19:56:50Z",
+   "updated_at": "2026-12-30T20:15:14Z",
+   "place": {
+    "description": "South Indian Ocean",
+    "latitude": -12.6749,
+    "longitude": 88.2862,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+    "record_id": "us7000u9ey"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9ec",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 232 km ENE of Neiafu, Tonga",
+   "occurred_at": "2026-12-30T18:23:02Z",
+   "updated_at": "2026-12-30T19:10:51Z",
+   "place": {
+    "description": "232 km ENE of Neiafu, Tonga",
+    "latitude": -17.577,
+    "longitude": -172.0961,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
+    "record_id": "us7000u9ec"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9df",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 28 km S of Palaióchora, Greece",
+   "occurred_at": "2026-12-30T15:26:58Z",
+   "updated_at": "2026-12-30T15:53:04Z",
+   "place": {
+    "description": "28 km S of Palaióchora, Greece",
+    "latitude": 34.9781,
+    "longitude": 23.6644,
+    "scope": "country",
+    "country_code": "gr",
+    "country": "Greece",
+    "countries": [
+     {
+      "code": "gr",
+      "name": "Greece"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
+    "record_id": "us7000u9df"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 52.6
+   }
+  },
+  {
+   "id": "usgs:us7000u9d9",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 11 km N of Cortes, Philippines",
+   "occurred_at": "2026-12-30T14:11:07Z",
+   "updated_at": "2026-12-30T21:23:51Z",
+   "place": {
+    "description": "11 km N of Cortes, Philippines",
+    "latitude": 9.3879,
+    "longitude": 126.1867,
+    "scope": "country",
+    "country_code": "ph",
+    "country": "Philippines",
+    "countries": [
+     {
+      "code": "ph",
+      "name": "Philippines"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
+    "record_id": "us7000u9d9"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 78.4
+   }
+  },
+  {
+   "id": "usgs:us7000u984",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, Bonin Islands, Japan region",
+   "occurred_at": "2026-12-29T16:59:05Z",
+   "updated_at": "2026-12-30T15:42:08Z",
+   "place": {
+    "description": "Bonin Islands, Japan region",
+    "latitude": 27.3816,
+    "longitude": 142.8073,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u984",
+    "record_id": "us7000u984"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 20.1
+   }
+  },
+  {
+   "id": "eur-lex:32026R2839",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "sanctions",
+   "title": "Council Implementing Regulation (CFSP) 2026/2839 of 18 December 2026 implementing Regulation (EC) No 1183/2005 concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
+   "occurred_at": "2026-12-18",
+   "published_at": "2026-12-21",
+   "place": {
+    "scope": "region",
+    "description": "European Union",
+    "country": "European Union",
+    "country_code": "eu",
+    "countries": [
+     {
+      "code": "at",
+      "name": "Austria"
+     },
+     {
+      "code": "be",
+      "name": "Belgium"
+     },
+     {
+      "code": "bg",
+      "name": "Bulgaria"
+     },
+     {
+      "code": "hr",
+      "name": "Croatia"
+     },
+     {
+      "code": "cy",
+      "name": "Cyprus"
+     },
+     {
+      "code": "cz",
+      "name": "Czechia"
+     },
+     {
+      "code": "dk",
+      "name": "Denmark"
+     },
+     {
+      "code": "ee",
+      "name": "Estonia"
+     },
+     {
+      "code": "fi",
+      "name": "Finland"
+     },
+     {
+      "code": "fr",
+      "name": "France"
+     },
+     {
+      "code": "de",
+      "name": "Germany"
+     },
+     {
+      "code": "gr",
+      "name": "Greece"
+     },
+     {
+      "code": "hu",
+      "name": "Hungary"
+     },
+     {
+      "code": "ie",
+      "name": "Ireland"
+     },
+     {
+      "code": "it",
+      "name": "Italy"
+     },
+     {
+      "code": "lv",
+      "name": "Latvia"
+     },
+     {
+      "code": "lt",
+      "name": "Lithuania"
+     },
+     {
+      "code": "lu",
+      "name": "Luxembourg"
+     },
+     {
+      "code": "mt",
+      "name": "Malta"
+     },
+     {
+      "code": "nl",
+      "name": "Netherlands"
+     },
+     {
+      "code": "pl",
+      "name": "Poland"
+     },
+     {
+      "code": "pt",
+      "name": "Portugal"
+     },
+     {
+      "code": "ro",
+      "name": "Romania"
+     },
+     {
+      "code": "sk",
+      "name": "Slovakia"
+     },
+     {
+      "code": "si",
+      "name": "Slovenia"
+     },
+     {
+      "code": "es",
+      "name": "Spain"
+     },
+     {
+      "code": "se",
+      "name": "Sweden"
+     }
+    ]
+   },
+   "institution": "Council of the EU",
+   "source": {
+    "operator": "Publications Office of the European Union",
+    "name": "Official Journal of the EU (L)",
+    "url": "https://data.europa.eu/eli/reg_impl/2026/2839/oj",
+    "record_id": "32026R2839"
+   },
+   "confidence": 99,
+   "confidence_reason": "the act as published in the Official Journal of the European Union",
+   "details": {
+    "record_type": "EU restrictive measures (Council Implementing Regulation)",
+    "in_force_on": "2026-12-22",
+    "date_label": "Adopted"
+   }
+  }
+ ]
+}
