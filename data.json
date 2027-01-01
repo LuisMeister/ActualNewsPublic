@@ -1,84 +1,17 @@
 {
   "1": [
     {
-      "Headline": "Scores feared dead after avalanche buries Kashmir village",
-      "URL": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748",
-      "Category": "Natural Disaster",
-      "ImageURL": "https://static.dw.com/image/80324238_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [
-        "Sco"
-      ],
-      "TriggerCountry": [],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Russia, Ukraine exchange 350 POWs each in latest swap",
-      "URL": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254",
+      "Headline": "Germany's foreign policy bets on Ukraine and new alliances",
+      "URL": "https://www.dw.com/en/germanys-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125",
       "Category": "Status Quo",
-      "ImageURL": "https://static.dw.com/image/80324937_6.jpg",
+      "ImageURL": "https://static.dw.com/image/75800988_6.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Russia",
+        "Germany",
         "Ukraine"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-      "URL": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554",
-      "Category": "CONFLICT",
-      "ImageURL": "https://static.dw.com/image/80276143_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Iran",
-        "US"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
-      "URL": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-years-tour-to-georgia/a-80324203",
-      "Category": "CONFLICT",
-      "ImageURL": "https://static.dw.com/image/80323936_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Turkey",
-        "Georgia"
-      ],
-      "TriggerADM1": [
-        "Georgia"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "African states condemn US strikes on Cuba",
-      "URL": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
-      "Category": "CONFLICT",
-      "ImageURL": "https://static.dw.com/image/80320482_6.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [
-        "Africa"
-      ],
-      "TriggerCountry": [
-        "US",
-        "Cuba"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
@@ -116,47 +49,10 @@
       "TriggerCity": []
     },
     {
-      "Headline": "9,Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "URL": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba",
+      "Headline": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "URL": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite",
       "Category": "CONFLICT",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=1920%2C1440",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Brazil",
-        "Canada",
-        "Mexico",
-        "US",
-        "Cuba"
-      ],
-      "TriggerADM1": [
-        "Mexico"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Iran says new U.S. attack would threaten the whole region",
-      "URL": "https://www.nbcnews.com/world/middle-east/iran-says-new-us-attack-threaten-whole-region-rcna617211",
-      "Category": "Rumour",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-tehran-rs-0f382e.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Iran",
-        "U.S."
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged",
-      "URL": "https://www.nbcnews.com/world/ukraine/russia-ukraine-ceasefire-violation-accusations-prisoner-exchange-rcna617205",
-      "Category": "CONFLICT",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-ukr-1-rs-190f3a.jpg",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26365635759257-1798804884.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -169,65 +65,40 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year",
-      "URL": "https://www.nbcnews.com/world/latin-america/rio-de-janeiro-residents-face-scorching-heat-power-cuts-lead-new-year-rcna617203",
-      "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-rio-weather-rs-25cef3.jpg",
+      "Headline": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged",
+      "URL": "https://www.nbcnews.com/world/ukraine/russia-ukraine-ceasefire-violation-accusations-prisoner-exchange-rcna617205",
+      "Category": "CONFLICT",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-ukr-8-rs-09be19.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
-      "TriggerRegion": [
-        "sco"
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Russia",
+        "Ukraine"
       ],
-      "TriggerCountry": [],
       "TriggerADM1": [],
-      "TriggerCity": [
-        "Rio de Janeiro"
-      ]
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 4:07AM PST until January 1 at 10:00AM PST by NWS Elko NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.caae42b9d94ee5ba4a5fde90ca0cb9aa6b6ce0a0.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [
-        "Eu"
-      ],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Southern",
-        "Southern"
-      ],
       "TriggerCity": []
     },
     {
-      "Headline": "Winter Storm Warning issued December 31 at 4:06AM PST until January 2 at 4:00PM PST by NWS Elko NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88449e1635ff733ce583f7d548f5292363d2188f.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
+      "Headline": "Taiwan\u2019s Lai calls for peace with China as Xi urges reunification",
+      "URL": "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332",
+      "Category": "CONFLICT",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2027-01/20270101-taiwan-lai-jj-1204a-c4db78.jpg",
       "Latitude": null,
       "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [
-        "Eu"
-      ],
+      "EventSource": null,
+      "TriggerRegion": [],
       "TriggerCountry": [
-        "United States"
+        "Taiwan",
+        "China"
       ],
-      "TriggerADM1": [
-        "Southern",
-        "Southern"
-      ],
+      "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 31 at 3:36AM PST until January 2 at 10:00AM PST by NWS Las Vegas NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.391a2103c7070ed4bed5ec08fb921d780746b9fe.006.1",
+      "Headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 10:00AM PST by NWS Las Vegas NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.006.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -251,8 +122,28 @@
       ]
     },
     {
-      "Headline": "Winter Storm Warning issued December 30 at 9:28PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bd27d56d6e7d490d3d1aa669cd1bb54bd4a4256b.001.1",
+      "Headline": "Winter Storm Watch issued January 1 at 12:37AM AKST until January 4 at 3:00PM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8fff746b691ae5fe7b173afa05bd7f0a7ca295d.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [
+        "Arctic",
+        "Arctic"
+      ],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Western"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Watch issued December 31 at 10:09PM PST until January 3 at 10:00PM PST by NWS Eureka CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4209fd2ed0d5a5aad21b84ecdc173c31b3c7f473.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -265,13 +156,14 @@
         "United States"
       ],
       "TriggerADM1": [
-        "Southern"
+        "Southern",
+        "Central"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 30 at 8:45PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7736a2e0d604e9f4018e3f41e27485b84121e77c.004.1",
+      "Headline": "Winter Storm Warning issued December 31 at 6:34PM PST until January 2 at 4:00PM PST by NWS Elko NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3d4bed1cc4339c6c31560959da5fdbaf4014424b.004.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -283,7 +175,10 @@
       "TriggerCountry": [
         "United States"
       ],
-      "TriggerADM1": [],
+      "TriggerADM1": [
+        "Southern",
+        "Southern"
+      ],
       "TriggerCity": []
     },
     {
@@ -5587,6 +5482,69 @@
   ],
   "2": [
     {
+      "Headline": "Family killed as Israeli strikes on Gaza continue",
+      "URL": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052",
+      "Category": "Status Quo",
+      "ImageURL": "https://static.dw.com/image/80331332_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israeli"
+      ],
+      "TriggerADM1": [
+        "Gaza"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "US raises tariffs on Canadian vehicles, auto parts",
+      "URL": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
+      "Category": "Status Quo",
+      "ImageURL": "https://static.dw.com/image/72109683_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "US",
+        "Canadian"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "URL": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640",
+      "Category": "CONFLICT",
+      "ImageURL": "https://static.dw.com/image/76301867_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Pakistan"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "India's space start-ups struggle to lift off commercially",
+      "URL": "https://www.dw.com/en/indias-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
+      "Category": "Status Quo",
+      "ImageURL": "https://static.dw.com/image/78005592_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "India"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
       "Headline": "'Germany sticks together,' says Merz in New Year's address",
       "URL": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-years-address/a-80321570",
       "Category": "Rumour",
@@ -5597,6 +5555,21 @@
       "TriggerRegion": [],
       "TriggerCountry": [
         "Germany"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+      "URL": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
+      "Category": "Status Quo",
+      "ImageURL": "https://static.dw.com/image/69449797_6.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Turkey"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
@@ -5662,10 +5635,43 @@
       "TriggerCity": []
     },
     {
-      "Headline": "\u2018I just want it to end\u2019: Cubans reflect on the US strikes in Havana",
-      "URL": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana",
+      "Headline": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "URL": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
       "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/Carlos-Quiala-1798668928.jpg?resize=1920%2C1440",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b351622bab7-1798641186.jpg?resize=1920%2C1440",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sudan",
+        "Ethiopian"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
+      "URL": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "Category": "Status Quo",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b376524-1798792484.jpg?resize=1920%2C1440",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israeli"
+      ],
+      "TriggerADM1": [
+        "Gaza"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "The new year brings new wages, healthcare cuts and tariffs to the US",
+      "URL": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us",
+      "Category": "Status Quo",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-01T170257Z_299585730_RC22DJA16M48_RTRMADP_3_USA-TRUMP-IRS-LAWSUIT-1798643963.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -5673,564 +5679,138 @@
       "TriggerCountry": [
         "US"
       ],
-      "TriggerADM1": [
-        "Havana"
-      ],
-      "TriggerCity": [
-        "Havana"
-      ]
+      "TriggerADM1": [],
+      "TriggerCity": []
     },
     {
-      "Headline": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-      "URL": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+      "Headline": "UK labour law reforms go ahead, but hated \u2018zero-hours\u2019 contracts remain",
+      "URL": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain",
       "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b36314feb-1798713679.jpg?resize=1920%2C1440",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Sudan"
+        "UK"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Israel killed one Palestinian every six hours in 2026, B\u2019Tselem says",
-      "URL": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
-      "Category": "Rumour",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2285764393-1798680226.jpg?resize=1920%2C1440",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Israel"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Residents in India\u2019s Lakshadweep protest as cargo curbs empty shop shelves",
-      "URL": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves",
+      "Headline": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "URL": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war",
       "Category": "Status Quo",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/4-women-of-Island-protest-with-black-dress-1798574892.jpg?resize=1200%2C630",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2027/01/2-1-1798796426.jpeg?resize=1536%2C1080",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "India"
-      ],
-      "TriggerADM1": [
-        "Lakshadweep"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "10,Turkiye says Russian-made S-400 missile systems have left the country",
-      "URL": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
-      "Category": "Rumour",
-      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20349684759235-1798117411.jpg?resize=1920%2C1440",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Russian"
+        "Sudanese"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Growing concern for Americans stranded in Cuba",
-      "URL": "https://www.today.com/video/growing-concern-for-stranded-americans-in-cuba-after-us-strike-276134981882",
+      "Headline": "Groundbreaking law to create \u2018smoke-free\u2019 generation in the UK comes into force",
+      "URL": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force",
       "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1798720794544_tdy_news_7a_gutierrez_americans_in_cuba_261231_S3_1920x1080-6pm486.jpg",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Cuba"
+        "UK"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Trump reportedly weighing new strikes against Iran",
-      "URL": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819",
+      "Headline": "Iraqi PM\u2019s rift with key Shia alliance deepens amid disarmament push",
+      "URL": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance",
       "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1798721013044_tdy_news_7a_gutierrez_trump_iran_strikes_261231_S3_1920x1080-7nn3pv.jpg",
+      "ImageURL": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1081cfc7-1796243919.jpg?resize=1920%2C1440",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Iran"
+        "Iraqi"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-      "URL": "https://www.nbcnews.com/world/asia/60-feared-killed-avalanche-indian-kashmir-official-says-rcna617210",
-      "Category": "Rumour",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-Kashmir-3-rs-294346.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Indian"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Snap to pay up to $500 million, overhaul platform in U.S. teen safety harm settlement",
-      "URL": "https://www.nbcnews.com/tech/tech-news/snap-pay-500-million-overhaul-platform-us-teen-safety-harm-settlement-rcna617060",
+      "Headline": "Inside Russia, war fatigue and soaring prices fuel dread as invasion nears 5th anniversary",
+      "URL": "https://www.nbcnews.com/world/russia/russia-ukraine-war-putin-drone-strikes-gas-shortages-peace-rcna616881",
       "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-02/240205-snap-evan-spiegel-mn-0920-c9751f.jpg",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261229-st-petersburg-rs-62a641.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "U.S."
+        "Russia"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 31 at 5:51AM PST until January 2 at 4:00AM PST by NWS Phoenix AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9959949ec06d972a6accd27dcb32736d7c0a902.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
+      "Headline": "Good news: The moments of kindness and connection that inspired us in 2026",
+      "URL": "https://www.nbcnews.com/nightly-news/video/good-news-year-ender-the-moments-of-kindness-and-connection-that-inspired-us-in-2026-275915845626",
+      "Category": "Status Quo",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798329630468_WNN_JDBHJ_GoodNewsYearEnder_261226_S3_1920x1080-lhyhmh.jpg",
       "Latitude": null,
       "Longitude": null,
-      "EventSource": "NWS Alert",
+      "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Sa"
+        "us"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Prominent Cuban Americans disagree about the strikes, not the stakes",
+      "URL": "https://www.nbcnews.com/news/us-news/prominent-cuban-americans-disagree-strikes-not-stakes-rcna617117",
+      "Category": "Status Quo",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-cuba-miami-ww-1436-2d7293.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Cuban"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Israeli strikes in Gaza kill at least 18, highest toll since new PM took office",
+      "URL": "https://www.nbcnews.com/world/gaza/israeli-strikes-gaza-kill-9-new-years-day-palestinian-officials-say-rcna617334",
+      "Category": "Status Quo",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2027-01/270101-gaza-2-rs-8d800b.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Israeli"
       ],
       "TriggerADM1": [
-        "Southwest",
-        "Southeast",
-        "West"
-      ],
-      "TriggerCity": [
-        "Phoenix"
-      ]
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 5:51AM PST until January 2 at 4:00PM PST by NWS Phoenix AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9959949ec06d972a6accd27dcb32736d7c0a902.005.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa",
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "Southeast"
-      ],
-      "TriggerCity": [
-        "Phoenix",
-        "Mesa"
-      ]
-    },
-    {
-      "Headline": "Storm Warning issued December 31 at 4:43AM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.023.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Hurricane Force Wind Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.029.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 31 at 4:43AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.018.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 31 at 4:43AM AKST until January 1 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.037.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 5:32AM PST until December 31 at 12:30PM PST by NWS San Francisco CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.44dfe7ba947cd0896c266f7ccb81633afc64eef7.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 38.46421052631579,
-      "Longitude": -122.8205263157895,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "San Francisco"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 31 at 6:20AM MST until January 2 at 11:00PM MST by NWS Salt Lake City UT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.999f08e14b6bd17a864419543117d5e5f65ef136.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "Southern"
+        "Gaza"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "High Wind Watch issued December 31 at 6:12AM MST until January 3 at 5:00PM MST by NWS El Paso Tx/Santa Teresa NM",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d100ecada27922b091ed350cee016311902244c9.002.1",
+      "Headline": "Special Marine Warning issued January 1 at 5:51AM PST until January 1 at 7:45AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c23b18daa9438286f2b2341a0bed2e6ae4098006.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa",
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "East"
-      ],
-      "TriggerCity": [
-        "El Paso",
-        "Sacramento"
-      ]
-    },
-    {
-      "Headline": "Flash Flood Warning issued December 31 at 4:53AM PST until December 31 at 9:00AM PST by NWS San Francisco CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d71d357403acb9040aa6aa032022c8c96a1ed9cb.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 35.91388888888888,
-      "Longitude": -121.4027777777778,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "San Francisco"
-      ]
-    },
-    {
-      "Headline": "Flash Flood Warning issued December 31 at 4:51AM PST until December 31 at 9:00AM PST by NWS San Francisco CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b4cffe057e9b6bd3a26b339d6d537338fac653e.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 36.24428571428571,
-      "Longitude": -121.71,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "San Francisco"
-      ]
-    },
-    {
-      "Headline": "High Wind Warning issued December 31 at 3:45AM AKST until December 31 at 7:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a2fb392e49033aa044ad91ad6113e681e0ebc09.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Blizzard Warning issued December 31 at 3:44AM AKST until January 1 at 9:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8fab161e2bc66bf593f2f0fb31b37f226cb2f93.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 4:20AM PST until January 1 at 4:00AM PST by NWS Medford OR",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98a55a493f8a47d1403091c983ef11ebb917084a.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Blizzard Warning issued December 31 at 4:16AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.befd8fc94d362ddf1723681ec730571c0f2df8e4.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "South"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 4:07AM PST until January 1 at 4:00PM PST by NWS Elko NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.caae42b9d94ee5ba4a5fde90ca0cb9aa6b6ce0a0.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 4:02AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1b6a04c9e547b5384b1e424af8cd3890b4fd9caa.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 3:52AM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.991308ae858d621be08b4c2e56e3c8c2c99abd55.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa"
-      ],
-      "TriggerADM1": [
-        "North",
-        "Bay",
-        "North",
-        "Bay",
-        "North",
-        "Bay",
-        "Bay",
-        "East",
-        "Bay",
-        "Santa Cruz",
-        "Eastern",
-        "East",
-        "Bay",
-        "Southern",
-        "Northern",
-        "Northern",
-        "Bay",
-        "Southern",
-        "Bay"
-      ],
-      "TriggerCity": [
-        "San Francisco",
-        "San Francisco",
-        "San Francisco",
-        "San Francisco",
-        "San Jose",
-        "San Antonio"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 4:46AM MST until December 31 at 11:00AM MST by NWS Pocatello ID",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97679d75f0ad03bf54709667d8de83c8f32e44af.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 4:46AM MST until January 1 at 5:00AM MST by NWS Pocatello ID",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97679d75f0ad03bf54709667d8de83c8f32e44af.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 3:40AM PST until January 2 at 4:00PM PST by NWS Las Vegas NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d1d942e08d37cc9669d81c915ea909d6aa3e506.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Roc"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "Las Vegas"
-      ]
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 3:36AM PST until January 3 at 5:20AM PST by NWS San Diego CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74fb347e69212badbe0c42ac88af9d8fed7a94e8.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 34.63571428571429,
-      "Longitude": -117.2928571428571,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "San Diego"
-      ]
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 3:35AM PST until January 3 at 5:53AM PST by NWS San Diego CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ce8178082c0b0cbe62362fd7aedf6acd5cc6d8a3.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 32.79999999999999,
-      "Longitude": -117.1183333333333,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa",
-        "Sa",
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "San Diego",
-        "San Diego",
-        "San Diego"
-      ]
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 3:32AM PST until January 2 at 12:18PM PST by NWS San Diego CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9f63e5fe6aec6e7204a8a1b6afbbea8fd3ee6422.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 33.29166666666666,
-      "Longitude": -117.3666666666667,
+      "Latitude": 33.67833333333333,
+      "Longitude": -118.5366666666667,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -6239,33 +5819,12 @@
       ],
       "TriggerADM1": [],
       "TriggerCity": [
-        "San Diego",
-        "San Diego"
+        "Los Angeles"
       ]
     },
     {
-      "Headline": "Flood Warning issued December 31 at 3:20AM PST until December 31 at 9:00AM PST by NWS Sacramento CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8e153f7b1c11f564d8934e74a9a8cb6a4e86148.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 38.338,
-      "Longitude": -121.382,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa",
-        "Sa",
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "Sacramento",
-        "Sacramento"
-      ]
-    },
-    {
-      "Headline": "High Wind Watch issued December 31 at 1:56AM PST until January 2 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.008.1",
+      "Headline": "High Wind Warning issued January 1 at 5:50AM PST until January 2 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6273,6 +5832,8 @@
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
+        "Sa",
+        "Sa",
         "Sa",
         "Sa",
         "Sa",
@@ -6281,15 +5842,18 @@
       "TriggerADM1": [
         "Western",
         "Eastern",
-        "Southern"
+        "Southern",
+        "Western",
+        "Western",
+        "Eastern"
       ],
       "TriggerCity": [
         "Los Angeles"
       ]
     },
     {
-      "Headline": "High Wind Warning issued December 31 at 1:56AM PST until December 31 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.003.1",
+      "Headline": "High Wind Warning issued January 1 at 5:50AM PST until January 1 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6308,73 +5872,29 @@
       ]
     },
     {
-      "Headline": "High Wind Watch issued December 31 at 1:56AM PST until January 1 at 9:00PM PST by NWS Los Angeles/Oxnard CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.007.1",
+      "Headline": "Flash Flood Warning issued January 1 at 5:47AM PST until January 1 at 9:45AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2bfea7bda72d999b96ec09acc060e0948679c9d.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 34.54157894736843,
+      "Longitude": -119.5836842105263,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Sa",
         "Sa"
       ],
-      "TriggerADM1": [
-        "San Luis"
-      ],
+      "TriggerADM1": [],
       "TriggerCity": [
         "Los Angeles"
       ]
     },
     {
-      "Headline": "Winter Storm Warning issued December 31 at 2:55AM MST until January 1 at 11:00AM MST by NWS Riverton WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00b47582b1340591cb2d9ff8c6e1287600b3325f.003.1",
+      "Headline": "Severe Thunderstorm Warning issued January 1 at 5:41AM PST until January 1 at 7:15AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a6a2169de147955285fc8933591ebab7ec0ed25.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 1:44AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b407c54aa0a5cd132aae3b5287cbac8890129eb2.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa",
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "San Diego",
-        "San Diego",
-        "San Diego",
-        "San Diego",
-        "San Diego"
-      ]
-    },
-    {
-      "Headline": "High Wind Warning issued December 31 at 1:39AM PST until December 31 at 1:00PM PST by NWS San Diego CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec2c67ab7f5ba93406be957e999c999ebfee022e.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 34.48166666666667,
+      "Longitude": -119.5322222222223,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -6382,45 +5902,12 @@
       ],
       "TriggerADM1": [],
       "TriggerCity": [
-        "San Diego"
+        "Los Angeles"
       ]
     },
     {
-      "Headline": "Winter Storm Warning issued December 31 at 1:11AM PST until January 2 at 4:00AM PST by NWS San Diego CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e5c347ee72b6d18bc3217791962070974c4917a.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "Sa",
-        "Sa"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "San Diego"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 1:41AM MST until December 31 at 5:00PM MST by NWS Billings MT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1ba2f6869da2654aa5d98e999cab0a5899d8f2b.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 30 at 11:35PM MST until January 3 at 8:00AM MST by NWS Pueblo CO",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.85cf4fc27dc760a635d539e77aa918080d197c1a.001.1",
+      "Headline": "Winter Storm Warning issued January 1 at 6:39AM MST until January 3 at 8:00AM MST by NWS Pueblo CO",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b850ecc3f58bcf0ad97e48b7d9d436a3697c3f2c.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6437,8 +5924,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Winter Storm Watch issued December 30 at 10:52PM MST until January 3 at 8:00AM MST by NWS Grand Junction CO",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.323196e025e4086804427260a31e30146bf73b9c.002.1",
+      "Headline": "Winter Storm Warning issued January 1 at 6:31AM MST until January 3 at 8:00AM MST by NWS Grand Junction CO",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3b431287e02615692853e74df3a5035a0875740.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6455,12 +5942,298 @@
       "TriggerCity": []
     },
     {
-      "Headline": "The Winter Storm Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2986d5090b155ca750e57e1238ce13391d29a2cd.002.1",
+      "Headline": "Winter Storm Warning issued January 1 at 5:21AM PST until January 2 at 4:00AM PST by NWS San Diego CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7644c03fc62b746cffdfd9e5f17b0a1f47c414d.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
       "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "San Diego"
+      ]
+    },
+    {
+      "Headline": "Severe Thunderstorm Warning issued January 1 at 5:17AM PST until January 1 at 6:45AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.730cf3cb4299d8428efd558ba13efaecb62dbe84.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.618,
+      "Longitude": -119.872,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Special Marine Warning issued January 1 at 5:11AM PST until January 1 at 7:15AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2037d444db0a3ff4e309239d49d48ec62c8f076.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.605,
+      "Longitude": -119.346,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "East",
+        "Santa Cruz",
+        "Santa Cruz"
+      ],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Heavy Freezing Spray Warning issued January 1 at 4:00AM AKST until January 2 at 5:00PM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5adbe9700864a35491b5afd290881a1239555e6f.037.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flash Flood Warning issued January 1 at 4:55AM PST until January 1 at 7:00AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3cebbc6d20aa5e56888e1bcaed654bf1e92a598.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.73888888888889,
+      "Longitude": -120.01,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "San Luis"
+      ],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued January 1 at 4:31AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71b8e000a327c8b1abe933289b568a66ba098d4c.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Watch issued January 1 at 5:10AM MST until January 2 at 8:00PM MST by NWS Pocatello ID",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a146147602008e8d4325c62b473809e22816670.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 5:09AM MST until January 2 at 11:00PM MST by NWS Salt Lake City UT",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88c710b33a17ce9c50dfa71ccc6a6daa6e1bda59.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flash Flood Warning issued January 1 at 3:59AM PST until January 1 at 6:45AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b054605b027a966433f27a80b49d2ed362155c6a.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.77533333333333,
+      "Longitude": -120.5953333333333,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "San Luis"
+      ],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 3:14AM PST until January 2 at 4:00AM PST by NWS Hanford CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69aaa5d73739c66157f0ec6649b25b7eb5a9d839.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "South"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flash Flood Warning issued January 1 at 3:04AM PST until January 1 at 7:00AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c906ecb9bd16d947d9159069c3a3a91a743ffad.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.69384615384615,
+      "Longitude": -120.3992307692308,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 3:03AM PST until January 2 at 4:00PM PST by NWS Las Vegas NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5b2bafa630779fba2fdb03d565b5bb38211f7a38.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Roc"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Las Vegas"
+      ]
+    },
+    {
+      "Headline": "Tornado Watch issued January 1 at 2:47AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles",
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Blizzard Warning issued January 1 at 12:45AM AKST until January 1 at 9:00AM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.447c5ec43ffba30cbbad9c28a951e7c9ee9bf219.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 1:09AM PST until January 3 at 5:00AM PST by NWS San Diego CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c451ea218693126867f7b78e0a05a96c3fe9dd67.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.63571428571429,
+      "Longitude": -117.2928571428571,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "San Diego"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued January 1 at 1:05AM PST until January 3 at 7:00AM PST by NWS San Diego CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14ee165e21bcf75c785b166b2dfecde6fe8da194.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 32.81999999999999,
+      "Longitude": -117.0583333333333,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "San Diego",
+        "San Diego",
+        "San Diego"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued January 1 at 12:59AM PST until January 2 at 2:00PM PST by NWS San Diego CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3108be53c137803d0efa8c723c92a9f3e785e81e.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.31833333333334,
+      "Longitude": -117.3466666666666,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -6474,118 +6247,88 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 30 at 9:07PM EST until December 31 at 10:45AM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30addd9a0b3b17f6b17fdd0e8ff45b3915d5674d.001.1",
+      "Headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 39.47500000000001,
-      "Longitude": -75.06875,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "San Diego",
+        "San Diego",
+        "San Diego",
+        "San Diego",
+        "San Diego"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 12:19AM PST until January 1 at 4:00PM PST by NWS Reno NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 31 at 11:56PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
         "Sa"
       ],
       "TriggerADM1": [
-        "EST",
-        "EST"
+        "Nevada",
+        "Nevada",
+        "Nevada",
+        "Northern",
+        "Nevada",
+        "Southern"
       ],
       "TriggerCity": [
-        "Salem"
+        "Sacramento"
       ]
     },
     {
-      "Headline": "Storm Warning issued December 30 at 3:15PM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.011.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 30 at 3:15PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Hurricane Force Wind Warning issued December 30 at 3:15PM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.027.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 30 at 3:15PM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.019.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 3:15PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.002.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 3:09PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e840ffacc7219a061d68aef06e458a50f33232f.022.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 30 at 3:48PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28bbeb8de660566c6c65461ffd5cafa151f91ea4.002.1",
+      "Headline": "Winter Storm Watch issued December 31 at 11:56PM PST until January 3 at 10:00PM PST by NWS Sacramento CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11200b0cad0492cdf0f52f2b260db7033fbda2e3.002.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6606,8 +6349,89 @@
       ]
     },
     {
-      "Headline": "Blizzard Warning issued December 30 at 3:48PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28bbeb8de660566c6c65461ffd5cafa151f91ea4.001.1",
+      "Headline": "Flood Watch issued December 31 at 11:49PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2d1c3ffcae8246632d24fe494d991f172bb1de00.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "Southern",
+        "Northern",
+        "Southern",
+        "Bay"
+      ],
+      "TriggerCity": [
+        "San Francisco",
+        "San Antonio"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued December 31 at 11:18PM PST until January 2 at 4:00PM PST by NWS Phoenix AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a2020c75032ea1c45d8ed9a85e2b86efcd54b73.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "Southeast"
+      ],
+      "TriggerCity": [
+        "Phoenix",
+        "Mesa"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 31 at 11:58PM MST until January 1 at 11:00AM MST by NWS Riverton WY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7587391def5ea570b0bc7c6ad88109e9633315dc.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued December 31 at 4:09PM PST until January 4 at 4:00AM PST by NWS Las Vegas NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f9085057c18f166b18ac349786deb53a598cbba.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.84857142857143,
+      "Longitude": -117.1014285714286,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Las Vegas"
+      ]
+    },
+    {
+      "Headline": "Heavy Freezing Spray Warning issued December 31 at 2:59PM AKST until January 2 at 5:00AM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.95946d4c1094d24ccb78058df42075dfa2b4c830.037.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6617,21 +6441,12 @@
       "TriggerCountry": [
         "Sa"
       ],
-      "TriggerADM1": [
-        "Nevada",
-        "Nevada",
-        "Nevada",
-        "Northern",
-        "Nevada",
-        "Southern"
-      ],
-      "TriggerCity": [
-        "Sacramento"
-      ]
+      "TriggerADM1": [],
+      "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 30 at 2:46PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b147a5e9a084e122222ccc1605e21fd600485e90.001.1",
+      "Headline": "Flood Watch issued December 31 at 2:49PM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fa50587a5b0269265b499f45277ad34c047e5019.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6687,8 +6502,27 @@
       ]
     },
     {
-      "Headline": "Winter Storm Warning issued December 30 at 2:44PM PST until January 1 at 4:00PM PST by NWS Reno NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd6e73cd4833487e5e174808490e7863596e48d8.005.1",
+      "Headline": "High Wind Watch issued December 31 at 12:53PM MST until January 3 at 5:00PM MST by NWS El Paso Tx/Santa Teresa NM",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64cf80cac67359547291f90b42d10ac66d9beb08.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "El Paso",
+        "Sacramento"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued December 31 at 11:56AM MST until January 3 at 5:00AM MST by NWS Flagstaff AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6df0cee6dca4b6209de2ab6e858fc6af44f0dab7.003.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6702,8 +6536,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Blizzard Warning issued December 30 at 2:44PM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd6e73cd4833487e5e174808490e7863596e48d8.001.1",
+      "Headline": "Heavy Freezing Spray Warning issued December 31 at 4:43AM AKST until January 1 at 5:00PM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.037.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6711,10 +6545,29 @@
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
-        "United States"
+        "Sa"
       ],
       "TriggerADM1": [],
       "TriggerCity": []
+    },
+    {
+      "Headline": "The Winter Storm Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2986d5090b155ca750e57e1238ce13391d29a2cd.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "San Diego",
+        "San Diego"
+      ]
     },
     {
       "Headline": "Winter Storm Warning issued December 30 at 12:40PM PST until January 2 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
@@ -6737,98 +6590,30 @@
       ]
     },
     {
-      "Headline": "Winter Storm Watch issued December 30 at 11:35AM MST until January 3 at 5:00AM MST by NWS Flagstaff AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd06f055e5d66635fdf00dd22cb9ebe51d038df1.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 6:35AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bd0a0607a18b31ab0f6b38960fa0328106794c8.022.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 4:47AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ff66c205aa83cbca2f14a4daf9086bf9e19b74bd.022.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 30 at 4:00AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.026.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 30 at 4:00AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 3:12AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86be5cc87eac8ca772e9a72f3d2fd7ead297bcd1.022.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
       "Headline": "The High Wind Watch has been replaced. Please see the latest information from NWS Los Angeles/Oxnard CA on this developing situation.",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.003.1",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Sa",
+        "Sa"
+      ],
+      "TriggerADM1": [
+        "Western",
+        "Western",
+        "Eastern"
+      ],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -6838,78 +6623,77 @@
       "TriggerCountry": [
         "Sa"
       ],
-      "TriggerADM1": [
-        "Northern",
-        "Eastern"
-      ],
-      "TriggerCity": [
-        "Los Angeles"
-      ]
-    },
-    {
-      "Headline": "Storm Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
       "TriggerADM1": [],
       "TriggerCity": []
     },
     {
-      "Headline": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1",
+      "Headline": "River discharge near Moscow, Russia running 1.8x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=55.775&longitude=37.625015",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "River discharge near Shaoguan, China running 1.5x above its typical range, indicating elevated flood risk",
-      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=24.775002&longitude=113.57501",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 24.8,
-      "Longitude": 113.58333,
+      "Latitude": 55.75204,
+      "Longitude": 37.61781,
       "EventSource": "Open-Meteo Flood",
       "TriggerRegion": [],
       "TriggerCountry": [
-        "China"
+        "Russia"
       ],
-      "TriggerADM1": [],
+      "TriggerADM1": [
+        "Moscow"
+      ],
       "TriggerCity": [
-        "Shaoguan"
+        "Moscow"
       ]
     },
     {
-      "Headline": "River discharge near Yerevan, Armenia running 6.4x above its typical range, indicating elevated flood risk",
-      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=40.175003&longitude=44.52501",
+      "Headline": "River discharge near Sydney, Australia running 2.0x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=-33.875&longitude=151.225",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 40.17765,
-      "Longitude": 44.5126,
+      "Latitude": -33.86785,
+      "Longitude": 151.20732,
       "EventSource": "Open-Meteo Flood",
       "TriggerRegion": [],
       "TriggerCountry": [
-        "Armenia"
+        "Australia"
       ],
-      "TriggerADM1": [
-        "Yerevan"
-      ],
+      "TriggerADM1": [],
       "TriggerCity": [
-        "Yerevan"
+        "Sydney"
+      ]
+    },
+    {
+      "Headline": "River discharge near Accra, Ghana running 2.0x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=5.5750046&longitude=-0.1749878",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 5.55602,
+      "Longitude": -0.1969,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Ghana"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Accra"
+      ]
+    },
+    {
+      "Headline": "River discharge near Shymkent, Kazakhstan running 2.7x above its typical range, indicating elevated flood risk",
+      "URL": "https://open-meteo.com/en/docs/flood-api?latitude=42.325005&longitude=69.625015",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 42.30988,
+      "Longitude": 69.60042,
+      "EventSource": "Open-Meteo Flood",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "Kazakhstan"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Shymkent"
       ]
     },
     {
@@ -68122,10 +67906,10 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Rains hit California as a major storm is set to soak New Year\u2019s Eve",
-      "URL": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+      "Headline": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+      "URL": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
       "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-la-downtown-rain-vsb-2039-7964ac.jpg",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2027-01/270101-calif-5-rs-eb6985.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
@@ -68137,7 +67921,7 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Rose Parade is postponed as giant storm drenches California",
+      "Headline": "Rose Parade is postponed by a day as giant storm drenches California",
       "URL": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
       "Category": "Status Quo",
       "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg",
@@ -68152,38 +67936,842 @@
       "TriggerCity": []
     },
     {
-      "Headline": "No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals",
-      "URL": "https://www.nbcnews.com/sports/college-football/no-2-utah-beats-no-6-miami-35-18-reach-cfp-semifinals-rcna617192",
-      "Category": "Sports Results",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-Vrbo-Fiesta-Bowl-vsb-2308-f17563.jpg",
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": null,
-      "TriggerRegion": [],
-      "TriggerCountry": [],
-      "TriggerADM1": [
-        "Utah"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "New York lawmaker presses NYPD to revisit deaths of four men found outside nightclubs",
-      "URL": "https://www.nbcnews.com/news/us-news/new-york-lawmaker-presses-nypd-revisit-club-deaths-rcna617123",
+      "Headline": "California Supreme Court rejects Newsom\u2019s request to commute all death sentences",
+      "URL": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
       "Category": "Status Quo",
-      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-newtown-creek-club-sjr-1530-bf8506.jpg",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2027-01/261231-gavin-newsom-vsb-2150-df0dab.jpg",
       "Latitude": null,
       "Longitude": null,
       "EventSource": null,
       "TriggerRegion": [],
       "TriggerCountry": [],
       "TriggerADM1": [
-        "New York"
+        "California"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Watch issued December 31 at 5:51AM PST until January 2 at 7:00AM PST by NWS Phoenix AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9959949ec06d972a6accd27dcb32736d7c0a902.003.1",
+      "Headline": "Newsom opts California into federal school choice program dividing Democrats",
+      "URL": "https://www.nbcnews.com/politics/trump-administration/newsom-opts-california-federal-school-choice-program-dividing-democrat-rcna617313",
+      "Category": "Status Quo",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2027-01/261231-los-angeles-school-district-vsb-2112-6e7985.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [
+        "California"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Virginia governor declares state of emergency over \u2018escalating cyber threats\u2019",
+      "URL": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+      "Category": "Status Quo",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-Abigail-Spanberger-ch-1302-c3c9eb.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [
+        "Virginia"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 5:20AM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.472f0d12d5aebb23db15cea2cf392c752a722f54.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Yukon"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Watch issued January 1 at 5:20AM AKST until January 4 at 3:00AM AKST by NWS Fairbanks AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.472f0d12d5aebb23db15cea2cf392c752a722f54.006.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Northern"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:18AM EST until January 4 at 7:00AM EST by NWS Charleston SC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ea183e477993d045fa82f725d6ba695b22e8df8.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 32.06166666666667,
+      "Longitude": -82.15833333333335,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:18AM EST by NWS Charleston SC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ea183e477993d045fa82f725d6ba695b22e8df8.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.35714285714285,
+      "Longitude": -79.71428571428571,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:09AM EST until January 3 at 7:00AM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.10a2918e49ce74d2e5618b815d6b88185f15d7bf.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 35.615,
+      "Longitude": -77.31833333333333,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:09AM EST until January 5 at 1:00AM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.10a2918e49ce74d2e5618b815d6b88185f15d7bf.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 35.28714285714285,
+      "Longitude": -77.59857142857142,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:09AM EST until January 2 at 7:00PM EST by NWS Newport/Morehead City NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.10a2918e49ce74d2e5618b815d6b88185f15d7bf.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 35.50125,
+      "Longitude": -77.6525,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:06AM EST until January 4 at 10:00PM EST by NWS Wilmington NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d5c10d7ca7f4877cfb15f851a857952757984dd.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.05714285714286,
+      "Longitude": -79.48571428571428,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:06AM EST until January 4 at 10:00AM EST by NWS Wilmington NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d5c10d7ca7f4877cfb15f851a857952757984dd.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.61285714285714,
+      "Longitude": -79.04999999999998,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:06AM EST until January 3 at 4:00PM EST by NWS Wilmington NC",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d5c10d7ca7f4877cfb15f851a857952757984dd.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.60285714285714,
+      "Longitude": -77.85857142857142,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:06AM EST until January 2 at 3:00AM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c99609eabe5875da82f26125725ea1b2aa5572.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 31.25571428571428,
+      "Longitude": -82.33714285714287,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:06AM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.68146828e4b415903a7f3a2aa99d8eaec598aebf.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 29.01799999999999,
+      "Longitude": -81.424,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:06AM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c99609eabe5875da82f26125725ea1b2aa5572.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 31.198,
+      "Longitude": -81.862,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:05AM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6685309147a2c80b1cbe3d0859f2cb35a0d3a69.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.844,
+      "Longitude": -81.298,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:04AM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a303804a96fc46987fb159637b661d5ef8c461.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.71,
+      "Longitude": -81.09400000000001,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 9:01AM EST until January 5 at 1:00AM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ca33ce5fc6c0d10ebdfa8fb712edbaae4c08438.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 28.408,
+      "Longitude": -80.862,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:59AM EST by NWS Melbourne FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2cf5354c708670853fb695dccd00fe5dab247006.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 29.234,
+      "Longitude": -81.574,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Melbourne"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:35AM EST until January 2 at 1:00PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7ecfdc4a2fcf8bc019ae076f75747ed672a451e2.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.44285714285714,
+      "Longitude": -82.08571428571427,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:35AM EST until January 7 at 1:00AM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7da29f3ddd658423cf184213c9792b1823a6f340.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.69,
+      "Longitude": -83.0442857142857,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:34AM EST until January 3 at 1:00PM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4c88bf29193fb1c62900dda169dbbf914229ecbd.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 30.41714285714286,
+      "Longitude": -83.04428571428572,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville",
+        "Hamilton"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:33AM EST until January 2 at 1:00PM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5527f2b8ce51b2c6e4f57532d104dd0dd91e0989.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 40.90285714285714,
+      "Longitude": -74.27142857142857,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:33AM EST until January 2 at 7:00AM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5527f2b8ce51b2c6e4f57532d104dd0dd91e0989.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 40.902,
+      "Longitude": -74.17999999999999,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:33AM EST until January 3 at 1:00PM EST by NWS Mount Holly NJ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5527f2b8ce51b2c6e4f57532d104dd0dd91e0989.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 40.842,
+      "Longitude": -74.32000000000001,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:33AM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7052e5be5b29a801937fd0ad1fd63240e8de549.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 29.85857142857143,
+      "Longitude": -82.7057142857143,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 8:33AM EST until January 2 at 1:00AM EST by NWS Jacksonville FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7052e5be5b29a801937fd0ad1fd63240e8de549.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 29.91714285714286,
+      "Longitude": -82.56857142857143,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Watch issued January 1 at 5:08AM PST until January 4 at 4:00AM PST by NWS Medford OR",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b13130b004dfd70bbea306cdeb3b46bbfd48566.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "South",
+        "Central",
+        "North",
+        "Central",
+        "Southeast"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Heavy Freezing Spray Warning issued January 1 at 4:01AM AKST until January 2 at 5:00PM AKST by NWS Anchorage AK",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43330ece35d86f8658e62ad93b0c6b11cb8c9825.005.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "East"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued January 1 at 5:22AM MST until January 3 at 5:00AM MST by NWS Midland/Odessa TX",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f532d8840037d71a1a01a40c06b1075b07b6c919.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Eastern"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "High Wind Watch issued January 1 at 5:22AM MST until January 4 at 9:00AM MST by NWS Midland/Odessa TX",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f532d8840037d71a1a01a40c06b1075b07b6c919.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Delaware"
+      ],
+      "TriggerCity": [
+        "Guadalupe",
+        "Guadalupe",
+        "Guadalupe"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued January 1 at 3:57AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "South",
+        "North"
+      ],
+      "TriggerCity": [
+        "Las Vegas"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 6:36AM EST until January 5 at 1:00PM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd10fe1851a6978a85a5e32c98c144443da155f2.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 36.7825,
+      "Longitude": -77.13875,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 6:36AM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd10fe1851a6978a85a5e32c98c144443da155f2.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 37.42333333333334,
+      "Longitude": -76.98,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 6:36AM EST until January 1 at 8:06PM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd10fe1851a6978a85a5e32c98c144443da155f2.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 36.904,
+      "Longitude": -77.394,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 6:36AM EST until January 2 at 1:00PM EST by NWS Wakefield VA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd10fe1851a6978a85a5e32c98c144443da155f2.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 37.40714285714285,
+      "Longitude": -77.94857142857143,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 3:03AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5b2bafa630779fba2fdb03d565b5bb38211f7a38.001.2",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Eastern"
+      ],
+      "TriggerCity": [
+        "Las Vegas"
+      ]
+    },
+    {
+      "Headline": "High Wind Watch issued January 1 at 1:47AM MST until January 4 at 5:00AM MST by NWS Cheyenne WY",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d94ec0b66780b5f02a2a30fde02811d8bcd8c59b.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "North",
+        "South",
+        "South"
+      ],
+      "TriggerCity": []
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 3:22AM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 42.524,
+      "Longitude": -71.33,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 3:22AM EST until January 1 at 7:00PM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.003.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 42.40599999999999,
+      "Longitude": -71.502,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 3:22AM EST until January 2 at 7:00PM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 42.354,
+      "Longitude": -71.38600000000001,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 3:21AM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d3767654482b01b97f38262356f8efe9d05b483.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 41.412,
+      "Longitude": -71.702,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "Washington"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued January 1 at 3:21AM EST until January 1 at 11:00PM EST by NWS Boston/Norton MA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d3767654482b01b97f38262356f8efe9d05b483.004.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 41.756,
+      "Longitude": -71.494,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST",
+        "EST"
+      ],
+      "TriggerCity": [
+        "Boston"
+      ]
+    },
+    {
+      "Headline": "High Wind Warning issued January 1 at 12:47AM MST until January 2 at 12:00AM MST by NWS Tucson AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86c727f4194f066355dabf027eb155b694c576ba.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "Western"
+      ],
+      "TriggerCity": [
+        "Tucson"
+      ]
+    },
+    {
+      "Headline": "Flood Watch issued December 31 at 11:18PM PST until January 2 at 7:00AM PST by NWS Phoenix AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a2020c75032ea1c45d8ed9a85e2b86efcd54b73.003.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68203,97 +68791,8 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 31 at 8:51AM EST until December 31 at 5:03PM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14e6a610b37f5039fe0f0d4079e929436d96fae1.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 37.25571428571429,
-      "Longitude": -77.40714285714286,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:51AM EST until December 31 at 4:55PM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14e6a610b37f5039fe0f0d4079e929436d96fae1.005.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 36.73428571428571,
-      "Longitude": -77.85142857142856,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:51AM EST until January 1 at 8:04PM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14e6a610b37f5039fe0f0d4079e929436d96fae1.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 36.93,
-      "Longitude": -77.316,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:51AM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14e6a610b37f5039fe0f0d4079e929436d96fae1.006.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 36.77124999999999,
-      "Longitude": -77.13374999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:51AM EST until January 2 at 7:43AM EST by NWS Wakefield VA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14e6a610b37f5039fe0f0d4079e929436d96fae1.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 37.37571428571429,
-      "Longitude": -77.91142857142859,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Red Flag Warning issued December 31 at 3:46AM HST until December 31 at 6:00PM HST by NWS Honolulu HI",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e7e80867e375f38ea9feab5cbcc15c42b3388011.001.1",
+      "Headline": "Flood Watch issued December 31 at 11:18PM PST until January 2 at 4:00AM PST by NWS Phoenix AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a2020c75032ea1c45d8ed9a85e2b86efcd54b73.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68305,387 +68804,15 @@
       ],
       "TriggerADM1": [
         "West",
-        "Central",
-        "North",
-        "Central",
-        "South",
-        "South",
-        "Southeast"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:46AM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e22eb3dd6408c8569ca9335ec166c7433a019162.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 28.80399999999999,
-      "Longitude": -81.266,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 31 at 4:43AM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a693f1d1e493dabec32963438ff4a9492e4191d.031.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:39AM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.384942b565a4771fce648db39823618df9d7bff9.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 28.692,
-      "Longitude": -81.10600000000001,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:34AM EST until January 3 at 7:00AM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4c8955b8b2a7116e4c5d560b97e1da8d7303d171.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 28.406,
-      "Longitude": -80.88,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:31AM EST until January 4 at 3:00PM EST by NWS Newport/Morehead City NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb45be561b8a9227fe1fcc5a5c6bbd204ab781a7.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 35.2675,
-      "Longitude": -77.61875,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:31AM EST until January 4 at 9:00AM EST by NWS Newport/Morehead City NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb45be561b8a9227fe1fcc5a5c6bbd204ab781a7.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 35.50875,
-      "Longitude": -77.6775,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:31AM EST until January 2 at 5:00PM EST by NWS Newport/Morehead City NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb45be561b8a9227fe1fcc5a5c6bbd204ab781a7.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 35.61857142857143,
-      "Longitude": -77.34428571428573,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:25AM EST until January 3 at 4:00PM EST by NWS Wilmington NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7be2269a76b944011e260792aed8c671b654e81d.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 34.60285714285714,
-      "Longitude": -77.87571428571428,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:25AM EST until January 4 at 1:00PM EST by NWS Wilmington NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7be2269a76b944011e260792aed8c671b654e81d.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 34.61142857142858,
-      "Longitude": -79.06857142857142,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 8:25AM EST until January 4 at 5:00PM EST by NWS Wilmington NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7be2269a76b944011e260792aed8c671b654e81d.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 34.05714285714286,
-      "Longitude": -79.50285714285714,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Warning issued December 31 at 6:23AM MST until December 31 at 11:00AM MST by NWS Cheyenne WY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6b4fb55d1e6b1fcd369c6f10c7597b7a4eeef0.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Central",
-        "Southwest",
-        "South",
-        "South"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Freeze Watch issued December 31 at 7:58AM EST until January 1 at 9:00AM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5b219fee666da7b33c243cd1d9220b868f2154d6.002.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 4:06AM PST until January 2 at 10:00PM PST by NWS Elko NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88449e1635ff733ce583f7d548f5292363d2188f.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Northern",
-        "Southwest",
-        "South",
-        "Central"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 31 at 2:56AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a37abad787071d57d1045bc953e0dd60dc30cf9f.016.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
         "East"
       ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 3:40AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d1d942e08d37cc9669d81c915ea909d6aa3e506.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Central"
-      ],
       "TriggerCity": [
-        "Las Vegas"
+        "Phoenix"
       ]
     },
     {
-      "Headline": "Blizzard Warning issued December 31 at 3:40AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d1d942e08d37cc9669d81c915ea909d6aa3e506.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Eastern"
-      ],
-      "TriggerCity": [
-        "Las Vegas"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 6:36AM EST by NWS Newport/Morehead City NC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bffa8b2b2960243dd02e14050c4f22e442fb2bb7.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 35.37,
-      "Longitude": -77.4225,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Watch issued December 31 at 3:36AM PST until January 2 at 4:00AM PST by NWS Las Vegas NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.391a2103c7070ed4bed5ec08fb921d780746b9fe.005.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Western"
-      ],
-      "TriggerCity": [
-        "Las Vegas"
-      ]
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 31 at 2:51AM MST until December 31 at 11:00AM MST by NWS Great Falls MT",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b119f44e4da49329936d3fe2cc930482caabb8f8.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Southern"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 31 at 4:47AM EST until January 2 at 3:34PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e7a40f839a67bad17e2ca8266752ba16560ca6db.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.40571428571429,
-      "Longitude": -85.16428571428571,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "High Wind Watch issued December 31 at 12:00AM MST until January 1 at 11:00PM MST by NWS Phoenix AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9077b85c7f44dbb58fcd4b12bfc7450890c706b5.006.1",
+      "Headline": "High Wind Warning issued January 1 at 12:15AM MST until January 1 at 11:00PM MST by NWS Phoenix AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec3165c661ee41c71828a733d5b442496abdc051.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68706,8 +68833,8 @@
       ]
     },
     {
-      "Headline": "Storm Warning issued December 30 at 9:58PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7df9ed1fb001a489621389126c426c377b6be504.015.1",
+      "Headline": "Winter Storm Warning issued December 31 at 6:34PM PST until January 2 at 10:00PM PST by NWS Elko NV",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3d4bed1cc4339c6c31560959da5fdbaf4014424b.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -68718,323 +68845,16 @@
         "United States"
       ],
       "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 9:58PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7df9ed1fb001a489621389126c426c377b6be504.015.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Watch issued December 30 at 10:30PM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cf9f9040b6a6ae8d99b7ecfb8ff3ceedff344c15.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 42.524,
-      "Longitude": -71.33,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
+        "Northern",
+        "Southwest",
+        "South",
         "Central"
       ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:27PM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43a0fc39c0002193ad1783febe885cc0cb92045c.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.386,
-      "Longitude": -71.83399999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "Washington"
-      ],
-      "TriggerCity": [
-        "Boston",
-        "London"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:27PM EST until January 1 at 10:00AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43a0fc39c0002193ad1783febe885cc0cb92045c.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.5,
-      "Longitude": -71.70599999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Washington"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:27PM EST until January 2 at 5:00AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43a0fc39c0002193ad1783febe885cc0cb92045c.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.756,
-      "Longitude": -71.494,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:26PM EST until January 1 at 7:00AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34437e048eef95f40765da8191ed4fce3f7c4a96.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.49399999999999,
-      "Longitude": -72.52,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:26PM EST until January 1 at 5:00AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34437e048eef95f40765da8191ed4fce3f7c4a96.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 41.7,
-      "Longitude": -72.66,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:25PM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aaccc5400c6341f84910f4145db66b3b3b188af5.005.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 42.194,
-      "Longitude": -71.326,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:25PM EST until December 31 at 7:00PM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aaccc5400c6341f84910f4145db66b3b3b188af5.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 42.66,
-      "Longitude": -71.16799999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:25PM EST until January 1 at 7:00AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aaccc5400c6341f84910f4145db66b3b3b188af5.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 42.40599999999999,
-      "Longitude": -71.502,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 10:25PM EST until January 1 at 11:30AM EST by NWS Boston/Norton MA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aaccc5400c6341f84910f4145db66b3b3b188af5.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 42.636,
-      "Longitude": -71.586,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Boston"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 9:10PM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a8ded5265eb34cc529937cdd8ca5d54938b0ed.003.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.90428571428571,
-      "Longitude": -74.27285714285713,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 30 at 9:10PM EST until January 2 at 7:00PM EST by NWS Mount Holly NJ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a8ded5265eb34cc529937cdd8ca5d54938b0ed.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 40.914,
-      "Longitude": -74.17999999999999,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 9:05PM EST until January 1 at 7:00AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3ee236c7a6b189a1a3a882f9da90db338512a14.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.32285714285714,
-      "Longitude": -83.83,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 9:00PM EST until January 1 at 11:00PM EST by NWS Columbia SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bac3c5da2f8a7936d59cfc0441d1cc606bb476c5.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 33.81,
-      "Longitude": -80.878,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:55PM EST until January 3 at 4:00AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6af2e8170f4c42509cc78082e2c4e183c96ac70.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.54571428571429,
-      "Longitude": -85.93857142857142,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST",
-        "Washington"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:54PM EST until January 5 at 9:15AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.001.1",
+      "Headline": "Flood Warning issued December 31 at 9:19PM EST until January 5 at 12:15AM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 30.51714285714286,
@@ -69053,43 +68873,8 @@
       ]
     },
     {
-      "Headline": "Flood Warning issued December 30 at 8:54PM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 29.94,
-      "Longitude": -82.92666666666666,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:54PM EST until January 1 at 4:00AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.007.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.932,
-      "Longitude": -83.298,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:54PM EST until January 2 at 10:00AM EST by NWS Tallahassee FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.002.1",
+      "Headline": "Flood Warning issued December 31 at 9:19PM EST until January 2 at 5:48PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": 30.73714285714286,
@@ -69106,12 +68891,31 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 30 at 8:43PM EST by NWS Charleston SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4ea43f9ff70587bb5744e64154f0cdcd8489b32.002.1",
+      "Headline": "Flood Warning issued December 31 at 9:19PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.774b4179fe0eb51adb41d54ac6c221d7165284e4.007.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 33.34714285714286,
-      "Longitude": -79.72,
+      "Latitude": 30.36,
+      "Longitude": -83.18142857142857,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [
+        "EST"
+      ],
+      "TriggerCity": [
+        "Hamilton"
+      ]
+    },
+    {
+      "Headline": "Flood Warning issued December 31 at 9:17PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec9c841ef47e130fbd8874b67ccd116281811202.002.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 29.63,
+      "Longitude": -82.96428571428571,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -69123,12 +68927,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 30 at 8:43PM EST until January 4 at 7:00PM EST by NWS Charleston SC",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4ea43f9ff70587bb5744e64154f0cdcd8489b32.001.1",
+      "Headline": "Flood Warning issued December 31 at 8:56PM EST until January 2 at 11:17AM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ce7da1ba8946e798dfaf4aa382316e6862a9898.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 32.06,
-      "Longitude": -82.17166666666667,
+      "Latitude": 30.40571428571429,
+      "Longitude": -85.16428571428571,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -69141,12 +68945,12 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Flood Warning issued December 30 at 8:25PM EST until January 1 at 1:00AM EST by NWS Albany NY",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fb6bd0a60085c5c052e7deedb424fbef28131d0d.001.1",
+      "Headline": "Flood Warning issued December 31 at 8:56PM EST until January 3 at 4:00AM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ce7da1ba8946e798dfaf4aa382316e6862a9898.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 43.59,
-      "Longitude": -73.77000000000001,
+      "Latitude": 30.54571428571429,
+      "Longitude": -85.93857142857142,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -69154,256 +68958,14 @@
       ],
       "TriggerADM1": [
         "EST",
-        "EST"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:24PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7bb6a136a1bfd200aa2d81696e42885eaae50155.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 29.186,
-      "Longitude": -81.536,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:15PM EST by NWS Melbourne FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2390340172f4e5fb27f8407d303d839294cd7b8d.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 28.982,
-      "Longitude": -81.402,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Melbourne"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:01PM EST until January 1 at 10:00PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ca0fd5bd7d33374ae93388c5da1de6068fe4745.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 31.26285714285714,
-      "Longitude": -82.34142857142857,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
         "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 8:01PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ca0fd5bd7d33374ae93388c5da1de6068fe4745.002.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 31.228,
-      "Longitude": -81.864,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 7:53PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e670d17d70ad486dff7905f46ce49866af48c44.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 29.92000000000001,
-      "Longitude": -82.79571428571428,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 7:53PM EST until January 2 at 7:00AM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e670d17d70ad486dff7905f46ce49866af48c44.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 29.90857142857143,
-      "Longitude": -82.57142857142857,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 7:52PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e6978ae007259d9e696feccf4045221fa087af2.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.69428571428572,
-      "Longitude": -83.04285714285713,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Flood Warning issued December 30 at 7:52PM EST until January 2 at 1:00PM EST by NWS Jacksonville FL",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0962f6d456d665e7a7c15079abb2122731fe3297.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 30.44714285714286,
-      "Longitude": -82.10571428571428,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "EST",
-        "EST"
-      ],
-      "TriggerCity": [
-        "Jacksonville"
-      ]
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 3:15PM AKST until January 1 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.033.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Bay"
+        "Washington"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Storm Warning issued December 30 at 3:09PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e840ffacc7219a061d68aef06e458a50f33232f.015.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 3:09PM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e840ffacc7219a061d68aef06e458a50f33232f.015.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Warning issued December 30 at 2:44PM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd6e73cd4833487e5e174808490e7863596e48d8.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Eastern",
-        "Eastern"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Winter Storm Watch issued December 30 at 11:35AM MST until January 3 at 12:00AM MST by NWS Flagstaff AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd06f055e5d66635fdf00dd22cb9ebe51d038df1.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Plateau"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Flood Watch issued December 30 at 10:02AM MST until January 2 at 5:00PM MST by NWS Flagstaff AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.068fecd226cd3f9046830cb5c87670cca2453718.001.1",
+      "Headline": "Flood Watch issued December 31 at 1:39PM MST until January 2 at 5:00PM MST by NWS Flagstaff AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f43569eda52622b36b04caa134caf9a729edcd73.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -69419,8 +68981,8 @@
       "TriggerCity": []
     },
     {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 6:35AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bd0a0607a18b31ab0f6b38960fa0328106794c8.015.2",
+      "Headline": "Winter Storm Warning issued December 31 at 11:56AM MST until January 3 at 12:00AM MST by NWS Flagstaff AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6df0cee6dca4b6209de2ab6e858fc6af44f0dab7.002.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -69431,202 +68993,26 @@
         "United States"
       ],
       "TriggerADM1": [
-        "West",
-        "Bay"
+        "Western",
+        "Eastern"
       ],
       "TriggerCity": []
     },
     {
-      "Headline": "Storm Warning issued December 30 at 6:35AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bd0a0607a18b31ab0f6b38960fa0328106794c8.015.1",
+      "Headline": "Flood Warning issued December 31 at 9:55AM EST until January 5 at 1:00PM EST by NWS Tallahassee FL",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fcfaae062e0409d698bd952a4861b43bfec0a100.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
+      "Latitude": 30.32285714285714,
+      "Longitude": -83.83,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
         "United States"
       ],
       "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 4:47AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ff66c205aa83cbca2f14a4daf9086bf9e19b74bd.015.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 30 at 4:47AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ff66c205aa83cbca2f14a4daf9086bf9e19b74bd.015.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 4:00AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.033.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 4:00AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.035.4",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Delta"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 30 at 3:12AM AKST until December 31 at 5:00PM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86be5cc87eac8ca772e9a72f3d2fd7ead297bcd1.015.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 30 at 3:12AM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86be5cc87eac8ca772e9a72f3d2fd7ead297bcd1.015.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 29 at 2:27PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2df66cceed70cb4d5a24f4713bfcd871d59275f8.032.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 29 at 2:26PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8bafd05618c3e1b78b31f716f78c64aaef4885e.004.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "South"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Heavy Freezing Spray Warning issued December 29 at 2:16PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59697629f4d8aa29751e83ba89076260d708d4a5.015.2",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
-      ],
-      "TriggerCity": []
-    },
-    {
-      "Headline": "Storm Warning issued December 29 at 2:16PM AKST until December 31 at 5:00AM AKST by NWS Anchorage AK",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59697629f4d8aa29751e83ba89076260d708d4a5.015.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": null,
-      "Longitude": null,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [
-        "West",
-        "Bay"
+        "EST",
+        "EST"
       ],
       "TriggerCity": []
     },
@@ -113583,12 +112969,45 @@
   ],
   "4": [
     {
-      "Headline": "Flash Flood Warning issued December 31 at 5:24AM PST until December 31 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9dabde215fe00cd131b84e31109d4bdf11dc2727.001.1",
+      "Headline": "NBC News\u2019 Steve Patterson in Los Angeles on the once-in-a-decade storm",
+      "URL": "https://www.today.com/video/rose-parade-set-for-saturday-after-storms-force-postponement-276170821659",
+      "Category": "Status Quo",
+      "ImageURL": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2027_01/Rose_Parade_Set_for_Saturday_After_Storms_Force_Postponement-2oqr4k.jpg",
+      "Latitude": null,
+      "Longitude": null,
+      "EventSource": null,
+      "TriggerRegion": [],
+      "TriggerCountry": [],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Severe Thunderstorm Warning issued January 1 at 6:29AM PST until January 1 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc8a7df64830a654b4c5f3e945179a4cfc3e1add.001.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
-      "Latitude": 34.21923076923077,
-      "Longitude": -118.9846153846154,
+      "Latitude": 34.23142857142857,
+      "Longitude": -118.0857142857143,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles",
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Flash Flood Warning issued January 1 at 6:14AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6adeba1f44e33504e63a617e1e75548616d8078.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.25111111111112,
+      "Longitude": -119.0733333333333,
       "EventSource": "NWS Alert",
       "TriggerRegion": [],
       "TriggerCountry": [
@@ -113600,8 +113019,62 @@
       ]
     },
     {
-      "Headline": "Winter Storm Watch issued December 31 at 3:26AM MST until January 3 at 5:00AM MST by NWS Tucson AZ",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a386f8eafe9542b4c58c21a28d45579da1cf844.002.1",
+      "Headline": "Flash Flood Warning issued January 1 at 6:10AM PST until January 1 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.45d0aff4f5a9927e9cbf5a7a7310973e75958d46.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.928,
+      "Longitude": -118.3313333333333,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles",
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Severe Thunderstorm Warning issued January 1 at 6:06AM PST until January 1 at 7:30AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.703fd9d081e7c90f5c22f9dc7607237911d374f1.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 34.26133333333334,
+      "Longitude": -119.2446666666667,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles",
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Severe Thunderstorm Warning issued January 1 at 5:59AM PST until January 1 at 7:15AM PST by NWS Los Angeles/Oxnard CA",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ac4a41c84385a26dce277749f32716bb0a5a82e.001.1",
+      "Category": "Natural Disaster",
+      "ImageURL": null,
+      "Latitude": 33.87933333333334,
+      "Longitude": -118.422,
+      "EventSource": "NWS Alert",
+      "TriggerRegion": [],
+      "TriggerCountry": [
+        "United States"
+      ],
+      "TriggerADM1": [],
+      "TriggerCity": [
+        "Los Angeles",
+        "Los Angeles"
+      ]
+    },
+    {
+      "Headline": "Winter Storm Warning issued January 1 at 2:21AM MST until January 3 at 5:00AM MST by NWS Tucson AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.814fd28833755f4586648528ea6300b4ef02f6df.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -113617,25 +113090,8 @@
       ]
     },
     {
-      "Headline": "Flash Flood Warning issued December 31 at 1:56AM PST until December 31 at 6:30AM PST by NWS Los Angeles/Oxnard CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e352c1d69c5ef476ee2388235247a289239c5fb.001.1",
-      "Category": "Natural Disaster",
-      "ImageURL": null,
-      "Latitude": 34.42833333333333,
-      "Longitude": -118.9716666666667,
-      "EventSource": "NWS Alert",
-      "TriggerRegion": [],
-      "TriggerCountry": [
-        "United States"
-      ],
-      "TriggerADM1": [],
-      "TriggerCity": [
-        "Los Angeles"
-      ]
-    },
-    {
-      "Headline": "High Wind Warning issued December 31 at 1:56AM PST until December 31 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.001.1",
+      "Headline": "High Wind Warning issued January 1 at 12:47AM MST until January 2 at 2:00AM MST by NWS Tucson AZ",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86c727f4194f066355dabf027eb155b694c576ba.002.1",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -113647,12 +113103,12 @@
       ],
       "TriggerADM1": [],
       "TriggerCity": [
-        "Los Angeles"
+        "Tucson"
       ]
     },
     {
-      "Headline": "Winter Storm Watch issued December 30 at 11:19PM MST until January 3 at 8:00AM MST by NWS Albuquerque NM",
-      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bbb5dbb6becc24ce97f0f3959a788acf49f6bcad.001.1",
+      "Headline": "Winter Storm Warning issued December 31 at 11:35PM MST until January 3 at 8:00AM MST by NWS Albuquerque NM",
+      "URL": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a68073331edba7d5f56d8d215d543bca3fa31034.001.2",
       "Category": "Natural Disaster",
       "ImageURL": null,
       "Latitude": null,
@@ -113675,15 +113131,13 @@
       "EU",
       "Eu",
       "SCO",
-      "Sco",
-      "sco"
+      "Sco"
     ],
     "TriggerCountry": [
       "Albania",
       "American",
       "Angola",
       "Argentina",
-      "Armenia",
       "Australia",
       "Bangladesh",
       "Benin",
@@ -113696,6 +113150,7 @@
       "Cambodia",
       "Cameroon",
       "Canada",
+      "Canadian",
       "Central African Republic",
       "Chad",
       "Chile",
@@ -113703,12 +113158,14 @@
       "Colombia",
       "Congo",
       "Cuba",
+      "Cuban",
       "Czech",
       "Dutch",
       "Ecuador",
       "Egypt",
       "Emirati",
       "Ethiopia",
+      "Ethiopian",
       "France",
       "Gabon",
       "Georgia",
@@ -113719,10 +113176,9 @@
       "Guinea",
       "Iceland",
       "India",
-      "Indian",
       "Indonesia",
-      "Iran",
-      "Israel",
+      "Iraqi",
+      "Israeli",
       "Italy",
       "Japan",
       "Kazakhstan",
@@ -113743,6 +113199,7 @@
       "Nicaragua",
       "Niger",
       "North Macedonia",
+      "Pakistan",
       "Papua New Guinea",
       "Paraguay",
       "Peru",
@@ -113751,26 +113208,28 @@
       "ROC",
       "Roc",
       "Russia",
-      "Russian",
       "SA",
       "Sa",
       "Senegal",
       "Serbia",
       "South Africa",
       "Sudan",
+      "Sudanese",
       "Swiss",
+      "Taiwan",
       "Tanzania",
       "Thailand",
       "Tonga",
       "Turkey",
-      "U.S.",
+      "UK",
       "US",
       "Ukraine",
       "United States",
       "Vanuatu",
       "Venezuela",
       "Zambia",
-      "Zimbabwe"
+      "Zimbabwe",
+      "us"
     ],
     "TriggerADM1": [
       "ALABAMA",
@@ -113794,9 +113253,9 @@
       "East",
       "Eastern",
       "Florida",
+      "Gaza",
       "Georgia",
       "Guatemala",
-      "Havana",
       "Hawaii",
       "Idaho",
       "Illinois",
@@ -113807,7 +113266,6 @@
       "La Paz",
       "Lac",
       "Lakes",
-      "Lakshadweep",
       "Leon",
       "Louisiana",
       "Mary",
@@ -113821,6 +113279,7 @@
       "Missouri",
       "Mono",
       "Montana",
+      "Moscow",
       "NORTH",
       "Nebraska",
       "Nevada",
@@ -113873,11 +113332,11 @@
       "Western",
       "Wisconsin",
       "Wyoming",
-      "Yerevan",
       "Yukon"
     ],
     "TriggerCity": [
       "AUSTIN",
+      "Accra",
       "Albuquerque",
       "Athens",
       "Austin",
@@ -113887,33 +113346,30 @@
       "El Paso",
       "FRESNO",
       "Fresno",
+      "Guadalupe",
       "Hamilton",
-      "Havana",
       "Houston",
       "Jacksonville",
       "La Paz",
       "Las Vegas",
       "Leeds",
-      "London",
       "Los Angeles",
       "Lyon",
       "Melbourne",
       "Mesa",
+      "Moscow",
       "Phoenix",
-      "Rio de Janeiro",
       "SAN FRANCISCO",
       "Sacramento",
-      "Salem",
       "San Antonio",
       "San Diego",
       "San Francisco",
-      "San Jose",
-      "Shaoguan",
+      "Shymkent",
+      "Sydney",
       "Tucson",
       "VAN",
       "Valencia",
-      "Van",
-      "Yerevan"
+      "Van"
     ]
   },
   "allLocations": {

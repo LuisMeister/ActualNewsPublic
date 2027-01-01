@@ -1,0 +1,735 @@
+{
+ "schema_version": 1,
+ "edition": "2027-01-01",
+ "generated_at": "2027-01-01T15:10:56Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 78,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "uk_legislation",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Acts of the UK, Scottish, Welsh and Northern Ireland legislatures (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "admin1": [
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.legislation.gov.uk/ukpga/data.feed?sort=published"
+  },
+  {
+   "key": "uk_si",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments about one council: flying restrictions, electoral changes, development consents (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.legislation.gov.uk/uksi/data.feed?sort=published&results-count=100&page=1"
+  },
+  {
+   "key": "uk_si_national",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "UK statutory instruments for the whole UK or some of its nations, as their own extent provision states (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "admin1": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "local": false,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.legislation.gov.uk/uksi/data.feed?sort=published&results-count=100&page=1"
+  },
+  {
+   "key": "uk_wsi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Welsh statutory instruments made by the Welsh Government, shown to Wales or to the council they name (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "admin1": [
+    "Wales"
+   ],
+   "local": false,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.legislation.gov.uk/wsi/data.feed?sort=published&results-count=100&page=1"
+  },
+  {
+   "key": "uk_ssi",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Scottish statutory instruments made by the Scottish Government and courts, shown to Scotland or to the council they name (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "admin1": [
+    "Scotland"
+   ],
+   "local": false,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.legislation.gov.uk/ssi/data.feed?sort=published&results-count=100&page=1"
+  },
+  {
+   "key": "uk_nisr",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Northern Ireland statutory rules made by the Northern Ireland departments, shown to Northern Ireland (legislation.gov.uk)",
+   "ok": false,
+   "count": 0,
+   "national": true,
+   "admin1": [
+    "Northern Ireland"
+   ],
+   "local": false,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.legislation.gov.uk/nisr/data.feed?sort=published&results-count=100&page=1"
+  },
+  {
+   "key": "uk_tpo",
+   "trace": "recorded",
+   "covers": [
+    "gb"
+   ],
+   "description": "Tree preservation orders made by English councils, from each council's register (planning.data.gov.uk)",
+   "ok": true,
+   "count": 35,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "E06000006",
+    "E06000021",
+    "E06000027",
+    "E06000031",
+    "E06000057",
+    "E07000008",
+    "E07000009",
+    "E07000011",
+    "E07000012",
+    "E07000069",
+    "E07000078",
+    "E07000079",
+    "E07000091",
+    "E07000107",
+    "E07000111",
+    "E07000125",
+    "E07000147",
+    "E07000196",
+    "E08000007",
+    "E08000015",
+    "E08000022",
+    "E08000026",
+    "E08000035",
+    "E09000004"
+   ]
+  },
+  {
+   "key": "federal_register",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US presidential documents and significant final rules (Federal Register)",
+   "ok": true,
+   "count": 33,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "fed_fomc",
+   "trace": "recorded",
+   "covers": [
+    "us"
+   ],
+   "description": "US monetary policy decisions of the Federal Open Market Committee (Federal Reserve)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal laws as promulgated in the Federal Law Gazette (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 38,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bgbl_ordinances",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "German federal ordinances as promulgated in the Federal Law Gazette, except flight procedures for a single airport (Bundesgesetzblatt, recht.bund.de)",
+   "ok": true,
+   "count": 32,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "pegelonline",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "River levels at federal waterway gauges rising above the operator's high-water marks MHW and HSW (WSV, PEGELONLINE)",
+   "ok": true,
+   "count": 2,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "frankfurt_parlis",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Decisions of the city council of Frankfurt am Main and its committees (Beschlussausfertigungen, PARLIS)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "frankfurt_roadworks",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Road closures for roadworks in Frankfurt am Main (Straßenverkehrsamt, roadworks register)",
+   "ok": true,
+   "count": 1,
+   "national": true,
+   "admin1": [],
+   "local": true,
+   "local_codes": [
+    "06412"
+   ]
+  },
+  {
+   "key": "ecb",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pt",
+    "sk",
+    "si",
+    "es"
+   ],
+   "description": "Euro area interest rate decisions of the ECB Governing Council (European Central Bank)",
+   "ok": true,
+   "count": 1,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "hessen_gvbl",
+   "trace": "recorded",
+   "covers": [
+    "de"
+   ],
+   "description": "Laws and ordinances of the Land Hessen as promulgated in its official gazette (GVBl. für das Land Hessen, verkuendung.hessen.de)",
+   "ok": true,
+   "count": 37,
+   "national": true,
+   "admin1": [
+    "Hessen"
+   ],
+   "local": false
+  },
+  {
+   "key": "eu_oj",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU legislative acts as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 20,
+   "national": false,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "eu_sanctions",
+   "trace": "recorded",
+   "covers": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ],
+   "description": "EU sanctions (restrictive measures) as published in the Official Journal of the EU (Publications Office)",
+   "ok": true,
+   "count": 34,
+   "national": false,
+   "admin1": [],
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u9qy",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 257 km WNW of Houma, Tonga",
+   "occurred_at": "2027-01-01T08:21:52Z",
+   "updated_at": "2027-01-01T08:37:45Z",
+   "place": {
+    "description": "257 km WNW of Houma, Tonga",
+    "latitude": -20.3165,
+    "longitude": -177.6007,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+    "record_id": "us7000u9qy"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 483.2
+   }
+  },
+  {
+   "id": "usgs:us7000u9qv",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 297 km ESE of Katobu, Indonesia",
+   "occurred_at": "2027-01-01T07:57:01Z",
+   "updated_at": "2027-01-01T08:46:52Z",
+   "place": {
+    "description": "297 km ESE of Katobu, Indonesia",
+    "latitude": -5.5896,
+    "longitude": 125.3039,
+    "scope": "country",
+    "country_code": "id",
+    "country": "Indonesia",
+    "countries": [
+     {
+      "code": "id",
+      "name": "Indonesia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+    "record_id": "us7000u9qv"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 9.7
+   }
+  },
+  {
+   "id": "usgs:us7000u9qi",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.0 earthquake, southeast of the Loyalty Islands",
+   "occurred_at": "2027-01-01T06:54:15Z",
+   "updated_at": "2027-01-01T07:10:47Z",
+   "place": {
+    "description": "southeast of the Loyalty Islands",
+    "latitude": -22.9587,
+    "longitude": 172.7618,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
+    "record_id": "us7000u9qi"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.0,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9qg",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, Macquarie Island region",
+   "occurred_at": "2027-01-01T06:44:49Z",
+   "updated_at": "2027-01-01T07:00:36Z",
+   "place": {
+    "description": "Macquarie Island region",
+    "latitude": -57.3748,
+    "longitude": 157.412,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
+    "record_id": "us7000u9qg"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "pegelonline:32807065-b887-49f0-935a-80033e5f3cb0:HSW:2027-01-01T03:30:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Lahn at Leun Neu rose above its highest navigable water level; shipping must stop (HSW 360 cm): 361 cm",
+   "occurred_at": "2027-01-01T03:30:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Leun Neu (Lahn), Lahn-Dill-Kreis",
+    "local": "Lahn-Dill-Kreis",
+    "local_code": "06532",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.54512,
+    "longitude": 8.35523
+   },
+   "institution": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)",
+   "source": {
+    "operator": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)",
+    "name": "PEGELONLINE",
+    "url": "https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr=25800200",
+    "record_id": "25800200/W/2027-01-01T03:30:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Leun Neu",
+    "water": "Lahn",
+    "reading_cm": 361.0,
+    "mark": "HSW",
+    "mark_name": "highest navigable water level",
+    "mark_cm": 360.0
+   }
+  },
+  {
+   "id": "usgs:us7000u9p8",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.8 earthquake, 92 km SSE of Lakatoro, Vanuatu",
+   "occurred_at": "2026-12-31T22:47:42Z",
+   "updated_at": "2026-12-31T23:15:29Z",
+   "place": {
+    "description": "92 km SSE of Lakatoro, Vanuatu",
+    "latitude": -16.8127,
+    "longitude": 167.8677,
+    "scope": "country",
+    "country_code": "vu",
+    "country": "Vanuatu",
+    "countries": [
+     {
+      "code": "vu",
+      "name": "Vanuatu"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
+    "record_id": "us7000u9p8"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.8,
+    "magnitude_type": "mb",
+    "depth_km": 72.8
+   }
+  },
+  {
+   "id": "pegelonline:6629a4ca-4e2e-40b8-a66c-964d906c6911:MHW:2026-12-31T11:45:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Finowkanal at Ruhlsdorf Op rose above its mean high water mark (MHW 288 cm): 289 cm",
+   "occurred_at": "2026-12-31T11:45:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Ruhlsdorf Op (Finowkanal), Barnim",
+    "local": "Barnim",
+    "local_code": "12060",
+    "admin1": "Brandenburg",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 52.839183,
+    "longitude": 13.566246
+   },
+   "institution": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)",
+   "source": {
+    "operator": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)",
+    "name": "PEGELONLINE",
+    "url": "https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr=693010",
+    "record_id": "693010/W/2026-12-31T11:45:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Ruhlsdorf Op",
+    "water": "Finowkanal",
+    "reading_cm": 289.0,
+    "mark": "MHW",
+    "mark_name": "mean high water",
+    "mark_cm": 288.0
+   }
+  },
+  {
+   "id": "recht.bund.de:bgbl-1/2026/439",
+   "trace": "recorded",
+   "status": "completed",
+   "kind": "law",
+   "title": "Federal law promulgated: Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+   "occurred_at": "2026-12-31",
+   "published_at": "2026-12-31",
+   "place": {
+    "scope": "country",
+    "description": "Germany",
+    "country": "Germany",
+    "country_code": "de",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ]
+   },
+   "institution": "Bundestag and Bundesrat (signed by the Federal President)",
+   "source": {
+    "operator": "recht.bund.de (Federal Ministry of Justice)",
+    "name": "Bundesgesetzblatt Teil I",
+    "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/439",
+    "record_id": "bgbl-1/2026/439"
+   },
+   "confidence": 99,
+   "confidence_reason": "the law as promulgated in the official Federal Law Gazette",
+   "details": {
+    "record_type": "Federal law (Gesetz)",
+    "citation": "BGBl. 2026 I Nr. 439 vom 31.12.2026",
+    "short_title": null,
+    "abbreviation": null,
+    "lead_ministry": "Bundesministerium für Wirtschaft und Energie",
+    "subject": "Bergbau; Elektrizität und Gas; Kartellrecht",
+    "title_language": "de",
+    "date_label": "Promulgated"
+   }
+  },
+  {
+   "id": "usgs:us7000u9rj",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.7 earthquake, 178 km SE of Gizo, Solomon Islands",
+   "occurred_at": "2026-12-30T16:48:36Z",
+   "updated_at": "2027-01-01T12:20:19Z",
+   "place": {
+    "description": "178 km SE of Gizo, Solomon Islands",
+    "latitude": -9.0399,
+    "longitude": 158.1595,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rj",
+    "record_id": "us7000u9rj"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.7,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9rh",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, West Chile Rise",
+   "occurred_at": "2026-12-30T09:09:54Z",
+   "updated_at": "2027-01-01T11:55:25Z",
+   "place": {
+    "description": "West Chile Rise",
+    "latitude": -40.7435,
+    "longitude": -85.728,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rh",
+    "record_id": "us7000u9rh"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  }
+ ]
+}
