@@ -1,0 +1,1284 @@
+{
+ "schema_version": 1,
+ "edition": "2027-01-02",
+ "generated_at": "2027-01-02T13:37:15Z",
+ "sources": [
+  {
+   "key": "usgs",
+   "trace": "measured",
+   "covers": [
+    "*"
+   ],
+   "description": "Earthquakes M4.5+ and significant quakes, worldwide (USGS)",
+   "ok": true,
+   "count": 83,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "pegelonline",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "River levels at federal waterway gauges rising above the operator's high-water marks MHW and HSW (WSV, PEGELONLINE)",
+   "ok": true,
+   "count": 2,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "hlnug",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "River levels at Hessen's gauges rising above the Land's flood warning levels (Meldestufen 1-3) (HLNUG)",
+   "ok": true,
+   "count": 9,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "uba_air",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "Air pollution at German stations rising above the EU limit, information and alert values: ozone, NO2, SO2 hourly, PM10 daily (UBA air data, Länder networks)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "bfs_uv",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "UV index at German stations reaching BfS's categories very high (8) and extreme (11), measured daily maximum (BfS UV network)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "effis",
+   "trace": "measured",
+   "covers": [
+    "ad",
+    "al",
+    "am",
+    "at",
+    "az",
+    "ba",
+    "be",
+    "bg",
+    "by",
+    "ch",
+    "cy",
+    "cz",
+    "de",
+    "dk",
+    "ee",
+    "es",
+    "fi",
+    "fr",
+    "gb",
+    "ge",
+    "gr",
+    "hr",
+    "hu",
+    "ie",
+    "is",
+    "it",
+    "li",
+    "lt",
+    "lu",
+    "lv",
+    "mc",
+    "md",
+    "me",
+    "mk",
+    "mt",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "ro",
+    "rs",
+    "ru",
+    "se",
+    "si",
+    "sk",
+    "sm",
+    "tr",
+    "ua",
+    "xk"
+   ],
+   "description": "Burnt areas of 30 ha or more mapped by satellite in Europe; in Germany at their Kreis (EFFIS, European Commission JRC)",
+   "ok": true,
+   "count": 0,
+   "national": true,
+   "admin1": [],
+   "local": false
+  },
+  {
+   "key": "dwd_storms",
+   "trace": "measured",
+   "covers": [
+    "de"
+   ],
+   "description": "Severe weather measured at DWD stations: gusts, heavy and lasting rain at or above DWD's own severe-weather criteria (Deutscher Wetterdienst, open data)",
+   "ok": true,
+   "count": 7,
+   "national": true,
+   "admin1": [],
+   "local": false
+  }
+ ],
+ "facts": [
+  {
+   "id": "usgs:us7000u9v6",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 13 km W of Pataypampa, Peru",
+   "occurred_at": "2027-01-02T08:59:41Z",
+   "updated_at": "2027-01-02T09:30:24Z",
+   "place": {
+    "description": "13 km W of Pataypampa, Peru",
+    "latitude": -14.1954,
+    "longitude": -72.7933,
+    "scope": "country",
+    "country_code": "pe",
+    "country": "Peru",
+    "countries": [
+     {
+      "code": "pe",
+      "name": "Peru"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v6",
+    "record_id": "us7000u9v6"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 94.1
+   }
+  },
+  {
+   "id": "usgs:us7000u9v9",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2027-01-02T08:50:52Z",
+   "updated_at": "2027-01-02T09:29:49Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.1721,
+    "longitude": 58.4873,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v9",
+    "record_id": "us7000u9v9"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9v2",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2027-01-02T08:48:07Z",
+   "updated_at": "2027-01-02T09:06:42Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.1345,
+    "longitude": 58.4647,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v2",
+    "record_id": "us7000u9v2"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "dwd:10552:rain24h:2027-01-02",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "severe weather",
+   "title": "Rain of 50 l/m² in 24 hours measured at Schmuecke (DWD severe-weather criterion: ergiebiger Dauerregen, from 50 l/m²)",
+   "occurred_at": "2027-01-02T06:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "DWD station Schmuecke, Suhl",
+    "local": "Suhl",
+    "local_code": "16054",
+    "admin1": "Thüringen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.65,
+    "longitude": 10.7667
+   },
+   "institution": "Deutscher Wetterdienst (DWD)",
+   "source": {
+    "operator": "Deutscher Wetterdienst (DWD)",
+    "name": "Stationsbeobachtungen (POI), open data",
+    "url": "https://opendata.dwd.de/weather/weather_reports/poi/10552-BEOB.csv",
+    "record_id": "10552/Niederschlag (letzte 24 Stunden)/2027-01-02T06:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw hourly station reading, not yet checked by DWD",
+   "details": {
+    "date_label": "Measured",
+    "criteria": "https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnkriterien.html",
+    "value": 50.0,
+    "threshold": 50
+   }
+  },
+  {
+   "id": "dwd:10557:rain24h:2027-01-02",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "severe weather",
+   "title": "Rain of 53.5 l/m² in 24 hours measured at Neuhaus A.R. (DWD severe-weather criterion: ergiebiger Dauerregen, from 50 l/m²)",
+   "occurred_at": "2027-01-02T06:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "DWD station Neuhaus A.R., Sonneberg",
+    "local": "Sonneberg",
+    "local_code": "16072",
+    "admin1": "Thüringen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.5,
+    "longitude": 11.1333
+   },
+   "institution": "Deutscher Wetterdienst (DWD)",
+   "source": {
+    "operator": "Deutscher Wetterdienst (DWD)",
+    "name": "Stationsbeobachtungen (POI), open data",
+    "url": "https://opendata.dwd.de/weather/weather_reports/poi/10557-BEOB.csv",
+    "record_id": "10557/Niederschlag (letzte 24 Stunden)/2027-01-02T06:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw hourly station reading, not yet checked by DWD",
+   "details": {
+    "date_label": "Measured",
+    "criteria": "https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnkriterien.html",
+    "value": 53.5,
+    "threshold": 50
+   }
+  },
+  {
+   "id": "usgs:us7000u9ue",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.6 earthquake, 203 km S of Burica, Panama",
+   "occurred_at": "2027-01-02T05:03:53Z",
+   "updated_at": "2027-01-02T07:23:32Z",
+   "place": {
+    "description": "203 km S of Burica, Panama",
+    "latitude": 6.1973,
+    "longitude": -82.7056,
+    "scope": "country",
+    "country_code": "pa",
+    "country": "Panama",
+    "countries": [
+     {
+      "code": "pa",
+      "name": "Panama"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue",
+    "record_id": "us7000u9ue"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.6,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "pegelonline:64f735fd-88b6-42ea-9cdd-dc18d3806c34:HSW:2027-01-02T04:45:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Lahn at Kalkofen Neu rose above its highest navigable water level; shipping must stop (HSW 360 cm): 363 cm",
+   "occurred_at": "2027-01-02T04:45:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Kalkofen Neu (Lahn), Rhein-Lahn-Kreis",
+    "local": "Rhein-Lahn-Kreis",
+    "local_code": "07141",
+    "admin1": "Rheinland-Pfalz",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.317832,
+    "longitude": 7.889816
+   },
+   "institution": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)",
+   "source": {
+    "operator": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)",
+    "name": "PEGELONLINE",
+    "url": "https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr=25800600",
+    "record_id": "25800600/W/2027-01-02T04:45:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Kalkofen Neu",
+    "water": "Lahn",
+    "reading_cm": 363.0,
+    "mark": "HSW",
+    "mark_name": "highest navigable water level",
+    "mark_cm": 360.0
+   }
+  },
+  {
+   "id": "usgs:us7000u9uc",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.1 earthquake, Southwest Indian Ridge",
+   "occurred_at": "2027-01-02T04:35:58Z",
+   "updated_at": "2027-01-02T04:53:48Z",
+   "place": {
+    "description": "Southwest Indian Ridge",
+    "latitude": -31.2736,
+    "longitude": 58.4697,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+    "record_id": "us7000u9uc"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.1,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "hlnug:42350057:MS1:2027-01-02T04:00:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Fulda at Kämmerzell rose above flood warning level 1 (Meldestufe 1, 270 cm): 271 cm",
+   "occurred_at": "2027-01-02T04:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Kämmerzell (Fulda), Fulda",
+    "local": "Fulda",
+    "local_code": "06631",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.597952,
+    "longitude": 9.636739
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "42350057/W/2027-01-02T04:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Kämmerzell",
+    "water": "Fulda",
+    "reading_cm": 271,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 270
+   }
+  },
+  {
+   "id": "hlnug:42260250:MS1:2027-01-02T02:30:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Döllbach at Rothemann rose above flood warning level 1 (Meldestufe 1, 190 cm): 191 cm",
+   "occurred_at": "2027-01-02T02:30:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Rothemann (Döllbach), Fulda",
+    "local": "Fulda",
+    "local_code": "06631",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.465739,
+    "longitude": 9.703876
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "42260250/W/2027-01-02T02:30:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Rothemann",
+    "water": "Döllbach",
+    "reading_cm": 191,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 190
+   }
+  },
+  {
+   "id": "dwd:10836:gust:2027-01-02",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "severe weather",
+   "title": "Wind gust of 121 km/h measured at Stoetten (DWD severe-weather criterion: Orkanböen, from 120 km/h)",
+   "occurred_at": "2027-01-02T01:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "DWD station Stoetten, Göppingen",
+    "local": "Göppingen",
+    "local_code": "08117",
+    "admin1": "Baden-Württemberg",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 48.6667,
+    "longitude": 9.8667
+   },
+   "institution": "Deutscher Wetterdienst (DWD)",
+   "source": {
+    "operator": "Deutscher Wetterdienst (DWD)",
+    "name": "Stationsbeobachtungen (POI), open data",
+    "url": "https://opendata.dwd.de/weather/weather_reports/poi/10836-BEOB.csv",
+    "record_id": "10836/Windboen (letzte Stunde)/2027-01-02T01:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw hourly station reading, not yet checked by DWD",
+   "details": {
+    "date_label": "Measured",
+    "criteria": "https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnkriterien.html",
+    "value": 121.0,
+    "threshold": 105
+   }
+  },
+  {
+   "id": "hlnug:24781909:MS1:2027-01-02T00:30:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Salz at Bad Soden rose above flood warning level 1 (Meldestufe 1, 110 cm): 112 cm",
+   "occurred_at": "2027-01-02T00:30:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Bad Soden (Salz), Main-Kinzig-Kreis",
+    "local": "Main-Kinzig-Kreis",
+    "local_code": "06435",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.289564,
+    "longitude": 9.365616
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "24781909/W/2027-01-02T00:30:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Bad Soden",
+    "water": "Salz",
+    "reading_cm": 112,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 110
+   }
+  },
+  {
+   "id": "hlnug:24784055:MS1:2027-01-02T00:30:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Gründau at Hain-Gründau1 rose above flood warning level 1 (Meldestufe 1, 80 cm): 81 cm",
+   "occurred_at": "2027-01-02T00:30:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Hain-Gründau1 (Gründau), Main-Kinzig-Kreis",
+    "local": "Main-Kinzig-Kreis",
+    "local_code": "06435",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.235407,
+    "longitude": 9.130286
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "24784055/W/2027-01-02T00:30:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Hain-Gründau1",
+    "water": "Gründau",
+    "reading_cm": 81,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 80
+   }
+  },
+  {
+   "id": "hlnug:42250256:MS1:2027-01-02T00:30:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Fliede at Kerzell rose above flood warning level 1 (Meldestufe 1, 240 cm): 241 cm",
+   "occurred_at": "2027-01-02T00:30:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Kerzell (Fliede), Fulda",
+    "local": "Fulda",
+    "local_code": "06631",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.479925,
+    "longitude": 9.660976
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "42250256/W/2027-01-02T00:30:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Kerzell",
+    "water": "Fliede",
+    "reading_cm": 241,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 240
+   }
+  },
+  {
+   "id": "dwd:10724:gust:2027-01-02",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "severe weather",
+   "title": "Wind gust of 123 km/h measured at Weinbiet (DWD severe-weather criterion: Orkanböen, from 120 km/h)",
+   "occurred_at": "2027-01-02T00:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "DWD station Weinbiet, Neustadt an der Weinstraße",
+    "local": "Neustadt an der Weinstraße",
+    "local_code": "07316",
+    "admin1": "Rheinland-Pfalz",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 49.3833,
+    "longitude": 8.1167
+   },
+   "institution": "Deutscher Wetterdienst (DWD)",
+   "source": {
+    "operator": "Deutscher Wetterdienst (DWD)",
+    "name": "Stationsbeobachtungen (POI), open data",
+    "url": "https://opendata.dwd.de/weather/weather_reports/poi/10724-BEOB.csv",
+    "record_id": "10724/Windboen (letzte Stunde)/2027-01-02T00:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw hourly station reading, not yet checked by DWD",
+   "details": {
+    "date_label": "Measured",
+    "criteria": "https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnkriterien.html",
+    "value": 123.0,
+    "threshold": 105
+   }
+  },
+  {
+   "id": "usgs:us7000u9tz",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 19 km NNE of Nanxi, China",
+   "occurred_at": "2027-01-01T23:45:11Z",
+   "updated_at": "2027-01-02T00:24:20Z",
+   "place": {
+    "description": "19 km NNE of Nanxi, China",
+    "latitude": 28.9925,
+    "longitude": 105.0858,
+    "scope": "country",
+    "country_code": "cn",
+    "country": "China",
+    "countries": [
+     {
+      "code": "cn",
+      "name": "China"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
+    "record_id": "us7000u9tz"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "hlnug:24783358:MS1:2027-01-01T23:45:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Bieber at Kassel rose above flood warning level 1 (Meldestufe 1, 100 cm): 101 cm",
+   "occurred_at": "2027-01-01T23:45:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Kassel (Bieber), Main-Kinzig-Kreis",
+    "local": "Main-Kinzig-Kreis",
+    "local_code": "06435",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.212502,
+    "longitude": 9.273823
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "24783358/W/2027-01-01T23:45:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Kassel",
+    "water": "Bieber",
+    "reading_cm": 101,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 100
+   }
+  },
+  {
+   "id": "hlnug:24783450:MS1:2027-01-01T23:30:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Kinzig at Gelnhausen rose above flood warning level 1 (Meldestufe 1, 300 cm): 315 cm",
+   "occurred_at": "2027-01-01T23:30:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Gelnhausen (Kinzig), Main-Kinzig-Kreis",
+    "local": "Main-Kinzig-Kreis",
+    "local_code": "06435",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.198826,
+    "longitude": 9.18887
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "24783450/W/2027-01-01T23:30:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Gelnhausen",
+    "water": "Kinzig",
+    "reading_cm": 315,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 300
+   }
+  },
+  {
+   "id": "dwd:10724:gust:2027-01-01",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "severe weather",
+   "title": "Wind gust of 137 km/h measured at Weinbiet (DWD severe-weather criterion: Orkanböen, from 120 km/h)",
+   "occurred_at": "2027-01-01T23:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "DWD station Weinbiet, Neustadt an der Weinstraße",
+    "local": "Neustadt an der Weinstraße",
+    "local_code": "07316",
+    "admin1": "Rheinland-Pfalz",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 49.3833,
+    "longitude": 8.1167
+   },
+   "institution": "Deutscher Wetterdienst (DWD)",
+   "source": {
+    "operator": "Deutscher Wetterdienst (DWD)",
+    "name": "Stationsbeobachtungen (POI), open data",
+    "url": "https://opendata.dwd.de/weather/weather_reports/poi/10724-BEOB.csv",
+    "record_id": "10724/Windboen (letzte Stunde)/2027-01-01T23:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw hourly station reading, not yet checked by DWD",
+   "details": {
+    "date_label": "Measured",
+    "criteria": "https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnkriterien.html",
+    "value": 137.0,
+    "threshold": 105
+   }
+  },
+  {
+   "id": "dwd:10836:gust:2027-01-01",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "severe weather",
+   "title": "Wind gust of 116 km/h measured at Stoetten (DWD severe-weather criterion: orkanartige Böen, from 105 km/h)",
+   "occurred_at": "2027-01-01T23:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "DWD station Stoetten, Göppingen",
+    "local": "Göppingen",
+    "local_code": "08117",
+    "admin1": "Baden-Württemberg",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 48.6667,
+    "longitude": 9.8667
+   },
+   "institution": "Deutscher Wetterdienst (DWD)",
+   "source": {
+    "operator": "Deutscher Wetterdienst (DWD)",
+    "name": "Stationsbeobachtungen (POI), open data",
+    "url": "https://opendata.dwd.de/weather/weather_reports/poi/10836-BEOB.csv",
+    "record_id": "10836/Windboen (letzte Stunde)/2027-01-01T23:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw hourly station reading, not yet checked by DWD",
+   "details": {
+    "date_label": "Measured",
+    "criteria": "https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnkriterien.html",
+    "value": 116.0,
+    "threshold": 105
+   }
+  },
+  {
+   "id": "hlnug:24782800:MS1:2027-01-01T22:45:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Bracht at Weilers rose above flood warning level 1 (Meldestufe 1, 200 cm): 201 cm",
+   "occurred_at": "2027-01-01T22:45:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Weilers (Bracht), Main-Kinzig-Kreis",
+    "local": "Main-Kinzig-Kreis",
+    "local_code": "06435",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.277317,
+    "longitude": 9.31067
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "24782800/W/2027-01-01T22:45:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Weilers",
+    "water": "Bracht",
+    "reading_cm": 201,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 200
+   }
+  },
+  {
+   "id": "usgs:us7000u9tn",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.4 earthquake, 80 km WNW of Kirakira, Solomon Islands",
+   "occurred_at": "2027-01-01T22:43:33Z",
+   "updated_at": "2027-01-02T00:50:35Z",
+   "place": {
+    "description": "80 km WNW of Kirakira, Solomon Islands",
+    "latitude": -10.2383,
+    "longitude": 161.2215,
+    "scope": "country",
+    "country_code": "sb",
+    "country": "Solomon Islands",
+    "countries": [
+     {
+      "code": "sb",
+      "name": "Solomon Islands"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+    "record_id": "us7000u9tn"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.4,
+    "magnitude_type": "mww",
+    "depth_km": 48.9
+   }
+  },
+  {
+   "id": "usgs:us7000u9td",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.9 earthquake, 202 km NW of Oula Xiuma, China",
+   "occurred_at": "2027-01-01T21:47:52Z",
+   "updated_at": "2027-01-01T22:41:42Z",
+   "place": {
+    "description": "202 km NW of Oula Xiuma, China",
+    "latitude": 35.4575,
+    "longitude": 99.4624,
+    "scope": "country",
+    "country_code": "cn",
+    "country": "China",
+    "countries": [
+     {
+      "code": "cn",
+      "name": "China"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+    "record_id": "us7000u9td"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.9,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "usgs:us7000u9t8",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 8 km SSE of Piedecuesta, Colombia",
+   "occurred_at": "2027-01-01T21:16:51Z",
+   "updated_at": "2027-01-01T22:29:39Z",
+   "place": {
+    "description": "8 km SSE of Piedecuesta, Colombia",
+    "latitude": 6.9137,
+    "longitude": -73.0178,
+    "scope": "country",
+    "country_code": "co",
+    "country": "Colombia",
+    "countries": [
+     {
+      "code": "co",
+      "name": "Colombia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8",
+    "record_id": "us7000u9t8"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 142.3
+   }
+  },
+  {
+   "id": "hlnug:42310052:MS1:2027-01-01T21:15:00Z",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "river level",
+   "title": "Fulda at Bronnzell rose above flood warning level 1 (Meldestufe 1, 150 cm): 151 cm",
+   "occurred_at": "2027-01-01T21:15:00Z",
+   "place": {
+    "scope": "local",
+    "description": "Gauge Bronnzell (Fulda), Fulda",
+    "local": "Fulda",
+    "local_code": "06631",
+    "admin1": "Hessen",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 50.515261,
+    "longitude": 9.674018
+   },
+   "institution": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+   "source": {
+    "operator": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)",
+    "name": "WISKI-Web Wasserstand",
+    "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand",
+    "record_id": "42310052/W/2027-01-01T21:15:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw 15-minute reading from the gauge, not yet checked by the operator",
+   "details": {
+    "gauge": "Bronnzell",
+    "water": "Fulda",
+    "reading_cm": 151,
+    "mark": "Meldestufe 1",
+    "mark_name": "flood warning level 1 (Hessen)",
+    "mark_cm": 150
+   }
+  },
+  {
+   "id": "usgs:us7000u9t0",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 5.2 earthquake, 117 km SSE of Pangai, Tonga",
+   "occurred_at": "2027-01-01T20:35:32Z",
+   "updated_at": "2027-01-01T20:53:06Z",
+   "place": {
+    "description": "117 km SSE of Pangai, Tonga",
+    "latitude": -20.7776,
+    "longitude": -173.8909,
+    "scope": "country",
+    "country_code": "to",
+    "country": "Tonga",
+    "countries": [
+     {
+      "code": "to",
+      "name": "Tonga"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+    "record_id": "us7000u9t0"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 5.2,
+    "magnitude_type": "mb",
+    "depth_km": 10
+   }
+  },
+  {
+   "id": "dwd:10929:gust:2027-01-01",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "severe weather",
+   "title": "Wind gust of 111 km/h measured at Konstanz (DWD severe-weather criterion: orkanartige Böen, from 105 km/h)",
+   "occurred_at": "2027-01-01T20:00:00Z",
+   "place": {
+    "scope": "local",
+    "description": "DWD station Konstanz, Konstanz",
+    "local": "Konstanz",
+    "local_code": "08335",
+    "admin1": "Baden-Württemberg",
+    "country_code": "de",
+    "country": "Germany",
+    "countries": [
+     {
+      "code": "de",
+      "name": "Germany"
+     }
+    ],
+    "latitude": 47.6833,
+    "longitude": 9.1833
+   },
+   "institution": "Deutscher Wetterdienst (DWD)",
+   "source": {
+    "operator": "Deutscher Wetterdienst (DWD)",
+    "name": "Stationsbeobachtungen (POI), open data",
+    "url": "https://opendata.dwd.de/weather/weather_reports/poi/10929-BEOB.csv",
+    "record_id": "10929/Windboen (letzte Stunde)/2027-01-01T20:00:00Z"
+   },
+   "confidence": 90,
+   "confidence_reason": "raw hourly station reading, not yet checked by DWD",
+   "details": {
+    "date_label": "Measured",
+    "criteria": "https://www.dwd.de/DE/wetter/warnungen_aktuell/kriterien/warnkriterien.html",
+    "value": 111.0,
+    "threshold": 105
+   }
+  },
+  {
+   "id": "usgs:us7000u9sy",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 9 km N of Coihueco, Chile",
+   "occurred_at": "2027-01-01T19:55:14Z",
+   "updated_at": "2027-01-02T06:09:19Z",
+   "place": {
+    "description": "9 km N of Coihueco, Chile",
+    "latitude": -36.5458,
+    "longitude": -71.8433,
+    "scope": "country",
+    "country_code": "cl",
+    "country": "Chile",
+    "countries": [
+     {
+      "code": "cl",
+      "name": "Chile"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+    "record_id": "us7000u9sy"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 82.2
+   }
+  },
+  {
+   "id": "usgs:us7000u9sx",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, 92 km SE of Vilyuchinsk, Russia",
+   "occurred_at": "2027-01-01T19:43:41Z",
+   "updated_at": "2027-01-01T20:16:31Z",
+   "place": {
+    "description": "92 km SE of Vilyuchinsk, Russia",
+    "latitude": 52.2598,
+    "longitude": 159.2178,
+    "scope": "country",
+    "country_code": "ru",
+    "country": "Russia",
+    "countries": [
+     {
+      "code": "ru",
+      "name": "Russia"
+     }
+    ]
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+    "record_id": "us7000u9sx"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 74.5
+   }
+  },
+  {
+   "id": "usgs:us7000u9si",
+   "trace": "measured",
+   "status": "completed",
+   "kind": "earthquake",
+   "title": "Magnitude 4.5 earthquake, south of the Fiji Islands",
+   "occurred_at": "2027-01-01T17:39:09Z",
+   "updated_at": "2027-01-01T17:54:15Z",
+   "place": {
+    "description": "south of the Fiji Islands",
+    "latitude": -23.5374,
+    "longitude": 179.9625,
+    "scope": "worldwide"
+   },
+   "source": {
+    "operator": "U.S. Geological Survey",
+    "name": "USGS earthquake catalogue",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si",
+    "record_id": "us7000u9si"
+   },
+   "confidence": 99,
+   "confidence_reason": "reviewed by USGS seismologists",
+   "details": {
+    "magnitude": 4.5,
+    "magnitude_type": "mb",
+    "depth_km": 543.1
+   }
+  }
+ ]
+}

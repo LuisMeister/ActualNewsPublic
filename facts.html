@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ActualNews · Facts</title>
-<meta name="description" content="Only what actually happened: measured and recorded facts, each linked to its primary record, by place.">
+<meta name="description" content="Only what was measured: readings from instruments, each linked to the operator's own record, by place.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -33,9 +33,7 @@
   .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .badge { padding: 3px 7px; border-radius: 4px; font-size: 11px; font-weight: 500; letter-spacing: 0.04em; cursor: help; }
   .badge.measured { background: var(--m-bg); color: var(--m-fg); }
-  .badge.recorded { background: var(--r-bg); color: var(--r-fg); }
   .title { margin: 0; font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; overflow-wrap: break-word; hyphens: auto; }
-  .decision { margin: 6px 0 0; font-size: 15px; line-height: 1.4; overflow-wrap: break-word; hyphens: auto; }
   .source a { color: var(--ink); font-weight: 500; }
   .empty { padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); }
   details summary { cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; padding: 6px 0; }
@@ -49,7 +47,7 @@
 <main>
   <header>
     <h1>ActualNews</h1>
-    <p class="promise">Only what actually happened. Each fact is measured by an instrument or is itself an official record, and links to that record.</p>
+    <p class="promise">Only what was measured. Every fact is a reading from an instrument or a count, published by whoever made it, and links to that record.</p>
   </header>
 
   <div class="controls">
@@ -77,10 +75,11 @@
 (function () {
   "use strict";
   var TRACE = {
-    measured: ["MEASURED", "An instrument recorded it. Nobody chose the words."],
-    recorded: ["RECORDED", "The record is the event: a law, rule or signed act, linked to the official publication."]
+    measured: ["MEASURED", "An instrument recorded it. Nobody chose the words."]
   };
-  var DATE_LABEL = { law: "Royal Assent", "presidential document": "Signed", regulation: "Published" };
+  // Only measured facts are reported (27 Dec 2026). Editions from before also hold recorded facts (laws,
+  // decisions); they stay in the archive files but are not shown.
+  function measured(f) { return f.trace === "measured"; }
   var state = { places: [], index: [], edition: null, place: null, parentOf: {} };
 
   function el(tag, cls, text) {
@@ -131,10 +130,6 @@
     if (fact.place.admin1s) return fact.place.admin1s.indexOf(p.admin1) >= 0; // e.g. England and Wales
     return !fact.place.admin1 || fact.place.admin1 === p.admin1;
   }
-  // UK regulations and orders shown to a whole nation or more: many a day, so folded below the other records.
-  function isRegulation(f) { return f.kind === "statutory instrument" && !f.place.local_code; }
-  // A city council's decisions (Frankfurt: ~40 a week after a session), folded below the place's other records.
-  function isCouncilDecision(f) { return f.kind === "council decision"; }
   // Does the fact belong in "In <place>"? A record about one council is shown to that council, to the county
   // council above it and, from a county, to its districts; a country or nation lists such records separately.
   function concerns(fact, p) {
@@ -154,7 +149,7 @@
     badge.title = t[1];
     meta.appendChild(badge);
     var d = f.details || {};
-    var label = d.date_label || DATE_LABEL[f.kind]; // a source can name its own event (e.g. "Promulgated")
+    var label = d.date_label; // a source can name its own event (e.g. "Measured")
     var when = (label ? label + " " : "") + fmtDate(f.occurred_at);
     if (f.published_at && f.published_at.slice(0, 10) !== f.occurred_at.slice(0, 10)) when += " · published " + fmtDate(f.published_at);
     meta.appendChild(el("span", "mono", when));
@@ -165,21 +160,10 @@
     var title = el("p", "title", f.title);
     if (d.title_language) title.lang = d.title_language; // official title kept in its own language
     box.appendChild(title);
-    if (d.decision) { // a council's decision text, as written in the record
-      var dec = el("p", "decision", d.decision);
-      if (d.title_language) dec.lang = d.title_language;
-      box.appendChild(dec);
-    }
 
     var facts = [];
     if (f.institution) facts.push(f.institution);
     if (d.depth_km != null) facts.push("Depth " + d.depth_km + " km");
-    if (d.effective_on) facts.push("Takes effect " + fmtDate(d.effective_on));
-    if (d.in_force_on) facts.push("Enters into force " + fmtDate(d.in_force_on));
-    if (d.until) facts.push("Until " + fmtDate(d.until)); // the end the record gives (roadworks)
-    if (d.long_title) facts.push(d.long_title);
-    if (d.citation) facts.push(d.citation);
-    if (d.title_language === "de") facts.push("Official title in German");
     if (facts.length) box.appendChild(el("div", "mono", facts.join(" · ")));
 
     var src = el("div", "mono source");
@@ -209,86 +193,36 @@
     notices.textContent = ""; content.textContent = "";
     if (!ed) { document.getElementById("count").textContent = ""; document.getElementById("sources").textContent = ""; return; }
 
-    ed.sources.filter(function (s) { return !s.ok; }).forEach(function (s) {
+    var srcs = ed.sources.filter(measured);
+    srcs.filter(function (s) { return !s.ok; }).forEach(function (s) {
       notices.appendChild(el("p", "notice", "Source temporarily missing in this edition: " + s.description + "."));
     });
 
-    var all = ed.facts;
-    var nM = all.filter(function (f) { return f.trace === "measured"; }).length;
+    var all = ed.facts.filter(measured);
     document.getElementById("count").textContent =
-      "EDITION " + fmtDate(ed.edition).toUpperCase() + " · " + all.length + " NEW FACTS · " + nM + " MEASURED · " + (all.length - nM) + " RECORDED";
+      "EDITION " + fmtDate(ed.edition).toUpperCase() + " · " + all.length + " NEW MEASURED FACTS";
 
-    var here = [], regs = [], decs = [], local = [], world = [], rest = [];
+    var here = [], local = [], world = [], rest = [];
     all.forEach(function (f) {
-      if (p && concerns(f, p) && isRegulation(f)) regs.push(f);
-      else if (p && concerns(f, p) && isCouncilDecision(f)) decs.push(f);
-      else if (p && concerns(f, p)) here.push(f);
+      if (p && concerns(f, p)) here.push(f);
       else if (p && isLocalIn(f, p)) local.push(f);
       else if (f.place.scope === "worldwide") world.push(f);
       else rest.push(f);
     });
 
-    if (p) {
-      var covering = ed.sources.filter(function (s) { return s.trace === "recorded" && s.covers.indexOf(p.code) >= 0; });
-      var national = covering.some(function (s) { return s.national !== false; }); // older editions lack the flag
-      if (!national) notices.appendChild(el("p", "notice plain",
-        "No national official sources connected for " + p.name + " yet, so its own laws, rulings and decisions are missing here." +
-        (covering.length ? " EU legislation that applies there is included." : "") + " Earthquakes are covered everywhere."));
-      // Sources that place records at council level (UK statutory instruments) cover only what national
-      // records say about a council; the council's own decisions are not connected yet (ROADMAP L6).
-      // A source with local_codes covers only those councils (tree preservation orders: councils whose
-      // register on planning.data.gov.uk has recent orders we can link). A county is covered through its districts.
-      var ownCodes = function (s) {
-        return s.local_codes.filter(function (c) { return c === p.local_code || state.parentOf[c] === p.local_code; });
-      };
-      var localSrc = covering.filter(function (s) { return s.local && (!s.local_codes || ownCodes(s).length); });
-      var council = localSrc.some(function (s) { return s.key === "frankfurt_parlis"; });
-      var what = localSrc.map(function (s) {
-        if (s.key === "frankfurt_parlis") return "the decisions of its city council and committees (PARLIS)";
-        if (s.key === "frankfurt_roadworks") return "road closures from the road traffic authority's roadworks register";
-        if (s.local_codes && ownCodes(s).indexOf(p.local_code) < 0) return "tree preservation orders from the registers of " + ownCodes(s).length + " district council(s) in it";
-        return s.local_codes ? "its tree preservation orders, from the council's own register"
-                             : "statutory instruments that name it (flying restrictions, electoral and community changes, development consents)";
-      });
-      // Province-level sources (a UK nation's own laws; none yet for a German Land). Older editions lack the
-      // flag: then say nothing rather than claim a nation's records are missing.
-      var flagged = covering.some(function (s) { return s.admin1 !== undefined; });
-      var ownAdmin1 = !flagged || covering.some(function (s) { return (s.admin1 || []).indexOf(p.admin1) >= 0; });
-      var country = p.code === "gb" ? "the whole United Kingdom" : "all of " + p.name;
-      var shown = ownAdmin1 ? "records for " + p.admin1 + " and " + country + "."
-                            : "records for " + country + "; " + p.admin1 + "'s own laws and decisions are not connected yet.";
-      if (p.admin1 && !p.local && !ownAdmin1) notices.appendChild(el("p", "notice plain",
-        "No official sources for " + p.admin1 + " itself connected yet, so its own laws and decisions are missing here. " +
-        "Shown: records for " + country + "."));
-      if (p.local) notices.appendChild(el("p", "notice plain", what.length
-        ? "Local records for " + p.local + " come only from " + what.join(" and ") + ". " +
-          (council ? "" : "Its council's other decisions are not connected yet. ") + "Also shown: " + shown
-        : "No local official sources connected for " + p.local + " yet, so its council's own decisions are missing here. " +
-          "Shown: " + shown));
-      content.appendChild(section("In " + placeLabel(p), here, regs.length || decs.length
-        ? "Only " + [regs.length ? "regulations and orders" : "", decs.length ? "council decisions" : ""].filter(Boolean).join(" and ") +
-          " are new for " + shortName(p) + " in this edition (below)."
-        : "Nothing new recorded for " + shortName(p) + " in this edition."));
+    if (p) { // which measurements reach the reader's place
+      var mine = srcs.filter(function (s) { return s.covers.indexOf("*") >= 0 || s.covers.indexOf(p.code) >= 0; });
+      notices.appendChild(el("p", "notice plain", "Measured for " + shortName(p) + ": " +
+        mine.map(function (s) { return s.description; }).join("; ") + ". Other measurements are not connected yet."));
+      content.appendChild(section("In " + placeLabel(p), here, "Nothing new measured in " + shortName(p) + " in this edition."));
     }
-    if (regs.length) { // national UK regulations and orders that apply here, folded away
-      var rd = el("details");
-      rd.appendChild(el("summary", null, "Regulations and orders for " + shortName(p) + " (" + regs.length + ")"));
-      regs.forEach(function (f) { rd.appendChild(renderFact(f)); });
-      var rs = el("section"); rs.appendChild(rd); content.appendChild(rs);
-    }
-    if (decs.length) { // the city council's decisions, folded away
-      var dd = el("details");
-      dd.appendChild(el("summary", null, "Decisions of the city council of " + shortName(p) + " (" + decs.length + ")"));
-      decs.forEach(function (f) { dd.appendChild(renderFact(f)); });
-      var dsec = el("section"); dsec.appendChild(dd); content.appendChild(dsec);
-    }
-    if (local.length) { // records about single councils in the reader's country or nation, folded away
+    if (local.length) { // facts placed at single councils in the reader's country or Land, folded away
       var ld = el("details");
-      ld.appendChild(el("summary", null, "Local records in " + shortName(p) + " (" + local.length + ")"));
+      ld.appendChild(el("summary", null, "Local measurements in " + shortName(p) + " (" + local.length + ")"));
       local.forEach(function (f) { ld.appendChild(renderFact(f)); });
       var ls = el("section"); ls.appendChild(ld); content.appendChild(ls);
     }
-    content.appendChild(section("Worldwide", world, "Nothing new recorded worldwide in this edition."));
+    content.appendChild(section("Worldwide", world, "Nothing new measured worldwide in this edition."));
 
     var det = el("details");
     if (!p) det.open = true;
@@ -300,10 +234,10 @@
     var foot = document.getElementById("sources");
     foot.textContent = "";
     foot.appendChild(el("div", null, "SOURCES IN THIS EDITION"));
-    ed.sources.forEach(function (s) {
+    srcs.forEach(function (s) {
       foot.appendChild(el("div", null, (s.ok ? "✓ " : "✗ ") + s.description));
     });
-    foot.appendChild(el("div", null, "Left out on purpose: statements, plans, forecasts, model output, news reports."));
+    foot.appendChild(el("div", null, "Left out on purpose: laws, decisions and other documents, statements, plans, forecasts, model output, news reports, witness reports."));
   }
 
   // Past editions: the index counts each edition's facts per place ("de", "gb/Wales"), so the
